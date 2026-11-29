@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:48:23.501436+00:00",
+  "generatedAt": "2026-11-29T09:43:25.457664+00:00",
   "source": "Fantasy Premier League API (fantasy.premierleague.com)",
   "currentSeason": "2026/27",
   "gameweek": {
@@ -397,9 +397,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 21,
+        "homeWinPct": 20,
         "drawPct": 24,
-        "awayWinPct": 55
+        "awayWinPct": 56
       }
     },
     {
@@ -454,9 +454,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 61,
+        "homeWinPct": 63,
         "drawPct": 21,
-        "awayWinPct": 18
+        "awayWinPct": 16
       }
     },
     {
@@ -554,9 +554,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 33,
+        "homeWinPct": 34,
         "drawPct": 28,
-        "awayWinPct": 39
+        "awayWinPct": 38
       }
     },
     {
@@ -604,9 +604,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 24,
-        "drawPct": 28,
-        "awayWinPct": 48
+        "homeWinPct": 23,
+        "drawPct": 27,
+        "awayWinPct": 50
       }
     },
     {
@@ -5505,7 +5505,7 @@
       "avatar": "FE",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.6m",
-      "owned": "28.8%",
+      "owned": "28.9%",
       "points": 67,
       "epNext": 6.0,
       "form": 6.0,
@@ -5536,7 +5536,7 @@
       "avatar": "MD",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.6m",
-      "owned": "51.1%",
+      "owned": "51.2%",
       "points": 76,
       "epNext": 4.0,
       "form": 4.0,
@@ -5629,7 +5629,7 @@
       "avatar": "LV",
       "avatarClass": "",
       "price": "\u00a35.4m",
-      "owned": "12.2%",
+      "owned": "12.3%",
       "points": 70,
       "epNext": 4.5,
       "form": 4.5,
@@ -6638,7 +6638,7 @@
       "avatar": "MG",
       "avatarClass": "",
       "price": "\u00a37.8m",
-      "owned": "9.1%",
+      "owned": "9.2%",
       "points": 54,
       "epNext": 5.5,
       "form": 5.5,
@@ -7051,7 +7051,7 @@
       "avatar": "VV",
       "avatarClass": "",
       "price": "\u00a36.4m",
-      "owned": "14.9%",
+      "owned": "15.0%",
       "points": 49,
       "epNext": 2.8,
       "form": 2.8,
@@ -7144,7 +7144,7 @@
       "avatar": "CK",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.7m",
-      "owned": "7.9%",
+      "owned": "7.8%",
       "points": 48,
       "epNext": 1.2,
       "form": 1.2,
@@ -7206,7 +7206,7 @@
       "avatar": "BM",
       "avatarClass": "pink-avatar",
       "price": "\u00a37.8m",
-      "owned": "16.5%",
+      "owned": "16.4%",
       "points": 48,
       "epNext": 1.2,
       "form": 1.2,
@@ -8695,7 +8695,7 @@
       "avatar": "OM",
       "avatarClass": "blue-avatar",
       "price": "\u00a37.0m",
-      "owned": "2.2%",
+      "owned": "2.1%",
       "points": 25,
       "epNext": 1.2,
       "form": 1.2,
@@ -9398,7 +9398,7 @@
       "fdrClass": "mid"
     }
   },
-  "totalManagers": 11344185,
+  "totalManagers": 11344787,
   "totalPlayers": 674,
   "priceMovement": {
     "risers": [
@@ -9671,45 +9671,45 @@
     "rising": [
       {
         "id": "366",
-        "netTransfersEvent": 99835
+        "netTransfersEvent": 107139
       },
       {
         "id": "480",
-        "netTransfersEvent": 51439
+        "netTransfersEvent": 55142
       },
       {
         "id": "379",
-        "netTransfersEvent": 25640
+        "netTransfersEvent": 28371
       },
       {
         "id": "112",
-        "netTransfersEvent": 22678
+        "netTransfersEvent": 24258
       },
       {
         "id": "79",
-        "netTransfersEvent": 19130
+        "netTransfersEvent": 21058
       }
     ],
     "falling": [
       {
         "id": "154",
-        "netTransfersEvent": -48915
+        "netTransfersEvent": -51436
       },
       {
         "id": "229",
-        "netTransfersEvent": -43768
+        "netTransfersEvent": -47373
       },
       {
         "id": "40",
-        "netTransfersEvent": -34545
+        "netTransfersEvent": -36854
       },
       {
         "id": "427",
-        "netTransfersEvent": -28160
+        "netTransfersEvent": -31745
       },
       {
         "id": "165",
-        "netTransfersEvent": -26442
+        "netTransfersEvent": -28761
       }
     ]
   }
