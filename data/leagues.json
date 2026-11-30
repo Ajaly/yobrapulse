@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:40:10.002755+00:00",
+  "generatedAt": "2026-11-30T23:02:13.099831+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -599,8 +599,8 @@
         },
         {
           "rank": 11,
-          "team": "Osasuna",
-          "shortTeam": "Osasuna",
+          "team": "Espanyol",
+          "shortTeam": "Espanyol",
           "played": 14,
           "wins": 4,
           "draws": 4,
@@ -609,13 +609,13 @@
         },
         {
           "rank": 12,
-          "team": "Espanyol",
-          "shortTeam": "Espanyol",
-          "played": 13,
+          "team": "Osasuna",
+          "shortTeam": "Osasuna",
+          "played": 14,
           "wins": 4,
-          "draws": 3,
+          "draws": 4,
           "losses": 6,
-          "points": 15
+          "points": 16
         },
         {
           "rank": 13,
@@ -659,22 +659,22 @@
         },
         {
           "rank": 17,
+          "team": "Getafe",
+          "shortTeam": "Getafe",
+          "played": 14,
+          "wins": 3,
+          "draws": 4,
+          "losses": 7,
+          "points": 13
+        },
+        {
+          "rank": 18,
           "team": "Levante",
           "shortTeam": "Levante",
           "played": 14,
           "wins": 2,
           "draws": 6,
           "losses": 6,
-          "points": 12
-        },
-        {
-          "rank": 18,
-          "team": "Getafe",
-          "shortTeam": "Getafe",
-          "played": 13,
-          "wins": 3,
-          "draws": 3,
-          "losses": 7,
           "points": 12
         },
         {
@@ -943,12 +943,12 @@
           "name": "Villarreal"
         },
         {
-          "id": "97",
-          "name": "Osasuna"
-        },
-        {
           "id": "88",
           "name": "Espanyol"
+        },
+        {
+          "id": "97",
+          "name": "Osasuna"
         },
         {
           "id": "90",
@@ -967,12 +967,12 @@
           "name": "Valencia"
         },
         {
-          "id": "1538",
-          "name": "Levante"
-        },
-        {
           "id": "2922",
           "name": "Getafe"
+        },
+        {
+          "id": "1538",
+          "name": "Levante"
         },
         {
           "id": "3751",
@@ -1020,6 +1020,16 @@
         },
         {
           "rank": 4,
+          "team": "AC Milan",
+          "shortTeam": "Milan",
+          "played": 13,
+          "wins": 9,
+          "draws": 3,
+          "losses": 1,
+          "points": 30
+        },
+        {
+          "rank": 5,
           "team": "Como",
           "shortTeam": "Como",
           "played": 13,
@@ -1027,16 +1037,6 @@
           "draws": 2,
           "losses": 2,
           "points": 29
-        },
-        {
-          "rank": 5,
-          "team": "AC Milan",
-          "shortTeam": "Milan",
-          "played": 12,
-          "wins": 8,
-          "draws": 3,
-          "losses": 1,
-          "points": 27
         },
         {
           "rank": 6,
@@ -1080,13 +1080,13 @@
         },
         {
           "rank": 10,
-          "team": "Cagliari",
-          "shortTeam": "Cagliari",
-          "played": 12,
+          "team": "Atalanta",
+          "shortTeam": "Atalanta",
+          "played": 13,
           "wins": 5,
-          "draws": 1,
-          "losses": 6,
-          "points": 16
+          "draws": 3,
+          "losses": 5,
+          "points": 18
         },
         {
           "rank": 11,
@@ -1100,13 +1100,13 @@
         },
         {
           "rank": 12,
-          "team": "Atalanta",
-          "shortTeam": "Atalanta",
-          "played": 12,
-          "wins": 4,
-          "draws": 3,
-          "losses": 5,
-          "points": 15
+          "team": "Cagliari",
+          "shortTeam": "Cagliari",
+          "played": 13,
+          "wins": 5,
+          "draws": 1,
+          "losses": 7,
+          "points": 16
         },
         {
           "rank": 13,
@@ -1120,18 +1120,18 @@
         },
         {
           "rank": 14,
-          "team": "Lecce",
-          "shortTeam": "Lecce",
-          "played": 12,
+          "team": "Monza",
+          "shortTeam": "Monza",
+          "played": 13,
           "wins": 3,
           "draws": 1,
-          "losses": 8,
+          "losses": 9,
           "points": 10
         },
         {
           "rank": 15,
-          "team": "Monza",
-          "shortTeam": "Monza",
+          "team": "Lecce",
+          "shortTeam": "Lecce",
           "played": 13,
           "wins": 3,
           "draws": 1,
@@ -1406,12 +1406,12 @@
           "name": "Internazionale"
         },
         {
-          "id": "2572",
-          "name": "Como"
-        },
-        {
           "id": "103",
           "name": "AC Milan"
+        },
+        {
+          "id": "2572",
+          "name": "Como"
         },
         {
           "id": "4057",
@@ -1430,28 +1430,28 @@
           "name": "Bologna"
         },
         {
-          "id": "2925",
-          "name": "Cagliari"
+          "id": "105",
+          "name": "Atalanta"
         },
         {
           "id": "3263",
           "name": "Genoa"
         },
         {
-          "id": "105",
-          "name": "Atalanta"
+          "id": "2925",
+          "name": "Cagliari"
         },
         {
           "id": "239",
           "name": "Torino"
         },
         {
-          "id": "113",
-          "name": "Lecce"
-        },
-        {
           "id": "4007",
           "name": "Monza"
+        },
+        {
+          "id": "113",
+          "name": "Lecce"
         },
         {
           "id": "109",
