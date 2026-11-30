@@ -2186,10 +2186,11 @@
         "awayWinPct": 36
       },
       "loggedAt": "2026-11-24T03:41:54.199145+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "home",
+      "modelCorrect": false,
+      "marketCorrect": true,
+      "actualScore": "3 \u2014 2"
     },
     {
       "id": 117,
@@ -2207,10 +2208,11 @@
         "awayWinPct": 16
       },
       "loggedAt": "2026-11-24T03:41:54.199155+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "home",
+      "modelCorrect": true,
+      "marketCorrect": true,
+      "actualScore": "3 \u2014 0"
     },
     {
       "id": 118,
@@ -2228,10 +2230,11 @@
         "awayWinPct": 29
       },
       "loggedAt": "2026-11-24T03:41:54.199157+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "away",
+      "modelCorrect": true,
+      "marketCorrect": false,
+      "actualScore": "0 \u2014 4"
     },
     {
       "id": 116,
@@ -2249,10 +2252,11 @@
         "awayWinPct": 48
       },
       "loggedAt": "2026-11-24T03:41:54.199159+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "draw",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "2 \u2014 2"
     },
     {
       "id": 114,
@@ -2270,10 +2274,11 @@
         "awayWinPct": 49
       },
       "loggedAt": "2026-11-24T03:41:54.199161+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "draw",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "1 \u2014 1"
     },
     {
       "id": 112,
@@ -2291,10 +2296,11 @@
         "awayWinPct": 17
       },
       "loggedAt": "2026-11-24T03:41:54.199164+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "away",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "0 \u2014 1"
     },
     {
       "id": 113,
@@ -2312,10 +2318,11 @@
         "awayWinPct": 24
       },
       "loggedAt": "2026-11-24T03:41:54.199166+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "away",
+      "modelCorrect": true,
+      "marketCorrect": false,
+      "actualScore": "2 \u2014 3"
     },
     {
       "id": 115,
@@ -2333,10 +2340,11 @@
         "awayWinPct": 37
       },
       "loggedAt": "2026-11-24T03:41:54.199169+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "away",
+      "modelCorrect": true,
+      "marketCorrect": true,
+      "actualScore": "1 \u2014 2"
     },
     {
       "id": 120,
@@ -2354,10 +2362,11 @@
         "awayWinPct": 45
       },
       "loggedAt": "2026-11-24T03:41:54.199172+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "away",
+      "modelCorrect": true,
+      "marketCorrect": true,
+      "actualScore": "0 \u2014 2"
     },
     {
       "id": 111,
@@ -2375,10 +2384,11 @@
         "awayWinPct": 27
       },
       "loggedAt": "2026-11-24T03:41:54.199175+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "draw",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "2 \u2014 2"
     },
     {
       "id": 125,
