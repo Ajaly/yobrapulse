@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:26:21.316608+00:00",
+  "generatedAt": "2026-11-30T00:59:58.852109+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -10,30 +10,30 @@
           "rank": 1,
           "team": "Arsenal",
           "shortTeam": "Arsenal",
-          "played": 11,
+          "played": 12,
           "wins": 9,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
-          "points": 28
+          "points": 29
         },
         {
           "rank": 2,
+          "team": "Manchester City",
+          "shortTeam": "Man City",
+          "played": 12,
+          "wins": 7,
+          "draws": 2,
+          "losses": 3,
+          "points": 23
+        },
+        {
+          "rank": 3,
           "team": "Brighton & Hove Albion",
           "shortTeam": "Brighton",
           "played": 12,
           "wins": 7,
           "draws": 1,
           "losses": 4,
-          "points": 22
-        },
-        {
-          "rank": 3,
-          "team": "Manchester City",
-          "shortTeam": "Man City",
-          "played": 11,
-          "wins": 7,
-          "draws": 1,
-          "losses": 3,
           "points": 22
         },
         {
@@ -416,12 +416,12 @@
           "name": "Arsenal"
         },
         {
-          "id": "331",
-          "name": "Brighton & Hove Albion"
-        },
-        {
           "id": "382",
           "name": "Manchester City"
+        },
+        {
+          "id": "331",
+          "name": "Brighton & Hove Albion"
         },
         {
           "id": "364",
@@ -539,16 +539,26 @@
         },
         {
           "rank": 5,
-          "team": "Real Sociedad",
-          "shortTeam": "Real Sociedad",
-          "played": 13,
-          "wins": 7,
-          "draws": 1,
-          "losses": 5,
+          "team": "Sevilla",
+          "shortTeam": "Sevilla",
+          "played": 14,
+          "wins": 6,
+          "draws": 4,
+          "losses": 4,
           "points": 22
         },
         {
           "rank": 6,
+          "team": "Real Sociedad",
+          "shortTeam": "Real Sociedad",
+          "played": 14,
+          "wins": 7,
+          "draws": 1,
+          "losses": 6,
+          "points": 22
+        },
+        {
+          "rank": 7,
           "team": "Racing Santander",
           "shortTeam": "Racing",
           "played": 14,
@@ -558,7 +568,7 @@
           "points": 20
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Athletic Club",
           "shortTeam": "Athletic",
           "played": 13,
@@ -568,7 +578,7 @@
           "points": 19
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Alav\u00e9s",
           "shortTeam": "Alav\u00e9s",
           "played": 14,
@@ -578,17 +588,17 @@
           "points": 19
         },
         {
-          "rank": 9,
-          "team": "Sevilla",
-          "shortTeam": "Sevilla",
-          "played": 13,
+          "rank": 10,
+          "team": "Villarreal",
+          "shortTeam": "Villarreal",
+          "played": 14,
           "wins": 5,
-          "draws": 4,
-          "losses": 4,
-          "points": 19
+          "draws": 3,
+          "losses": 6,
+          "points": 18
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "Osasuna",
           "shortTeam": "Osasuna",
           "played": 14,
@@ -596,16 +606,6 @@
           "draws": 4,
           "losses": 6,
           "points": 16
-        },
-        {
-          "rank": 11,
-          "team": "Villarreal",
-          "shortTeam": "Villarreal",
-          "played": 13,
-          "wins": 4,
-          "draws": 3,
-          "losses": 6,
-          "points": 15
         },
         {
           "rank": 12,
@@ -641,10 +641,10 @@
           "rank": 15,
           "team": "Celta Vigo",
           "shortTeam": "Celta Vigo",
-          "played": 13,
+          "played": 14,
           "wins": 2,
           "draws": 7,
-          "losses": 4,
+          "losses": 5,
           "points": 13
         },
         {
@@ -919,6 +919,10 @@
           "name": "Real Betis"
         },
         {
+          "id": "243",
+          "name": "Sevilla"
+        },
+        {
           "id": "89",
           "name": "Real Sociedad"
         },
@@ -935,16 +939,12 @@
           "name": "Alav\u00e9s"
         },
         {
-          "id": "243",
-          "name": "Sevilla"
+          "id": "102",
+          "name": "Villarreal"
         },
         {
           "id": "97",
           "name": "Osasuna"
-        },
-        {
-          "id": "102",
-          "name": "Villarreal"
         },
         {
           "id": "88",
@@ -1000,6 +1000,16 @@
         },
         {
           "rank": 2,
+          "team": "AS Roma",
+          "shortTeam": "AS Roma",
+          "played": 13,
+          "wins": 10,
+          "draws": 3,
+          "losses": 0,
+          "points": 33
+        },
+        {
+          "rank": 3,
           "team": "Internazionale",
           "shortTeam": "Inter Milan",
           "played": 13,
@@ -1009,17 +1019,17 @@
           "points": 32
         },
         {
-          "rank": 3,
-          "team": "AS Roma",
-          "shortTeam": "AS Roma",
-          "played": 12,
+          "rank": 4,
+          "team": "Como",
+          "shortTeam": "Como",
+          "played": 13,
           "wins": 9,
-          "draws": 3,
-          "losses": 0,
-          "points": 30
+          "draws": 2,
+          "losses": 2,
+          "points": 29
         },
         {
-          "rank": 4,
+          "rank": 5,
           "team": "AC Milan",
           "shortTeam": "Milan",
           "played": 12,
@@ -1027,16 +1037,6 @@
           "draws": 3,
           "losses": 1,
           "points": 27
-        },
-        {
-          "rank": 5,
-          "team": "Como",
-          "shortTeam": "Como",
-          "played": 12,
-          "wins": 8,
-          "draws": 2,
-          "losses": 2,
-          "points": 26
         },
         {
           "rank": 6,
@@ -1052,10 +1052,10 @@
           "rank": 7,
           "team": "Juventus",
           "shortTeam": "Juventus",
-          "played": 12,
+          "played": 13,
           "wins": 6,
           "draws": 3,
-          "losses": 3,
+          "losses": 4,
           "points": 21
         },
         {
@@ -1120,8 +1120,8 @@
         },
         {
           "rank": 14,
-          "team": "Monza",
-          "shortTeam": "Monza",
+          "team": "Lecce",
+          "shortTeam": "Lecce",
           "played": 12,
           "wins": 3,
           "draws": 1,
@@ -1130,12 +1130,12 @@
         },
         {
           "rank": 15,
-          "team": "Lecce",
-          "shortTeam": "Lecce",
-          "played": 12,
+          "team": "Monza",
+          "shortTeam": "Monza",
+          "played": 13,
           "wins": 3,
           "draws": 1,
-          "losses": 8,
+          "losses": 9,
           "points": 10
         },
         {
@@ -1398,20 +1398,20 @@
           "name": "Lazio"
         },
         {
-          "id": "110",
-          "name": "Internazionale"
-        },
-        {
           "id": "104",
           "name": "AS Roma"
         },
         {
-          "id": "103",
-          "name": "AC Milan"
+          "id": "110",
+          "name": "Internazionale"
         },
         {
           "id": "2572",
           "name": "Como"
+        },
+        {
+          "id": "103",
+          "name": "AC Milan"
         },
         {
           "id": "4057",
@@ -1446,12 +1446,12 @@
           "name": "Torino"
         },
         {
-          "id": "4007",
-          "name": "Monza"
-        },
-        {
           "id": "113",
           "name": "Lecce"
+        },
+        {
+          "id": "4007",
+          "name": "Monza"
         },
         {
           "id": "109",
@@ -1483,10 +1483,10 @@
           "rank": 1,
           "team": "Borussia Dortmund",
           "shortTeam": "Dortmund",
-          "played": 10,
+          "played": 11,
           "wins": 7,
           "draws": 3,
-          "losses": 0,
+          "losses": 1,
           "points": 24
         },
         {
@@ -1523,11 +1523,11 @@
           "rank": 5,
           "team": "Bayer Leverkusen",
           "shortTeam": "Leverkusen",
-          "played": 10,
-          "wins": 6,
+          "played": 11,
+          "wins": 7,
           "draws": 1,
           "losses": 3,
-          "points": 19
+          "points": 22
         },
         {
           "rank": 6,
@@ -1551,6 +1551,16 @@
         },
         {
           "rank": 8,
+          "team": "FC Augsburg",
+          "shortTeam": "Augsburg",
+          "played": 11,
+          "wins": 4,
+          "draws": 3,
+          "losses": 4,
+          "points": 15
+        },
+        {
+          "rank": 9,
           "team": "VfB Stuttgart",
           "shortTeam": "Stuttgart",
           "played": 11,
@@ -1560,7 +1570,7 @@
           "points": 14
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "FC Cologne",
           "shortTeam": "Cologne",
           "played": 11,
@@ -1570,7 +1580,7 @@
           "points": 13
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "SC Paderborn 07",
           "shortTeam": "Paderborn",
           "played": 11,
@@ -1580,7 +1590,7 @@
           "points": 13
         },
         {
-          "rank": 11,
+          "rank": 12,
           "team": "Mainz",
           "shortTeam": "Mainz",
           "played": 11,
@@ -1590,7 +1600,7 @@
           "points": 13
         },
         {
-          "rank": 12,
+          "rank": 13,
           "team": "SV Elversberg",
           "shortTeam": "Elversberg",
           "played": 11,
@@ -1600,7 +1610,7 @@
           "points": 13
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": "Hamburg SV",
           "shortTeam": "Hamburg",
           "played": 11,
@@ -1610,23 +1620,13 @@
           "points": 13
         },
         {
-          "rank": 14,
-          "team": "FC Augsburg",
-          "shortTeam": "Augsburg",
-          "played": 10,
-          "wins": 3,
-          "draws": 3,
-          "losses": 4,
-          "points": 12
-        },
-        {
           "rank": 15,
           "team": "TSG Hoffenheim",
           "shortTeam": "Hoffenheim",
-          "played": 10,
+          "played": 11,
           "wins": 4,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "points": 12
         },
         {
@@ -1873,6 +1873,10 @@
           "name": "Eintracht Frankfurt"
         },
         {
+          "id": "3841",
+          "name": "FC Augsburg"
+        },
+        {
           "id": "134",
           "name": "VfB Stuttgart"
         },
@@ -1895,10 +1899,6 @@
         {
           "id": "127",
           "name": "Hamburg SV"
-        },
-        {
-          "id": "3841",
-          "name": "FC Augsburg"
         },
         {
           "id": "7911",
@@ -1974,16 +1974,6 @@
         },
         {
           "rank": 6,
-          "team": "Lyon",
-          "shortTeam": "Lyon",
-          "played": 11,
-          "wins": 6,
-          "draws": 2,
-          "losses": 3,
-          "points": 20
-        },
-        {
-          "rank": 7,
           "team": "Nice",
           "shortTeam": "Nice",
           "played": 12,
@@ -1993,7 +1983,27 @@
           "points": 20
         },
         {
+          "rank": 7,
+          "team": "Lyon",
+          "shortTeam": "Lyon",
+          "played": 12,
+          "wins": 6,
+          "draws": 2,
+          "losses": 4,
+          "points": 20
+        },
+        {
           "rank": 8,
+          "team": "AS Monaco",
+          "shortTeam": "Monaco",
+          "played": 12,
+          "wins": 5,
+          "draws": 5,
+          "losses": 2,
+          "points": 20
+        },
+        {
+          "rank": 9,
           "team": "Lens",
           "shortTeam": "Lens",
           "played": 12,
@@ -2003,23 +2013,13 @@
           "points": 17
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Toulouse",
           "shortTeam": "Toulouse",
           "played": 12,
           "wins": 4,
           "draws": 5,
           "losses": 3,
-          "points": 17
-        },
-        {
-          "rank": 10,
-          "team": "AS Monaco",
-          "shortTeam": "Monaco",
-          "played": 11,
-          "wins": 4,
-          "draws": 5,
-          "losses": 2,
           "points": 17
         },
         {
@@ -2308,12 +2308,16 @@
           "name": "Lille"
         },
         {
+          "id": "2502",
+          "name": "Nice"
+        },
+        {
           "id": "167",
           "name": "Lyon"
         },
         {
-          "id": "2502",
-          "name": "Nice"
+          "id": "174",
+          "name": "AS Monaco"
         },
         {
           "id": "175",
@@ -2322,10 +2326,6 @@
         {
           "id": "179",
           "name": "Toulouse"
-        },
-        {
-          "id": "174",
-          "name": "AS Monaco"
         },
         {
           "id": "169",
