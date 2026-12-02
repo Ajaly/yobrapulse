@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:35:46.764534+00:00",
+  "generatedAt": "2026-12-02T12:09:28.724154+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -138,6 +138,16 @@
         },
         {
           "rank": 14,
+          "team": "Coventry City",
+          "shortTeam": "Coventry",
+          "played": 13,
+          "wins": 5,
+          "draws": 0,
+          "losses": 8,
+          "points": 15
+        },
+        {
+          "rank": 15,
           "team": "Nottingham Forest",
           "shortTeam": "Nottm Forest",
           "played": 12,
@@ -147,23 +157,13 @@
           "points": 12
         },
         {
-          "rank": 15,
+          "rank": 16,
           "team": "Ipswich Town",
           "shortTeam": "Ipswich",
-          "played": 12,
+          "played": 13,
           "wins": 3,
           "draws": 3,
-          "losses": 6,
-          "points": 12
-        },
-        {
-          "rank": 16,
-          "team": "Coventry City",
-          "shortTeam": "Coventry",
-          "played": 12,
-          "wins": 4,
-          "draws": 0,
-          "losses": 8,
+          "losses": 7,
           "points": 12
         },
         {
@@ -464,16 +464,16 @@
           "name": "Aston Villa"
         },
         {
+          "id": "388",
+          "name": "Coventry City"
+        },
+        {
           "id": "393",
           "name": "Nottingham Forest"
         },
         {
           "id": "373",
           "name": "Ipswich Town"
-        },
-        {
-          "id": "388",
-          "name": "Coventry City"
         },
         {
           "id": "370",
