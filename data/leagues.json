@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:09:28.724154+00:00",
+  "generatedAt": "2026-12-03T15:29:40.475115+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -10,74 +10,104 @@
           "rank": 1,
           "team": "Arsenal",
           "shortTeam": "Arsenal",
-          "played": 12,
+          "played": 13,
           "wins": 9,
-          "draws": 2,
+          "draws": 3,
           "losses": 1,
-          "points": 29
+          "points": 30
         },
         {
           "rank": 2,
           "team": "Manchester City",
           "shortTeam": "Man City",
-          "played": 12,
-          "wins": 7,
+          "played": 13,
+          "wins": 8,
           "draws": 2,
           "losses": 3,
-          "points": 23
+          "points": 26
         },
         {
           "rank": 3,
-          "team": "Brighton & Hove Albion",
-          "shortTeam": "Brighton",
-          "played": 12,
+          "team": "Liverpool",
+          "shortTeam": "Liverpool",
+          "played": 13,
           "wins": 7,
-          "draws": 1,
-          "losses": 4,
-          "points": 22
+          "draws": 4,
+          "losses": 2,
+          "points": 25
         },
         {
           "rank": 4,
-          "team": "Liverpool",
-          "shortTeam": "Liverpool",
-          "played": 12,
-          "wins": 6,
-          "draws": 4,
-          "losses": 2,
-          "points": 22
+          "team": "Brighton & Hove Albion",
+          "shortTeam": "Brighton",
+          "played": 13,
+          "wins": 7,
+          "draws": 2,
+          "losses": 4,
+          "points": 23
         },
         {
           "rank": 5,
           "team": "AFC Bournemouth",
           "shortTeam": "Bournemouth",
-          "played": 12,
+          "played": 13,
           "wins": 6,
-          "draws": 3,
+          "draws": 4,
           "losses": 3,
-          "points": 21
+          "points": 22
         },
         {
           "rank": 6,
           "team": "Brentford",
           "shortTeam": "Brentford",
-          "played": 12,
+          "played": 13,
           "wins": 5,
-          "draws": 5,
+          "draws": 6,
           "losses": 2,
-          "points": 20
+          "points": 21
         },
         {
           "rank": 7,
           "team": "Leeds United",
           "shortTeam": "Leeds",
-          "played": 12,
+          "played": 13,
           "wins": 5,
           "draws": 5,
-          "losses": 2,
+          "losses": 3,
           "points": 20
         },
         {
           "rank": 8,
+          "team": "Chelsea",
+          "shortTeam": "Chelsea",
+          "played": 13,
+          "wins": 6,
+          "draws": 1,
+          "losses": 6,
+          "points": 19
+        },
+        {
+          "rank": 9,
+          "team": "Newcastle United",
+          "shortTeam": "Newcastle",
+          "played": 13,
+          "wins": 5,
+          "draws": 4,
+          "losses": 4,
+          "points": 19
+        },
+        {
+          "rank": 10,
+          "team": "Hull City",
+          "shortTeam": "Hull",
+          "played": 13,
+          "wins": 4,
+          "draws": 6,
+          "losses": 3,
+          "points": 18
+        },
+        {
+          "rank": 11,
           "team": "Tottenham Hotspur",
           "shortTeam": "Spurs",
           "played": 12,
@@ -87,54 +117,24 @@
           "points": 18
         },
         {
-          "rank": 9,
-          "team": "Hull City",
-          "shortTeam": "Hull",
-          "played": 12,
-          "wins": 4,
-          "draws": 5,
-          "losses": 3,
-          "points": 17
-        },
-        {
-          "rank": 10,
-          "team": "Everton",
-          "shortTeam": "Everton",
-          "played": 12,
-          "wins": 4,
-          "draws": 5,
-          "losses": 3,
-          "points": 17
-        },
-        {
-          "rank": 11,
-          "team": "Chelsea",
-          "shortTeam": "Chelsea",
-          "played": 12,
-          "wins": 5,
-          "draws": 1,
-          "losses": 6,
-          "points": 16
-        },
-        {
           "rank": 12,
-          "team": "Newcastle United",
-          "shortTeam": "Newcastle",
-          "played": 12,
+          "team": "Aston Villa",
+          "shortTeam": "Aston Villa",
+          "played": 13,
           "wins": 4,
-          "draws": 4,
-          "losses": 4,
-          "points": 16
+          "draws": 6,
+          "losses": 3,
+          "points": 18
         },
         {
           "rank": 13,
-          "team": "Aston Villa",
-          "shortTeam": "Aston Villa",
-          "played": 12,
-          "wins": 3,
-          "draws": 6,
-          "losses": 3,
-          "points": 15
+          "team": "Everton",
+          "shortTeam": "Everton",
+          "played": 13,
+          "wins": 4,
+          "draws": 5,
+          "losses": 4,
+          "points": 17
         },
         {
           "rank": 14,
@@ -150,11 +150,11 @@
           "rank": 15,
           "team": "Nottingham Forest",
           "shortTeam": "Nottm Forest",
-          "played": 12,
+          "played": 13,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 6,
-          "points": 12
+          "points": 13
         },
         {
           "rank": 16,
@@ -180,30 +180,30 @@
           "rank": 18,
           "team": "Sunderland",
           "shortTeam": "Sunderland",
-          "played": 12,
+          "played": 13,
           "wins": 2,
           "draws": 3,
-          "losses": 7,
+          "losses": 8,
           "points": 9
         },
         {
           "rank": 19,
           "team": "Manchester United",
           "shortTeam": "Man Utd",
-          "played": 12,
+          "played": 13,
           "wins": 1,
           "draws": 5,
-          "losses": 6,
+          "losses": 7,
           "points": 8
         },
         {
           "rank": 20,
           "team": "Crystal Palace",
           "shortTeam": "C Palace",
-          "played": 12,
+          "played": 13,
           "wins": 2,
           "draws": 1,
-          "losses": 9,
+          "losses": 10,
           "points": 7
         }
       ],
@@ -420,12 +420,12 @@
           "name": "Manchester City"
         },
         {
-          "id": "331",
-          "name": "Brighton & Hove Albion"
-        },
-        {
           "id": "364",
           "name": "Liverpool"
+        },
+        {
+          "id": "331",
+          "name": "Brighton & Hove Albion"
         },
         {
           "id": "349",
@@ -440,18 +440,6 @@
           "name": "Leeds United"
         },
         {
-          "id": "367",
-          "name": "Tottenham Hotspur"
-        },
-        {
-          "id": "306",
-          "name": "Hull City"
-        },
-        {
-          "id": "368",
-          "name": "Everton"
-        },
-        {
           "id": "363",
           "name": "Chelsea"
         },
@@ -460,8 +448,20 @@
           "name": "Newcastle United"
         },
         {
+          "id": "306",
+          "name": "Hull City"
+        },
+        {
+          "id": "367",
+          "name": "Tottenham Hotspur"
+        },
+        {
           "id": "362",
           "name": "Aston Villa"
+        },
+        {
+          "id": "368",
+          "name": "Everton"
         },
         {
           "id": "388",
@@ -501,31 +501,31 @@
           "rank": 1,
           "team": "Barcelona",
           "shortTeam": "Barcelona",
-          "played": 14,
-          "wins": 13,
+          "played": 15,
+          "wins": 14,
           "draws": 0,
           "losses": 1,
-          "points": 39
+          "points": 42
         },
         {
           "rank": 2,
-          "team": "Atl\u00e9tico Madrid",
-          "shortTeam": "Atl\u00e9tico",
-          "played": 14,
-          "wins": 11,
-          "draws": 1,
-          "losses": 2,
-          "points": 34
+          "team": "Real Madrid",
+          "shortTeam": "Real Madrid",
+          "played": 15,
+          "wins": 12,
+          "draws": 0,
+          "losses": 3,
+          "points": 36
         },
         {
           "rank": 3,
-          "team": "Real Madrid",
-          "shortTeam": "Real Madrid",
-          "played": 14,
+          "team": "Atl\u00e9tico Madrid",
+          "shortTeam": "Atl\u00e9tico",
+          "played": 15,
           "wins": 11,
-          "draws": 0,
+          "draws": 1,
           "losses": 3,
-          "points": 33
+          "points": 34
         },
         {
           "rank": 4,
@@ -551,10 +551,10 @@
           "rank": 6,
           "team": "Real Sociedad",
           "shortTeam": "Real Sociedad",
-          "played": 14,
+          "played": 15,
           "wins": 7,
           "draws": 1,
-          "losses": 6,
+          "losses": 7,
           "points": 22
         },
         {
@@ -907,12 +907,12 @@
           "name": "Barcelona"
         },
         {
-          "id": "1068",
-          "name": "Atl\u00e9tico Madrid"
-        },
-        {
           "id": "86",
           "name": "Real Madrid"
+        },
+        {
+          "id": "1068",
+          "name": "Atl\u00e9tico Madrid"
         },
         {
           "id": "244",
