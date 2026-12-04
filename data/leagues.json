@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:29:40.475115+00:00",
+  "generatedAt": "2026-12-04T08:49:48.306870+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -78,6 +78,16 @@
         },
         {
           "rank": 8,
+          "team": "Tottenham Hotspur",
+          "shortTeam": "Spurs",
+          "played": 13,
+          "wins": 5,
+          "draws": 4,
+          "losses": 4,
+          "points": 19
+        },
+        {
+          "rank": 9,
           "team": "Chelsea",
           "shortTeam": "Chelsea",
           "played": 13,
@@ -87,7 +97,7 @@
           "points": 19
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Newcastle United",
           "shortTeam": "Newcastle",
           "played": 13,
@@ -97,23 +107,13 @@
           "points": 19
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "Hull City",
           "shortTeam": "Hull",
           "played": 13,
           "wins": 4,
           "draws": 6,
           "losses": 3,
-          "points": 18
-        },
-        {
-          "rank": 11,
-          "team": "Tottenham Hotspur",
-          "shortTeam": "Spurs",
-          "played": 12,
-          "wins": 5,
-          "draws": 3,
-          "losses": 4,
           "points": 18
         },
         {
@@ -158,6 +158,16 @@
         },
         {
           "rank": 16,
+          "team": "Fulham",
+          "shortTeam": "Fulham",
+          "played": 13,
+          "wins": 2,
+          "draws": 6,
+          "losses": 5,
+          "points": 12
+        },
+        {
+          "rank": 17,
           "team": "Ipswich Town",
           "shortTeam": "Ipswich",
           "played": 13,
@@ -165,16 +175,6 @@
           "draws": 3,
           "losses": 7,
           "points": 12
-        },
-        {
-          "rank": 17,
-          "team": "Fulham",
-          "shortTeam": "Fulham",
-          "played": 12,
-          "wins": 2,
-          "draws": 5,
-          "losses": 5,
-          "points": 11
         },
         {
           "rank": 18,
@@ -440,6 +440,10 @@
           "name": "Leeds United"
         },
         {
+          "id": "367",
+          "name": "Tottenham Hotspur"
+        },
+        {
           "id": "363",
           "name": "Chelsea"
         },
@@ -450,10 +454,6 @@
         {
           "id": "306",
           "name": "Hull City"
-        },
-        {
-          "id": "367",
-          "name": "Tottenham Hotspur"
         },
         {
           "id": "362",
@@ -472,12 +472,12 @@
           "name": "Nottingham Forest"
         },
         {
-          "id": "373",
-          "name": "Ipswich Town"
-        },
-        {
           "id": "370",
           "name": "Fulham"
+        },
+        {
+          "id": "373",
+          "name": "Ipswich Town"
         },
         {
           "id": "366",
