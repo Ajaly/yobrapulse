@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:37:48.614729+00:00",
+  "generatedAt": "2026-12-05T00:27:55.465069+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -559,6 +559,16 @@
         },
         {
           "rank": 7,
+          "team": "Alav\u00e9s",
+          "shortTeam": "Alav\u00e9s",
+          "played": 15,
+          "wins": 5,
+          "draws": 5,
+          "losses": 5,
+          "points": 20
+        },
+        {
+          "rank": 8,
           "team": "Racing Santander",
           "shortTeam": "Racing",
           "played": 14,
@@ -568,23 +578,13 @@
           "points": 20
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Athletic Club",
           "shortTeam": "Athletic",
           "played": 13,
           "wins": 5,
           "draws": 4,
           "losses": 4,
-          "points": 19
-        },
-        {
-          "rank": 9,
-          "team": "Alav\u00e9s",
-          "shortTeam": "Alav\u00e9s",
-          "played": 14,
-          "wins": 5,
-          "draws": 4,
-          "losses": 5,
           "points": 19
         },
         {
@@ -601,11 +601,11 @@
           "rank": 11,
           "team": "Espanyol",
           "shortTeam": "Espanyol",
-          "played": 14,
+          "played": 15,
           "wins": 4,
-          "draws": 4,
+          "draws": 5,
           "losses": 6,
-          "points": 16
+          "points": 17
         },
         {
           "rank": 12,
@@ -927,16 +927,16 @@
           "name": "Real Sociedad"
         },
         {
+          "id": "96",
+          "name": "Alav\u00e9s"
+        },
+        {
           "id": "87",
           "name": "Racing Santander"
         },
         {
           "id": "93",
           "name": "Athletic Club"
-        },
-        {
-          "id": "96",
-          "name": "Alav\u00e9s"
         },
         {
           "id": "102",
@@ -1002,10 +1002,10 @@
           "rank": 2,
           "team": "AS Roma",
           "shortTeam": "AS Roma",
-          "played": 13,
+          "played": 14,
           "wins": 10,
           "draws": 3,
-          "losses": 0,
+          "losses": 1,
           "points": 33
         },
         {
@@ -1050,6 +1050,16 @@
         },
         {
           "rank": 7,
+          "team": "Bologna",
+          "shortTeam": "Bologna",
+          "played": 14,
+          "wins": 6,
+          "draws": 4,
+          "losses": 4,
+          "points": 22
+        },
+        {
+          "rank": 8,
           "team": "Juventus",
           "shortTeam": "Juventus",
           "played": 13,
@@ -1059,19 +1069,9 @@
           "points": 21
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Napoli",
           "shortTeam": "Napoli",
-          "played": 13,
-          "wins": 5,
-          "draws": 4,
-          "losses": 4,
-          "points": 19
-        },
-        {
-          "rank": 9,
-          "team": "Bologna",
-          "shortTeam": "Bologna",
           "played": 13,
           "wins": 5,
           "draws": 4,
@@ -1418,16 +1418,16 @@
           "name": "Frosinone"
         },
         {
+          "id": "107",
+          "name": "Bologna"
+        },
+        {
           "id": "111",
           "name": "Juventus"
         },
         {
           "id": "114",
           "name": "Napoli"
-        },
-        {
-          "id": "107",
-          "name": "Bologna"
         },
         {
           "id": "105",
@@ -1481,6 +1481,16 @@
       "current": [
         {
           "rank": 1,
+          "team": "Bayern Munich",
+          "shortTeam": "Bayern",
+          "played": 12,
+          "wins": 7,
+          "draws": 5,
+          "losses": 0,
+          "points": 26
+        },
+        {
+          "rank": 2,
           "team": "Borussia Dortmund",
           "shortTeam": "Dortmund",
           "played": 11,
@@ -1488,16 +1498,6 @@
           "draws": 3,
           "losses": 1,
           "points": 24
-        },
-        {
-          "rank": 2,
-          "team": "Bayern Munich",
-          "shortTeam": "Bayern",
-          "played": 11,
-          "wins": 6,
-          "draws": 5,
-          "losses": 0,
-          "points": 23
         },
         {
           "rank": 3,
@@ -1583,10 +1583,10 @@
           "rank": 11,
           "team": "SC Paderborn 07",
           "shortTeam": "Paderborn",
-          "played": 11,
+          "played": 12,
           "wins": 3,
           "draws": 4,
-          "losses": 4,
+          "losses": 5,
           "points": 13
         },
         {
@@ -1845,12 +1845,12 @@
       ],
       "teams": [
         {
-          "id": "124",
-          "name": "Borussia Dortmund"
-        },
-        {
           "id": "132",
           "name": "Bayern Munich"
+        },
+        {
+          "id": "124",
+          "name": "Borussia Dortmund"
         },
         {
           "id": "126",
@@ -1926,11 +1926,11 @@
           "rank": 1,
           "team": "Paris Saint-Germain",
           "shortTeam": "PSG",
-          "played": 12,
-          "wins": 9,
+          "played": 13,
+          "wins": 10,
           "draws": 2,
           "losses": 1,
-          "points": 29
+          "points": 32
         },
         {
           "rank": 2,
@@ -2016,10 +2016,10 @@
           "rank": 10,
           "team": "Toulouse",
           "shortTeam": "Toulouse",
-          "played": 12,
+          "played": 13,
           "wins": 4,
           "draws": 5,
-          "losses": 3,
+          "losses": 4,
           "points": 17
         },
         {
