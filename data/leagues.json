@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:16:30.929693+00:00",
+  "generatedAt": "2026-12-06T15:00:25.603764+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -599,6 +599,16 @@
         },
         {
           "rank": 11,
+          "team": "Osasuna",
+          "shortTeam": "Osasuna",
+          "played": 15,
+          "wins": 5,
+          "draws": 4,
+          "losses": 6,
+          "points": 19
+        },
+        {
+          "rank": 12,
           "team": "Deportivo",
           "shortTeam": "Deportivo",
           "played": 15,
@@ -608,7 +618,7 @@
           "points": 18
         },
         {
-          "rank": 12,
+          "rank": 13,
           "team": "Rayo Vallecano",
           "shortTeam": "Rayo",
           "played": 14,
@@ -618,7 +628,7 @@
           "points": 18
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": "Espanyol",
           "shortTeam": "Espanyol",
           "played": 15,
@@ -626,16 +636,6 @@
           "draws": 5,
           "losses": 6,
           "points": 17
-        },
-        {
-          "rank": 14,
-          "team": "Osasuna",
-          "shortTeam": "Osasuna",
-          "played": 14,
-          "wins": 4,
-          "draws": 4,
-          "losses": 6,
-          "points": 16
         },
         {
           "rank": 15,
@@ -681,10 +681,10 @@
           "rank": 19,
           "team": "Elche",
           "shortTeam": "Elche",
-          "played": 14,
+          "played": 15,
           "wins": 2,
           "draws": 5,
-          "losses": 7,
+          "losses": 8,
           "points": 11
         },
         {
@@ -943,6 +943,10 @@
           "name": "Athletic Club"
         },
         {
+          "id": "97",
+          "name": "Osasuna"
+        },
+        {
           "id": "90",
           "name": "Deportivo"
         },
@@ -953,10 +957,6 @@
         {
           "id": "88",
           "name": "Espanyol"
-        },
-        {
-          "id": "97",
-          "name": "Osasuna"
         },
         {
           "id": "85",
@@ -1092,11 +1092,11 @@
           "rank": 11,
           "team": "Genoa",
           "shortTeam": "Genoa",
-          "played": 13,
+          "played": 14,
           "wins": 5,
-          "draws": 1,
+          "draws": 2,
           "losses": 7,
-          "points": 16
+          "points": 17
         },
         {
           "rank": 12,
@@ -1112,11 +1112,11 @@
           "rank": 13,
           "team": "Torino",
           "shortTeam": "Torino",
-          "played": 13,
+          "played": 14,
           "wins": 4,
-          "draws": 2,
+          "draws": 3,
           "losses": 7,
-          "points": 14
+          "points": 15
         },
         {
           "rank": 14,
