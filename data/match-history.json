@@ -8510,7 +8510,633 @@
           "value": 1
         }
       ]
+    },
+    {
+      "id": 134,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-05T12:30:00Z",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "homeScore": 3,
+      "awayScore": 0,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Est\u00eav\u00e3o",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Caicedo",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Emegha",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Palmer",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Neto",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Caicedo",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Martinez",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Colwill",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Palmer",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Emegha",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Mac Allister",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Munoz",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Araujo",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "red_cards",
+          "player": "Barcola",
+          "side": "away",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-05T15:00:00Z",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "homeScore": 3,
+      "awayScore": 3,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Alysson",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Madjo",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Mbaye",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Mateta",
+          "side": "away",
+          "value": 2
+        },
+        {
+          "type": "goals_scored",
+          "player": "Yeremy",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Buend\u00eda",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Mbaye",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Disasi",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Yeremy",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Osorio",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Maatsen",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Canvot",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Yeremy",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Khalaili",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Chilwell",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Osorio",
+          "side": "away",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-05T15:00:00Z",
+      "home": "Bournemouth",
+      "away": "Hull City",
+      "homeScore": 0,
+      "awayScore": 2,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Belloumi",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Gourna-Douath",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Scott",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Crooks",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Gourna-Douath",
+          "side": "away",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-05T15:00:00Z",
+      "home": "Leeds",
+      "away": "Ipswich Town",
+      "homeScore": 2,
+      "awayScore": 1,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Calvert-Lewin",
+          "side": "home",
+          "value": 2
+        },
+        {
+          "type": "goals_scored",
+          "player": "Florentino",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Nmecha",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Elvedi",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Clarke",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Wilson",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Justin",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Luki\u0107",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Enciso",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Ouattara",
+          "side": "away",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-05T16:35:00Z",
+      "home": "Man Utd",
+      "away": "Coventry City",
+      "homeScore": 3,
+      "awayScore": 1,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Cunha",
+          "side": "home",
+          "value": 2
+        },
+        {
+          "type": "goals_scored",
+          "player": "B.Fernandes",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Rudoni",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "B.Fernandes",
+          "side": "home",
+          "value": 2
+        },
+        {
+          "type": "assists",
+          "player": "Dalot",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Dorgu",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Pinnock",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Hamer",
+          "side": "away",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-05T17:30:00Z",
+      "home": "Nott'm Forest",
+      "away": "Brighton",
+      "homeScore": 0,
+      "awayScore": 0,
+      "events": [
+        {
+          "type": "yellow_cards",
+          "player": "Diomande",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Hadjam",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Andr\u00e9s",
+          "side": "away",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-05T20:00:00Z",
+      "home": "Brentford",
+      "away": "Man City",
+      "homeScore": 1,
+      "awayScore": 1,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Thiago",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Haaland",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "O'Reilly",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Yarmoliuk",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Anderson",
+          "side": "away",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-06T14:00:00Z",
+      "home": "Everton",
+      "away": "Fulham",
+      "homeScore": 2,
+      "awayScore": 2,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Dewsbury-Hall",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Barry",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Tete",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Larsson",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Branthwaite",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Dibling",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Muniz",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Charles",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Dibling",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Bassey",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Muniz",
+          "side": "away",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-06T14:00:00Z",
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "homeScore": 0,
+      "awayScore": 1,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Hume",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Isidor",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Burn",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Danso",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Mukiele",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Hume",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "red_cards",
+          "player": "Dedi\u0107",
+          "side": "home",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "gameweek": 14,
+      "kickoffISO": "2026-12-06T16:30:00Z",
+      "home": "Spurs",
+      "away": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1,
+      "events": [
+        {
+          "type": "goals_scored",
+          "player": "Kudus",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "goals_scored",
+          "player": "Gabriel",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Robertson",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "assists",
+          "player": "Rice",
+          "side": "away",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Tonali",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Maddison",
+          "side": "home",
+          "value": 1
+        },
+        {
+          "type": "yellow_cards",
+          "player": "Konsa",
+          "side": "away",
+          "value": 1
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-07T03:56:33.878831+00:00"
+  "generatedAt": "2026-12-07T14:39:17.656988+00:00"
 }

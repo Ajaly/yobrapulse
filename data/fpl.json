@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:56:44.886261+00:00",
+  "generatedAt": "2026-12-07T14:39:23.000588+00:00",
   "source": "Fantasy Premier League API (fantasy.premierleague.com)",
   "currentSeason": "2026/27",
   "gameweek": {
@@ -32,6 +32,28 @@
       }
     },
     {
+      "id": "346",
+      "score": 11.03,
+      "factors": {
+        "epNext": 7.8,
+        "ownForm": 7.8,
+        "teamForm": 0.77,
+        "opponentForm": 0.61,
+        "venueForm": 0.38,
+        "venueFormSource": "current season",
+        "opponentVenueForm": 0.52,
+        "fixtureLoad": 1,
+        "opponent": "Liverpool",
+        "isHome": false,
+        "trackRecordVsOpponent": {
+          "meetings": 4,
+          "goals": 2,
+          "assists": 0,
+          "involvementsPerMatch": 0.5
+        }
+      }
+    },
+    {
       "id": "453",
       "score": 10.02,
       "factors": {
@@ -45,23 +67,6 @@
         "fixtureLoad": 1,
         "opponent": "Ipswich Town",
         "isHome": false,
-        "trackRecordVsOpponent": null
-      }
-    },
-    {
-      "id": "183",
-      "score": 10.0,
-      "factors": {
-        "epNext": 7.5,
-        "ownForm": 7.5,
-        "teamForm": 0.4,
-        "opponentForm": 0.43,
-        "venueForm": 0.57,
-        "venueFormSource": "current season",
-        "opponentVenueForm": 0.5,
-        "fixtureLoad": 1,
-        "opponent": "Aston Villa",
-        "isHome": true,
         "trackRecordVsOpponent": null
       }
     }
@@ -444,8 +449,8 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 28,
-        "drawPct": 26,
+        "homeWinPct": 27,
+        "drawPct": 27,
         "awayWinPct": 46
       }
     },
@@ -687,15 +692,15 @@
           "awayWins": 2,
           "meetings": 5
         },
-        "homeAvailability": 0.65,
+        "homeAvailability": 0.66,
         "awayAvailability": 0.95,
         "homeTransferImpactM": 5.0,
         "awayTransferImpactM": -1.1
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 31,
-        "drawPct": 29,
+        "homeWinPct": 30,
+        "drawPct": 30,
         "awayWinPct": 40
       }
     },
@@ -844,21 +849,21 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 21,
+        "homeWinPct": 22,
         "drawPct": 25,
-        "awayWinPct": 54
+        "awayWinPct": 53
       }
     }
   ],
   "predictionTrackRecord": {
     "totalLogged": 150,
-    "totalResolved": 130,
-    "correct": 64,
-    "accuracyPct": 49.2,
+    "totalResolved": 140,
+    "correct": 66,
+    "accuracyPct": 47.1,
     "marketComparison": {
-      "sampleSize": 80,
-      "marketAccuracyPct": 53.8,
-      "modelAccuracyPct": 51.2
+      "sampleSize": 90,
+      "marketAccuracyPct": 50.0,
+      "modelAccuracyPct": 47.8
     }
   },
   "friendlyPredictions": [],
@@ -5562,7 +5567,7 @@
       "avatar": "FW",
       "avatarClass": "orange-avatar",
       "price": "\u00a38.0m",
-      "owned": "33.0%",
+      "owned": "33.2%",
       "points": 79,
       "epNext": 9.2,
       "form": 9.2,
@@ -5584,6 +5589,37 @@
       "fdr": 3,
       "fdrClass": "mid"
     },
+    "346": {
+      "id": 346,
+      "name": "Dominic Calvert-Lewin",
+      "shortName": "Calvert-Lewin",
+      "position": "FWD",
+      "team": "Leeds",
+      "avatar": "DC",
+      "avatarClass": "orange-avatar",
+      "price": "\u00a36.3m",
+      "owned": "24.1%",
+      "points": 70,
+      "epNext": 7.8,
+      "form": 7.8,
+      "minutes": 1209,
+      "goals": 7,
+      "assists": 2,
+      "xg": 7.03,
+      "xa": 0.73,
+      "valueScore": 11.1,
+      "tackles": 1,
+      "clearancesBlocksInterceptions": 13,
+      "recoveries": 33,
+      "saves": 0,
+      "cleanSheets": 6,
+      "positionPercentile": 47,
+      "teamStrengthHome": 3,
+      "teamStrengthAway": 3,
+      "fixture": "vs Liverpool (A)",
+      "fdr": 4,
+      "fdrClass": "hard"
+    },
     "453": {
       "id": 453,
       "name": "Harvey Barnes",
@@ -5593,7 +5629,7 @@
       "avatar": "HB",
       "avatarClass": "blue-avatar",
       "price": "\u00a36.4m",
-      "owned": "21.0%",
+      "owned": "21.2%",
       "points": 77,
       "epNext": 7.0,
       "form": 7.0,
@@ -5614,37 +5650,6 @@
       "fixture": "vs Ipswich Town (A)",
       "fdr": 2,
       "fdrClass": "easy"
-    },
-    "183": {
-      "id": 183,
-      "name": "Jack Rudoni",
-      "shortName": "Rudoni",
-      "position": "MID",
-      "team": "Coventry City",
-      "avatar": "JR",
-      "avatarClass": "pink-avatar",
-      "price": "\u00a35.1m",
-      "owned": "3.7%",
-      "points": 69,
-      "epNext": 7.5,
-      "form": 7.5,
-      "minutes": 1062,
-      "goals": 4,
-      "assists": 3,
-      "xg": 3.34,
-      "xa": 2.18,
-      "valueScore": 13.5,
-      "tackles": 11,
-      "clearancesBlocksInterceptions": 29,
-      "recoveries": 55,
-      "saves": 0,
-      "cleanSheets": 3,
-      "positionPercentile": 78,
-      "teamStrengthHome": 2,
-      "teamStrengthAway": 2,
-      "fixture": "vs Aston Villa (H)",
-      "fdr": 3,
-      "fdrClass": "mid"
     },
     "411": {
       "id": 411,
@@ -5717,7 +5722,7 @@
       "avatar": "LV",
       "avatarClass": "",
       "price": "\u00a35.4m",
-      "owned": "12.0%",
+      "owned": "12.1%",
       "points": 85,
       "epNext": 5.4,
       "form": 5.4,
@@ -5748,7 +5753,7 @@
       "avatar": "PG",
       "avatarClass": "",
       "price": "\u00a36.4m",
-      "owned": "48.2%",
+      "owned": "48.1%",
       "points": 82,
       "epNext": 4.4,
       "form": 4.4,
@@ -5779,7 +5784,7 @@
       "avatar": "GD",
       "avatarClass": "",
       "price": "\u00a38.2m",
-      "owned": "28.2%",
+      "owned": "28.3%",
       "points": 80,
       "epNext": 4.4,
       "form": 4.4,
@@ -5872,7 +5877,7 @@
       "avatar": "FE",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.8m",
-      "owned": "31.9%",
+      "owned": "31.8%",
       "points": 78,
       "epNext": 5.2,
       "form": 5.2,
@@ -5903,7 +5908,7 @@
       "avatar": "CP",
       "avatarClass": "orange-avatar",
       "price": "\u00a39.5m",
-      "owned": "18.0%",
+      "owned": "17.9%",
       "points": 58,
       "epNext": 2.6,
       "form": 2.6,
@@ -5987,37 +5992,6 @@
       "fdr": 3,
       "fdrClass": "mid"
     },
-    "346": {
-      "id": 346,
-      "name": "Dominic Calvert-Lewin",
-      "shortName": "Calvert-Lewin",
-      "position": "FWD",
-      "team": "Leeds",
-      "avatar": "DC",
-      "avatarClass": "orange-avatar",
-      "price": "\u00a36.3m",
-      "owned": "23.9%",
-      "points": 70,
-      "epNext": 6.6,
-      "form": 6.6,
-      "minutes": 1209,
-      "goals": 7,
-      "assists": 2,
-      "xg": 7.03,
-      "xa": 0.73,
-      "valueScore": 11.1,
-      "tackles": 1,
-      "clearancesBlocksInterceptions": 13,
-      "recoveries": 33,
-      "saves": 0,
-      "cleanSheets": 6,
-      "positionPercentile": 47,
-      "teamStrengthHome": 3,
-      "teamStrengthAway": 3,
-      "fixture": "vs Liverpool (A)",
-      "fdr": 4,
-      "fdrClass": "hard"
-    },
     "572": {
       "id": 572,
       "name": "Konstantinos Tzolakis",
@@ -6091,8 +6065,8 @@
       "price": "\u00a34.6m",
       "owned": "3.3%",
       "points": 62,
-      "epNext": 4.0,
-      "form": 4.0,
+      "epNext": 2.8,
+      "form": 2.8,
       "minutes": 1181,
       "goals": 1,
       "assists": 0,
@@ -6306,10 +6280,10 @@
       "avatar": "JT",
       "avatarClass": "blue-avatar",
       "price": "\u00a35.2m",
-      "owned": "10.3%",
+      "owned": "10.2%",
       "points": 66,
-      "epNext": 4.4,
-      "form": 4.4,
+      "epNext": 3.0,
+      "form": 3.0,
       "minutes": 1260,
       "goals": 0,
       "assists": 0,
@@ -6368,7 +6342,7 @@
       "avatar": "MT",
       "avatarClass": "",
       "price": "\u00a37.0m",
-      "owned": "38.1%",
+      "owned": "38.0%",
       "points": 79,
       "epNext": 4.8,
       "form": 4.8,
@@ -6399,7 +6373,7 @@
       "avatar": "JP",
       "avatarClass": "",
       "price": "\u00a35.3m",
-      "owned": "24.1%",
+      "owned": "24.2%",
       "points": 72,
       "epNext": 3.8,
       "form": 3.8,
@@ -6432,8 +6406,8 @@
       "price": "\u00a35.3m",
       "owned": "11.7%",
       "points": 71,
-      "epNext": 5.0,
-      "form": 5.0,
+      "epNext": 3.8,
+      "form": 3.8,
       "minutes": 1260,
       "goals": 0,
       "assists": 2,
@@ -6482,6 +6456,37 @@
       "fixture": "vs Arsenal (A)",
       "fdr": 5,
       "fdrClass": "hard"
+    },
+    "183": {
+      "id": 183,
+      "name": "Jack Rudoni",
+      "shortName": "Rudoni",
+      "position": "MID",
+      "team": "Coventry City",
+      "avatar": "JR",
+      "avatarClass": "pink-avatar",
+      "price": "\u00a35.1m",
+      "owned": "3.7%",
+      "points": 69,
+      "epNext": 7.5,
+      "form": 7.5,
+      "minutes": 1062,
+      "goals": 4,
+      "assists": 3,
+      "xg": 3.34,
+      "xa": 2.18,
+      "valueScore": 13.5,
+      "tackles": 11,
+      "clearancesBlocksInterceptions": 29,
+      "recoveries": 55,
+      "saves": 0,
+      "cleanSheets": 3,
+      "positionPercentile": 78,
+      "teamStrengthHome": 2,
+      "teamStrengthAway": 2,
+      "fixture": "vs Aston Villa (H)",
+      "fdr": 3,
+      "fdrClass": "mid"
     },
     "236": {
       "id": 236,
@@ -6556,8 +6561,8 @@
       "price": "\u00a34.9m",
       "owned": "11.8%",
       "points": 69,
-      "epNext": 3.6,
-      "form": 3.6,
+      "epNext": 2.8,
+      "form": 2.8,
       "minutes": 1075,
       "goals": 2,
       "assists": 1,
@@ -6585,7 +6590,7 @@
       "avatar": "DR",
       "avatarClass": "blue-avatar",
       "price": "\u00a36.2m",
-      "owned": "42.8%",
+      "owned": "42.7%",
       "points": 68,
       "epNext": 2.8,
       "form": 2.8,
@@ -6616,7 +6621,7 @@
       "avatar": "BB",
       "avatarClass": "orange-avatar",
       "price": "\u00a311.6m",
-      "owned": "20.3%",
+      "owned": "20.4%",
       "points": 68,
       "epNext": 6.6,
       "form": 6.6,
@@ -6709,7 +6714,7 @@
       "avatar": "MG",
       "avatarClass": "",
       "price": "\u00a37.9m",
-      "owned": "13.9%",
+      "owned": "14.0%",
       "points": 65,
       "epNext": 6.2,
       "form": 6.2,
@@ -6740,7 +6745,7 @@
       "avatar": "MR",
       "avatarClass": "",
       "price": "\u00a38.0m",
-      "owned": "43.8%",
+      "owned": "43.6%",
       "points": 64,
       "epNext": 2.8,
       "form": 2.8,
@@ -6895,7 +6900,7 @@
       "avatar": "MS",
       "avatarClass": "",
       "price": "\u00a37.7m",
-      "owned": "5.6%",
+      "owned": "5.7%",
       "points": 62,
       "epNext": 4.4,
       "form": 4.4,
@@ -6957,7 +6962,7 @@
       "avatar": "NJ",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.1m",
-      "owned": "33.6%",
+      "owned": "33.4%",
       "points": 61,
       "epNext": 3.6,
       "form": 3.6,
@@ -6988,7 +6993,7 @@
       "avatar": "RC",
       "avatarClass": "",
       "price": "\u00a35.7m",
-      "owned": "42.1%",
+      "owned": "42.0%",
       "points": 60,
       "epNext": 1.8,
       "form": 1.8,
@@ -7083,8 +7088,8 @@
       "price": "\u00a34.5m",
       "owned": "17.4%",
       "points": 59,
-      "epNext": 4.2,
-      "form": 4.2,
+      "epNext": 4.8,
+      "form": 4.8,
       "minutes": 1260,
       "goals": 0,
       "assists": 0,
@@ -7267,7 +7272,7 @@
       "avatar": "RC",
       "avatarClass": "pink-avatar",
       "price": "\u00a37.5m",
-      "owned": "21.7%",
+      "owned": "21.6%",
       "points": 56,
       "epNext": 2.2,
       "form": 2.2,
@@ -7300,8 +7305,8 @@
       "price": "\u00a34.3m",
       "owned": "3.0%",
       "points": 56,
-      "epNext": 4.0,
-      "form": 4.0,
+      "epNext": 4.5,
+      "form": 4.5,
       "minutes": 872,
       "goals": 0,
       "assists": 4,
@@ -7422,7 +7427,7 @@
       "avatar": "JM",
       "avatarClass": "blue-avatar",
       "price": "\u00a36.3m",
-      "owned": "9.3%",
+      "owned": "9.2%",
       "points": 53,
       "epNext": 3.0,
       "form": 3.0,
@@ -7670,7 +7675,7 @@
       "avatar": "CK",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.5m",
-      "owned": "5.7%",
+      "owned": "5.6%",
       "points": 51,
       "epNext": 1.2,
       "form": 1.2,
@@ -7794,7 +7799,7 @@
       "avatar": "EL",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.6m",
-      "owned": "2.1%",
+      "owned": "2.0%",
       "points": 50,
       "epNext": 0.0,
       "form": 3.0,
@@ -7825,7 +7830,7 @@
       "avatar": "NO",
       "avatarClass": "",
       "price": "\u00a35.8m",
-      "owned": "2.6%",
+      "owned": "2.5%",
       "points": 49,
       "epNext": 3.9,
       "form": 5.2,
@@ -8259,7 +8264,7 @@
       "avatar": "EF",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.8m",
-      "owned": "3.8%",
+      "owned": "3.9%",
       "points": 44,
       "epNext": 4.6,
       "form": 4.6,
@@ -8352,7 +8357,7 @@
       "avatar": "RV",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.3m",
-      "owned": "2.2%",
+      "owned": "2.1%",
       "points": 40,
       "epNext": 2.4,
       "form": 2.4,
@@ -8478,8 +8483,8 @@
       "price": "\u00a35.0m",
       "owned": "3.8%",
       "points": 40,
-      "epNext": 2.0,
-      "form": 2.0,
+      "epNext": 2.2,
+      "form": 2.2,
       "minutes": 1006,
       "goals": 0,
       "assists": 0,
@@ -8538,7 +8543,7 @@
       "avatar": "IT",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.7m",
-      "owned": "6.1%",
+      "owned": "6.2%",
       "points": 39,
       "epNext": 1.4,
       "form": 1.4,
@@ -8662,7 +8667,7 @@
       "avatar": "BB",
       "avatarClass": "pink-avatar",
       "price": "\u00a38.1m",
-      "owned": "3.6%",
+      "owned": "3.5%",
       "points": 37,
       "epNext": 0.0,
       "form": 3.4,
@@ -8693,7 +8698,7 @@
       "avatar": "TM",
       "avatarClass": "",
       "price": "\u00a34.3m",
-      "owned": "3.5%",
+      "owned": "3.4%",
       "points": 36,
       "epNext": 0.6,
       "form": 0.8,
@@ -8912,8 +8917,8 @@
       "price": "\u00a35.3m",
       "owned": "5.3%",
       "points": 30,
-      "epNext": 3.8,
-      "form": 3.8,
+      "epNext": 3.5,
+      "form": 3.5,
       "minutes": 557,
       "goals": 0,
       "assists": 1,
@@ -9191,8 +9196,8 @@
       "price": "\u00a35.6m",
       "owned": "2.8%",
       "points": 14,
-      "epNext": 1.8,
-      "form": 1.8,
+      "epNext": 2.2,
+      "form": 2.2,
       "minutes": 313,
       "goals": 0,
       "assists": 0,
@@ -9491,7 +9496,7 @@
       "fdrClass": "easy"
     }
   },
-  "totalManagers": 11389996,
+  "totalManagers": 11391609,
   "totalPlayers": 679,
   "priceMovement": {
     "risers": [
@@ -9776,45 +9781,45 @@
     "rising": [
       {
         "id": "453",
-        "netTransfersEvent": 149119
+        "netTransfersEvent": 168668
       },
       {
         "id": "346",
-        "netTransfersEvent": 139602
+        "netTransfersEvent": 153646
       },
       {
         "id": "366",
-        "netTransfersEvent": 121152
+        "netTransfersEvent": 137951
       },
       {
         "id": "426",
-        "netTransfersEvent": 68293
+        "netTransfersEvent": 78528
       },
       {
         "id": "428",
-        "netTransfersEvent": 67501
+        "netTransfersEvent": 78262
       }
     ],
     "falling": [
       {
         "id": "166",
-        "netTransfersEvent": -137015
+        "netTransfersEvent": -152239
       },
       {
         "id": "40",
-        "netTransfersEvent": -131279
+        "netTransfersEvent": -150928
       },
       {
         "id": "399",
-        "netTransfersEvent": -80105
+        "netTransfersEvent": -92765
       },
       {
         "id": "627",
-        "netTransfersEvent": -67275
+        "netTransfersEvent": -75430
       },
       {
         "id": "154",
-        "netTransfersEvent": -45332
+        "netTransfersEvent": -52130
       }
     ]
   }
