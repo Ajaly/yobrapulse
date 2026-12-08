@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:39:25.402771+00:00",
+  "generatedAt": "2026-12-08T03:55:57.930468+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -541,11 +541,11 @@
           "rank": 5,
           "team": "Sevilla",
           "shortTeam": "Sevilla",
-          "played": 14,
-          "wins": 6,
+          "played": 15,
+          "wins": 7,
           "draws": 4,
           "losses": 4,
-          "points": 22
+          "points": 25
         },
         {
           "rank": 6,
@@ -691,10 +691,10 @@
           "rank": 20,
           "team": "M\u00e1laga",
           "shortTeam": "M\u00e1laga",
-          "played": 14,
+          "played": 15,
           "wins": 0,
           "draws": 5,
-          "losses": 9,
+          "losses": 10,
           "points": 5
         }
       ],
@@ -1102,10 +1102,10 @@
           "rank": 12,
           "team": "Cagliari",
           "shortTeam": "Cagliari",
-          "played": 13,
+          "played": 14,
           "wins": 5,
           "draws": 1,
-          "losses": 7,
+          "losses": 8,
           "points": 16
         },
         {
@@ -1142,24 +1142,34 @@
           "rank": 16,
           "team": "Fiorentina",
           "shortTeam": "Fiorentina",
-          "played": 13,
-          "wins": 2,
+          "played": 14,
+          "wins": 3,
           "draws": 3,
           "losses": 8,
-          "points": 9
+          "points": 12
         },
         {
           "rank": 17,
-          "team": "Sassuolo",
-          "shortTeam": "Sassuolo",
-          "played": 13,
-          "wins": 2,
-          "draws": 3,
-          "losses": 8,
-          "points": 9
+          "team": "Venezia",
+          "shortTeam": "Venezia",
+          "played": 14,
+          "wins": 3,
+          "draws": 1,
+          "losses": 10,
+          "points": 10
         },
         {
           "rank": 18,
+          "team": "Sassuolo",
+          "shortTeam": "Sassuolo",
+          "played": 14,
+          "wins": 2,
+          "draws": 3,
+          "losses": 9,
+          "points": 9
+        },
+        {
+          "rank": 19,
           "team": "Udinese",
           "shortTeam": "Udinese",
           "played": 14,
@@ -1169,7 +1179,7 @@
           "points": 9
         },
         {
-          "rank": 19,
+          "rank": 20,
           "team": "Parma",
           "shortTeam": "Parma",
           "played": 14,
@@ -1177,16 +1187,6 @@
           "draws": 2,
           "losses": 10,
           "points": 8
-        },
-        {
-          "rank": 20,
-          "team": "Venezia",
-          "shortTeam": "Venezia",
-          "played": 13,
-          "wins": 2,
-          "draws": 1,
-          "losses": 10,
-          "points": 7
         }
       ],
       "lastSeasonYear": "2025/26",
@@ -1458,6 +1458,10 @@
           "name": "Fiorentina"
         },
         {
+          "id": "17530",
+          "name": "Venezia"
+        },
+        {
           "id": "3997",
           "name": "Sassuolo"
         },
@@ -1468,10 +1472,6 @@
         {
           "id": "115",
           "name": "Parma"
-        },
-        {
-          "id": "17530",
-          "name": "Venezia"
         }
       ]
     },
