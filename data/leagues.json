@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:03:04.418877+00:00",
+  "generatedAt": "2026-12-10T05:24:55.378317+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -549,6 +549,16 @@
         },
         {
           "rank": 6,
+          "team": "Athletic Club",
+          "shortTeam": "Athletic",
+          "played": 15,
+          "wins": 6,
+          "draws": 5,
+          "losses": 4,
+          "points": 23
+        },
+        {
+          "rank": 7,
           "team": "Real Sociedad",
           "shortTeam": "Real Sociedad",
           "played": 16,
@@ -558,7 +568,7 @@
           "points": 22
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Villarreal",
           "shortTeam": "Villarreal",
           "played": 15,
@@ -566,16 +576,6 @@
           "draws": 3,
           "losses": 6,
           "points": 21
-        },
-        {
-          "rank": 8,
-          "team": "Athletic Club",
-          "shortTeam": "Athletic",
-          "played": 14,
-          "wins": 5,
-          "draws": 5,
-          "losses": 4,
-          "points": 20
         },
         {
           "rank": 9,
@@ -621,10 +621,10 @@
           "rank": 13,
           "team": "Rayo Vallecano",
           "shortTeam": "Rayo",
-          "played": 14,
+          "played": 15,
           "wins": 5,
           "draws": 3,
-          "losses": 6,
+          "losses": 7,
           "points": 18
         },
         {
@@ -923,16 +923,16 @@
           "name": "Sevilla"
         },
         {
+          "id": "93",
+          "name": "Athletic Club"
+        },
+        {
           "id": "89",
           "name": "Real Sociedad"
         },
         {
           "id": "102",
           "name": "Villarreal"
-        },
-        {
-          "id": "93",
-          "name": "Athletic Club"
         },
         {
           "id": "96",
