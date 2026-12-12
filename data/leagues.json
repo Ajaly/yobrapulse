@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:19:05.641590+00:00",
+  "generatedAt": "2026-12-12T04:56:25.212721+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -541,11 +541,11 @@
           "rank": 5,
           "team": "Sevilla",
           "shortTeam": "Sevilla",
-          "played": 15,
+          "played": 16,
           "wins": 7,
-          "draws": 4,
+          "draws": 5,
           "losses": 4,
-          "points": 25
+          "points": 26
         },
         {
           "rank": 6,
@@ -681,11 +681,11 @@
           "rank": 19,
           "team": "Elche",
           "shortTeam": "Elche",
-          "played": 15,
+          "played": 16,
           "wins": 2,
-          "draws": 5,
+          "draws": 6,
           "losses": 8,
-          "points": 11
+          "points": 12
         },
         {
           "rank": 20,
@@ -1042,11 +1042,11 @@
           "rank": 6,
           "team": "Frosinone",
           "shortTeam": "Frosinone",
-          "played": 14,
-          "wins": 7,
+          "played": 15,
+          "wins": 8,
           "draws": 3,
           "losses": 4,
-          "points": 24
+          "points": 27
         },
         {
           "rank": 7,
@@ -1172,10 +1172,10 @@
           "rank": 19,
           "team": "Udinese",
           "shortTeam": "Udinese",
-          "played": 14,
+          "played": 15,
           "wins": 2,
           "draws": 3,
-          "losses": 9,
+          "losses": 10,
           "points": 9
         },
         {
@@ -1583,10 +1583,10 @@
           "rank": 11,
           "team": "Hamburg SV",
           "shortTeam": "Hamburg",
-          "played": 12,
+          "played": 13,
           "wins": 5,
           "draws": 1,
-          "losses": 6,
+          "losses": 7,
           "points": 16
         },
         {
@@ -1633,11 +1633,11 @@
           "rank": 16,
           "team": "Schalke 04",
           "shortTeam": "Schalke",
-          "played": 12,
-          "wins": 1,
+          "played": 13,
+          "wins": 2,
           "draws": 4,
           "losses": 7,
-          "points": 7
+          "points": 10
         },
         {
           "rank": 17,
@@ -2024,22 +2024,22 @@
         },
         {
           "rank": 11,
+          "team": "Toulouse",
+          "shortTeam": "Toulouse",
+          "played": 14,
+          "wins": 4,
+          "draws": 6,
+          "losses": 4,
+          "points": 18
+        },
+        {
+          "rank": 12,
           "team": "Lens",
           "shortTeam": "Lens",
           "played": 13,
           "wins": 5,
           "draws": 2,
           "losses": 6,
-          "points": 17
-        },
-        {
-          "rank": 12,
-          "team": "Toulouse",
-          "shortTeam": "Toulouse",
-          "played": 13,
-          "wins": 4,
-          "draws": 5,
-          "losses": 4,
           "points": 17
         },
         {
@@ -2066,11 +2066,11 @@
           "rank": 15,
           "team": "AJ Auxerre",
           "shortTeam": "Auxerre",
-          "played": 13,
+          "played": 14,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 7,
-          "points": 12
+          "points": 13
         },
         {
           "rank": 16,
@@ -2328,12 +2328,12 @@
           "name": "Lorient"
         },
         {
-          "id": "175",
-          "name": "Lens"
-        },
-        {
           "id": "179",
           "name": "Toulouse"
+        },
+        {
+          "id": "175",
+          "name": "Lens"
         },
         {
           "id": "2697",
