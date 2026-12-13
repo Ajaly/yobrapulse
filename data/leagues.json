@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:22:26.416979+00:00",
+  "generatedAt": "2026-12-13T08:57:34.491308+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -531,11 +531,11 @@
           "rank": 4,
           "team": "Real Betis",
           "shortTeam": "Betis",
-          "played": 15,
+          "played": 16,
           "wins": 9,
-          "draws": 3,
+          "draws": 4,
           "losses": 3,
-          "points": 30
+          "points": 31
         },
         {
           "rank": 5,
@@ -591,11 +591,11 @@
           "rank": 10,
           "team": "Racing Santander",
           "shortTeam": "Racing",
-          "played": 15,
+          "played": 16,
           "wins": 6,
-          "draws": 2,
+          "draws": 3,
           "losses": 7,
-          "points": 20
+          "points": 21
         },
         {
           "rank": 11,
@@ -1032,11 +1032,11 @@
           "rank": 5,
           "team": "Como",
           "shortTeam": "Como",
-          "played": 14,
-          "wins": 9,
+          "played": 15,
+          "wins": 10,
           "draws": 2,
           "losses": 3,
-          "points": 29
+          "points": 32
         },
         {
           "rank": 6,
@@ -1062,10 +1062,10 @@
           "rank": 8,
           "team": "Bologna",
           "shortTeam": "Bologna",
-          "played": 14,
+          "played": 15,
           "wins": 6,
           "draws": 4,
-          "losses": 4,
+          "losses": 5,
           "points": 22
         },
         {
@@ -1986,24 +1986,34 @@
           "rank": 7,
           "team": "Brest",
           "shortTeam": "Brest",
-          "played": 13,
+          "played": 14,
           "wins": 6,
           "draws": 3,
-          "losses": 4,
+          "losses": 5,
           "points": 21
         },
         {
           "rank": 8,
-          "team": "Nice",
-          "shortTeam": "Nice",
-          "played": 13,
+          "team": "Lens",
+          "shortTeam": "Lens",
+          "played": 14,
           "wins": 6,
           "draws": 2,
-          "losses": 5,
+          "losses": 6,
           "points": 20
         },
         {
           "rank": 9,
+          "team": "Nice",
+          "shortTeam": "Nice",
+          "played": 14,
+          "wins": 6,
+          "draws": 2,
+          "losses": 6,
+          "points": 20
+        },
+        {
+          "rank": 10,
           "team": "Stade Rennais",
           "shortTeam": "Rennes",
           "played": 13,
@@ -2013,7 +2023,7 @@
           "points": 20
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "Lorient",
           "shortTeam": "Lorient",
           "played": 13,
@@ -2023,7 +2033,7 @@
           "points": 19
         },
         {
-          "rank": 11,
+          "rank": 12,
           "team": "Toulouse",
           "shortTeam": "Toulouse",
           "played": 14,
@@ -2033,37 +2043,37 @@
           "points": 18
         },
         {
-          "rank": 12,
-          "team": "Lens",
-          "shortTeam": "Lens",
-          "played": 13,
-          "wins": 5,
-          "draws": 2,
-          "losses": 6,
-          "points": 17
-        },
-        {
           "rank": 13,
           "team": "Le Mans",
           "shortTeam": "Le Mans",
-          "played": 13,
+          "played": 14,
           "wins": 3,
           "draws": 6,
-          "losses": 4,
+          "losses": 5,
           "points": 15
         },
         {
           "rank": 14,
-          "team": "Strasbourg",
-          "shortTeam": "Strasbourg",
-          "played": 13,
+          "team": "Troyes",
+          "shortTeam": "Troyes",
+          "played": 14,
           "wins": 4,
-          "draws": 1,
+          "draws": 2,
           "losses": 8,
-          "points": 13
+          "points": 14
         },
         {
           "rank": 15,
+          "team": "Strasbourg",
+          "shortTeam": "Strasbourg",
+          "played": 14,
+          "wins": 4,
+          "draws": 1,
+          "losses": 9,
+          "points": 13
+        },
+        {
+          "rank": 16,
           "team": "AJ Auxerre",
           "shortTeam": "Auxerre",
           "played": 14,
@@ -2073,34 +2083,24 @@
           "points": 13
         },
         {
-          "rank": 16,
-          "team": "Troyes",
-          "shortTeam": "Troyes",
-          "played": 13,
-          "wins": 3,
-          "draws": 2,
-          "losses": 8,
-          "points": 11
-        },
-        {
           "rank": 17,
           "team": "Angers",
           "shortTeam": "Angers",
-          "played": 13,
-          "wins": 2,
+          "played": 14,
+          "wins": 3,
           "draws": 2,
           "losses": 9,
-          "points": 8
+          "points": 11
         },
         {
           "rank": 18,
           "team": "Le Havre AC",
           "shortTeam": "Le Havre AC",
-          "played": 13,
-          "wins": 1,
+          "played": 14,
+          "wins": 2,
           "draws": 2,
           "losses": 10,
-          "points": 5
+          "points": 8
         }
       ],
       "lastSeasonYear": "2025/26",
@@ -2316,6 +2316,10 @@
           "name": "Brest"
         },
         {
+          "id": "175",
+          "name": "Lens"
+        },
+        {
           "id": "2502",
           "name": "Nice"
         },
@@ -2332,12 +2336,12 @@
           "name": "Toulouse"
         },
         {
-          "id": "175",
-          "name": "Lens"
-        },
-        {
           "id": "2697",
           "name": "Le Mans"
+        },
+        {
+          "id": "170",
+          "name": "Troyes"
         },
         {
           "id": "180",
@@ -2346,10 +2350,6 @@
         {
           "id": "172",
           "name": "AJ Auxerre"
-        },
-        {
-          "id": "170",
-          "name": "Troyes"
         },
         {
           "id": "7868",
