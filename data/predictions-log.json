@@ -2846,10 +2846,11 @@
         "awayWinPct": 39
       },
       "loggedAt": "2026-12-06T22:18:53.456684+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "away",
+      "modelCorrect": true,
+      "marketCorrect": true,
+      "actualScore": "0 \u2014 2"
     },
     {
       "id": 147,
@@ -2867,10 +2868,11 @@
         "awayWinPct": 45
       },
       "loggedAt": "2026-12-06T22:18:53.456695+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "away",
+      "modelCorrect": true,
+      "marketCorrect": true,
+      "actualScore": "0 \u2014 3"
     },
     {
       "id": 148,
@@ -2888,10 +2890,11 @@
         "awayWinPct": 23
       },
       "loggedAt": "2026-12-06T22:18:53.456699+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "draw",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "0 \u2014 0"
     },
     {
       "id": 149,
@@ -2909,10 +2912,11 @@
         "awayWinPct": 17
       },
       "loggedAt": "2026-12-06T22:18:53.456701+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "draw",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "3 \u2014 3"
     },
     {
       "id": 141,
@@ -2930,10 +2934,11 @@
         "awayWinPct": 17
       },
       "loggedAt": "2026-12-06T22:18:53.456704+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "home",
+      "modelCorrect": true,
+      "marketCorrect": true,
+      "actualScore": "4 \u2014 1"
     },
     {
       "id": 142,
@@ -2951,10 +2956,11 @@
         "awayWinPct": 19
       },
       "loggedAt": "2026-12-06T22:18:53.456706+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "home",
+      "modelCorrect": true,
+      "marketCorrect": true,
+      "actualScore": "2 \u2014 1"
     },
     {
       "id": 150,
@@ -2972,10 +2978,11 @@
         "awayWinPct": 40
       },
       "loggedAt": "2026-12-06T22:18:53.456709+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "draw",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "2 \u2014 2"
     },
     {
       "id": 143,
@@ -2993,10 +3000,11 @@
         "awayWinPct": 48
       },
       "loggedAt": "2026-12-06T22:18:53.456713+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "away",
+      "modelCorrect": false,
+      "marketCorrect": true,
+      "actualScore": "0 \u2014 6"
     },
     {
       "id": 144,
@@ -3014,10 +3022,11 @@
         "awayWinPct": 44
       },
       "loggedAt": "2026-12-06T22:18:53.456716+00:00",
-      "resolved": false,
-      "actualResult": null,
-      "modelCorrect": null,
-      "marketCorrect": null
+      "resolved": true,
+      "actualResult": "home",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "2 \u2014 1"
     },
     {
       "id": 146,
@@ -3035,6 +3044,217 @@
         "awayWinPct": 54
       },
       "loggedAt": "2026-12-06T22:18:53.456720+00:00",
+      "resolved": true,
+      "actualResult": "home",
+      "modelCorrect": false,
+      "marketCorrect": false,
+      "actualScore": "2 \u2014 0"
+    },
+    {
+      "id": 153,
+      "home": "Brentford",
+      "away": "Newcastle",
+      "kickoffISO": "2026-12-19T12:30:00Z",
+      "homeWinPct": 47,
+      "drawPct": 24,
+      "awayWinPct": 29,
+      "predictedScore": "1.5 \u2014 1.1",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 49,
+        "drawPct": 25,
+        "awayWinPct": 26
+      },
+      "loggedAt": "2026-12-15T12:23:17.584690+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 152,
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "kickoffISO": "2026-12-19T15:00:00Z",
+      "homeWinPct": 58,
+      "drawPct": 23,
+      "awayWinPct": 19,
+      "predictedScore": "1.7 \u2014 0.9",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 69,
+        "drawPct": 19,
+        "awayWinPct": 12
+      },
+      "loggedAt": "2026-12-15T12:23:17.584706+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 156,
+      "home": "Leeds",
+      "away": "Fulham",
+      "kickoffISO": "2026-12-19T15:00:00Z",
+      "homeWinPct": 60,
+      "drawPct": 23,
+      "awayWinPct": 17,
+      "predictedScore": "2.0 \u2014 0.7",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 52,
+        "drawPct": 26,
+        "awayWinPct": 22
+      },
+      "loggedAt": "2026-12-15T12:23:17.584709+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 158,
+      "home": "Man City",
+      "away": "Hull City",
+      "kickoffISO": "2026-12-19T15:00:00Z",
+      "homeWinPct": 52,
+      "drawPct": 24,
+      "awayWinPct": 24,
+      "predictedScore": "1.4 \u2014 1.1",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 77,
+        "drawPct": 14,
+        "awayWinPct": 9
+      },
+      "loggedAt": "2026-12-15T12:23:17.584711+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 157,
+      "home": "Liverpool",
+      "away": "Spurs",
+      "kickoffISO": "2026-12-19T17:30:00Z",
+      "homeWinPct": 58,
+      "drawPct": 23,
+      "awayWinPct": 19,
+      "predictedScore": "1.7 \u2014 1.0",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 50,
+        "drawPct": 25,
+        "awayWinPct": 25
+      },
+      "loggedAt": "2026-12-15T12:23:17.584714+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 154,
+      "home": "Brighton",
+      "away": "Ipswich Town",
+      "kickoffISO": "2026-12-20T14:00:00Z",
+      "homeWinPct": 74,
+      "drawPct": 20,
+      "awayWinPct": 6,
+      "predictedScore": "2.2 \u2014 0.5",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 72,
+        "drawPct": 17,
+        "awayWinPct": 11
+      },
+      "loggedAt": "2026-12-15T12:23:17.584716+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 159,
+      "home": "Nott'm Forest",
+      "away": "Everton",
+      "kickoffISO": "2026-12-20T14:00:00Z",
+      "homeWinPct": 33,
+      "drawPct": 27,
+      "awayWinPct": 40,
+      "predictedScore": "1.4 \u2014 1.2",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 44,
+        "drawPct": 28,
+        "awayWinPct": 28
+      },
+      "loggedAt": "2026-12-15T12:23:17.584719+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 160,
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "kickoffISO": "2026-12-20T14:00:00Z",
+      "homeWinPct": 47,
+      "drawPct": 24,
+      "awayWinPct": 29,
+      "predictedScore": "1.4 \u2014 1.2",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 41,
+        "drawPct": 28,
+        "awayWinPct": 31
+      },
+      "loggedAt": "2026-12-15T12:23:17.584724+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 151,
+      "home": "Arsenal",
+      "away": "Man Utd",
+      "kickoffISO": "2026-12-20T16:30:00Z",
+      "homeWinPct": 65,
+      "drawPct": 22,
+      "awayWinPct": 13,
+      "predictedScore": "2.0 \u2014 0.7",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 70,
+        "drawPct": 18,
+        "awayWinPct": 12
+      },
+      "loggedAt": "2026-12-15T12:23:17.584727+00:00",
+      "resolved": false,
+      "actualResult": null,
+      "modelCorrect": null,
+      "marketCorrect": null
+    },
+    {
+      "id": 155,
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "kickoffISO": "2026-12-21T20:00:00Z",
+      "homeWinPct": 43,
+      "drawPct": 25,
+      "awayWinPct": 32,
+      "predictedScore": "1.4 \u2014 1.2",
+      "marketOdds": {
+        "provider": "DraftKings",
+        "homeWinPct": 48,
+        "drawPct": 24,
+        "awayWinPct": 28
+      },
+      "loggedAt": "2026-12-15T12:23:17.584730+00:00",
       "resolved": false,
       "actualResult": null,
       "modelCorrect": null,

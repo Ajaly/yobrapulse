@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:08:18.406141+00:00",
+  "generatedAt": "2026-12-15T12:23:23.522927+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -58,6 +58,16 @@
         },
         {
           "rank": 6,
+          "team": "Hull City",
+          "shortTeam": "Hull",
+          "played": 15,
+          "wins": 6,
+          "draws": 6,
+          "losses": 3,
+          "points": 24
+        },
+        {
+          "rank": 7,
           "team": "Leeds United",
           "shortTeam": "Leeds",
           "played": 15,
@@ -67,7 +77,7 @@
           "points": 24
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Chelsea",
           "shortTeam": "Chelsea",
           "played": 15,
@@ -77,7 +87,7 @@
           "points": 23
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Aston Villa",
           "shortTeam": "Aston Villa",
           "played": 15,
@@ -87,7 +97,7 @@
           "points": 22
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Newcastle United",
           "shortTeam": "Newcastle",
           "played": 15,
@@ -97,7 +107,7 @@
           "points": 22
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "AFC Bournemouth",
           "shortTeam": "Bournemouth",
           "played": 15,
@@ -107,23 +117,13 @@
           "points": 22
         },
         {
-          "rank": 11,
-          "team": "Hull City",
-          "shortTeam": "Hull",
-          "played": 14,
-          "wins": 5,
-          "draws": 6,
-          "losses": 3,
-          "points": 21
-        },
-        {
           "rank": 12,
           "team": "Tottenham Hotspur",
           "shortTeam": "Spurs",
-          "played": 14,
+          "played": 15,
           "wins": 5,
           "draws": 5,
-          "losses": 4,
+          "losses": 5,
           "points": 20
         },
         {
@@ -432,6 +432,10 @@
           "name": "Brentford"
         },
         {
+          "id": "306",
+          "name": "Hull City"
+        },
+        {
           "id": "357",
           "name": "Leeds United"
         },
@@ -450,10 +454,6 @@
         {
           "id": "349",
           "name": "AFC Bournemouth"
-        },
-        {
-          "id": "306",
-          "name": "Hull City"
         },
         {
           "id": "367",
@@ -619,6 +619,16 @@
         },
         {
           "rank": 13,
+          "team": "Espanyol",
+          "shortTeam": "Espanyol",
+          "played": 16,
+          "wins": 4,
+          "draws": 6,
+          "losses": 6,
+          "points": 18
+        },
+        {
+          "rank": 14,
           "team": "Rayo Vallecano",
           "shortTeam": "Rayo",
           "played": 16,
@@ -626,16 +636,6 @@
           "draws": 3,
           "losses": 8,
           "points": 18
-        },
-        {
-          "rank": 14,
-          "team": "Espanyol",
-          "shortTeam": "Espanyol",
-          "played": 15,
-          "wins": 4,
-          "draws": 5,
-          "losses": 6,
-          "points": 17
         },
         {
           "rank": 15,
@@ -651,11 +651,11 @@
           "rank": 16,
           "team": "Celta Vigo",
           "shortTeam": "Celta Vigo",
-          "played": 15,
+          "played": 16,
           "wins": 2,
-          "draws": 7,
+          "draws": 8,
           "losses": 6,
-          "points": 13
+          "points": 14
         },
         {
           "rank": 17,
@@ -951,12 +951,12 @@
           "name": "Osasuna"
         },
         {
-          "id": "101",
-          "name": "Rayo Vallecano"
-        },
-        {
           "id": "88",
           "name": "Espanyol"
+        },
+        {
+          "id": "101",
+          "name": "Rayo Vallecano"
         },
         {
           "id": "94",
@@ -1052,10 +1052,10 @@
           "rank": 7,
           "team": "Juventus",
           "shortTeam": "Juventus",
-          "played": 14,
+          "played": 15,
           "wins": 7,
           "draws": 3,
-          "losses": 4,
+          "losses": 5,
           "points": 24
         },
         {
@@ -1070,6 +1070,16 @@
         },
         {
           "rank": 9,
+          "team": "Atalanta",
+          "shortTeam": "Atalanta",
+          "played": 15,
+          "wins": 6,
+          "draws": 4,
+          "losses": 5,
+          "points": 22
+        },
+        {
+          "rank": 10,
           "team": "Napoli",
           "shortTeam": "Napoli",
           "played": 15,
@@ -1079,23 +1089,13 @@
           "points": 20
         },
         {
-          "rank": 10,
-          "team": "Atalanta",
-          "shortTeam": "Atalanta",
-          "played": 14,
-          "wins": 5,
-          "draws": 4,
-          "losses": 5,
-          "points": 19
-        },
-        {
           "rank": 11,
           "team": "Genoa",
           "shortTeam": "Genoa",
-          "played": 14,
+          "played": 15,
           "wins": 5,
           "draws": 2,
-          "losses": 7,
+          "losses": 8,
           "points": 17
         },
         {
@@ -1122,11 +1122,11 @@
           "rank": 14,
           "team": "Monza",
           "shortTeam": "Monza",
-          "played": 14,
-          "wins": 4,
+          "played": 15,
+          "wins": 5,
           "draws": 1,
           "losses": 9,
-          "points": 13
+          "points": 16
         },
         {
           "rank": 15,
@@ -1426,12 +1426,12 @@
           "name": "Bologna"
         },
         {
-          "id": "114",
-          "name": "Napoli"
-        },
-        {
           "id": "105",
           "name": "Atalanta"
+        },
+        {
+          "id": "114",
+          "name": "Napoli"
         },
         {
           "id": "3263",
