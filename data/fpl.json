@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:24:03.076921+00:00",
+  "generatedAt": "2026-12-17T17:30:22.446623+00:00",
   "source": "Fantasy Premier League API (fantasy.premierleague.com)",
   "currentSeason": "2026/27",
   "gameweek": {
@@ -32,28 +32,6 @@
       }
     },
     {
-      "id": "346",
-      "score": 9.74,
-      "factors": {
-        "epNext": 6.6,
-        "ownForm": 6.6,
-        "teamForm": 0.63,
-        "opponentForm": 0.19,
-        "venueForm": 0.71,
-        "venueFormSource": "current season",
-        "opponentVenueForm": 0.33,
-        "fixtureLoad": 2,
-        "opponent": "Fulham",
-        "isHome": true,
-        "trackRecordVsOpponent": {
-          "meetings": 5,
-          "goals": 0,
-          "assists": 0,
-          "involvementsPerMatch": 0.0
-        }
-      }
-    },
-    {
       "id": "572",
       "score": 9.68,
       "factors": {
@@ -66,6 +44,23 @@
         "opponentVenueForm": 0.71,
         "fixtureLoad": 2,
         "opponent": "Man City",
+        "isHome": false,
+        "trackRecordVsOpponent": null
+      }
+    },
+    {
+      "id": "453",
+      "score": 9.65,
+      "factors": {
+        "epNext": 7.2,
+        "ownForm": 7.2,
+        "teamForm": 0.68,
+        "opponentForm": 0.71,
+        "venueForm": 0.62,
+        "venueFormSource": "current season",
+        "opponentVenueForm": 0.62,
+        "fixtureLoad": 2,
+        "opponent": "Brentford",
         "isHome": false,
         "trackRecordVsOpponent": null
       }
@@ -484,10 +479,10 @@
           "managerChange": null
         }
       },
-      "homeWinPct": 60,
+      "homeWinPct": 57,
       "drawPct": 23,
-      "awayWinPct": 17,
-      "predictedScore": "2.0 \u2014 0.7",
+      "awayWinPct": 20,
+      "predictedScore": "1.9 \u2014 0.8",
       "factors": {
         "homeForm": 0.63,
         "awayForm": 0.19,
@@ -497,7 +492,7 @@
           "awayWins": 4,
           "meetings": 5
         },
-        "homeAvailability": 0.96,
+        "homeAvailability": 0.62,
         "awayAvailability": 0.82,
         "homeTransferImpactM": -8.0,
         "awayTransferImpactM": -15.5
@@ -704,9 +699,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 44,
+        "homeWinPct": 45,
         "drawPct": 28,
-        "awayWinPct": 28
+        "awayWinPct": 27
       }
     },
     {
@@ -805,8 +800,8 @@
       "marketOdds": {
         "provider": "DraftKings",
         "homeWinPct": 70,
-        "drawPct": 18,
-        "awayWinPct": 12
+        "drawPct": 17,
+        "awayWinPct": 13
       }
     },
     {
@@ -834,9 +829,9 @@
           "managerChange": null
         }
       },
-      "homeWinPct": 43,
+      "homeWinPct": 44,
       "drawPct": 25,
-      "awayWinPct": 32,
+      "awayWinPct": 31,
       "predictedScore": "1.4 \u2014 1.2",
       "factors": {
         "homeForm": 0.51,
@@ -847,7 +842,7 @@
           "awayWins": 2,
           "meetings": 5
         },
-        "homeAvailability": 0.74,
+        "homeAvailability": 0.76,
         "awayAvailability": 0.94,
         "homeTransferImpactM": -3.8,
         "awayTransferImpactM": -22.0
@@ -2334,7 +2329,7 @@
       "nextFdr": 3,
       "nextFdrClass": "mid",
       "form": 0.51,
-      "fixtureLoad": 1,
+      "fixtureLoad": 2,
       "recentTransfers": {
         "in": 0,
         "out": 0,
@@ -2544,7 +2539,7 @@
       "nextFdr": 3,
       "nextFdrClass": "mid",
       "form": 0.34,
-      "fixtureLoad": 1,
+      "fixtureLoad": 2,
       "recentTransfers": {
         "in": 0,
         "out": 0,
@@ -4309,7 +4304,7 @@
       "nextFdr": 5,
       "nextFdrClass": "hard",
       "form": 0.28,
-      "fixtureLoad": 1,
+      "fixtureLoad": 2,
       "recentTransfers": {
         "in": 0,
         "out": 0,
@@ -4696,7 +4691,7 @@
       "nextFdr": 3,
       "nextFdrClass": "mid",
       "form": 0.4,
-      "fixtureLoad": 1,
+      "fixtureLoad": 2,
       "recentTransfers": {
         "in": 0,
         "out": 0,
@@ -5140,7 +5135,7 @@
       "avatar": "FW",
       "avatarClass": "orange-avatar",
       "price": "\u00a38.1m",
-      "owned": "36.5%",
+      "owned": "36.6%",
       "points": 82,
       "epNext": 7.2,
       "form": 7.2,
@@ -5161,37 +5156,6 @@
       "fixture": "vs Spurs (H)",
       "fdr": 3,
       "fdrClass": "mid"
-    },
-    "346": {
-      "id": 346,
-      "name": "Dominic Calvert-Lewin",
-      "shortName": "Calvert-Lewin",
-      "position": "FWD",
-      "team": "Leeds",
-      "avatar": "DC",
-      "avatarClass": "orange-avatar",
-      "price": "\u00a36.4m",
-      "owned": "27.0%",
-      "points": 72,
-      "epNext": 6.6,
-      "form": 6.6,
-      "minutes": 1299,
-      "goals": 7,
-      "assists": 2,
-      "xg": 7.57,
-      "xa": 0.74,
-      "valueScore": 11.2,
-      "tackles": 1,
-      "clearancesBlocksInterceptions": 15,
-      "recoveries": 34,
-      "saves": 0,
-      "cleanSheets": 7,
-      "positionPercentile": 47,
-      "teamStrengthHome": 3,
-      "teamStrengthAway": 4,
-      "fixture": "vs Fulham (H)",
-      "fdr": 2,
-      "fdrClass": "easy"
     },
     "572": {
       "id": 572,
@@ -5222,6 +5186,37 @@
       "teamStrengthAway": 3,
       "fixture": "vs Man City (A)",
       "fdr": 5,
+      "fdrClass": "hard"
+    },
+    "453": {
+      "id": 453,
+      "name": "Harvey Barnes",
+      "shortName": "Barnes",
+      "position": "MID",
+      "team": "Newcastle",
+      "avatar": "HB",
+      "avatarClass": "blue-avatar",
+      "price": "\u00a36.5m",
+      "owned": "24.0%",
+      "points": 80,
+      "epNext": 7.2,
+      "form": 7.2,
+      "minutes": 1321,
+      "goals": 6,
+      "assists": 3,
+      "xg": 4.73,
+      "xa": 1.69,
+      "valueScore": 12.3,
+      "tackles": 8,
+      "clearancesBlocksInterceptions": 17,
+      "recoveries": 59,
+      "saves": 0,
+      "cleanSheets": 4,
+      "positionPercentile": 61,
+      "teamStrengthHome": 3,
+      "teamStrengthAway": 3,
+      "fixture": "vs Brentford (A)",
+      "fdr": 4,
       "fdrClass": "hard"
     },
     "411": {
@@ -5295,7 +5290,7 @@
       "avatar": "MD",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.7m",
-      "owned": "53.5%",
+      "owned": "53.6%",
       "points": 91,
       "epNext": 3.2,
       "form": 3.2,
@@ -5512,7 +5507,7 @@
       "avatar": "AI",
       "avatarClass": "pink-avatar",
       "price": "\u00a39.3m",
-      "owned": "26.3%",
+      "owned": "26.2%",
       "points": 74,
       "epNext": 2.6,
       "form": 2.6,
@@ -5533,6 +5528,37 @@
       "fixture": "vs Spurs (H)",
       "fdr": 3,
       "fdrClass": "mid"
+    },
+    "346": {
+      "id": 346,
+      "name": "Dominic Calvert-Lewin",
+      "shortName": "Calvert-Lewin",
+      "position": "FWD",
+      "team": "Leeds",
+      "avatar": "DC",
+      "avatarClass": "orange-avatar",
+      "price": "\u00a36.4m",
+      "owned": "27.1%",
+      "points": 72,
+      "epNext": 4.9,
+      "form": 6.6,
+      "minutes": 1299,
+      "goals": 7,
+      "assists": 2,
+      "xg": 7.57,
+      "xa": 0.74,
+      "valueScore": 11.2,
+      "tackles": 1,
+      "clearancesBlocksInterceptions": 15,
+      "recoveries": 34,
+      "saves": 0,
+      "cleanSheets": 7,
+      "positionPercentile": 47,
+      "teamStrengthHome": 3,
+      "teamStrengthAway": 4,
+      "fixture": "vs Fulham (H)",
+      "fdr": 2,
+      "fdrClass": "easy"
     },
     "427": {
       "id": 427,
@@ -5698,7 +5724,7 @@
       "avatar": "JH",
       "avatarClass": "",
       "price": "\u00a35.9m",
-      "owned": "11.5%",
+      "owned": "11.6%",
       "points": 77,
       "epNext": 7.0,
       "form": 7.0,
@@ -5731,7 +5757,7 @@
       "price": "\u00a34.6m",
       "owned": "3.3%",
       "points": 68,
-      "epNext": 3.4,
+      "epNext": 2.5,
       "form": 3.4,
       "minutes": 1271,
       "goals": 1,
@@ -5853,7 +5879,7 @@
       "avatar": "JT",
       "avatarClass": "blue-avatar",
       "price": "\u00a35.2m",
-      "owned": "10.6%",
+      "owned": "10.7%",
       "points": 77,
       "epNext": 4.6,
       "form": 4.6,
@@ -5915,7 +5941,7 @@
       "avatar": "NJ",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.1m",
-      "owned": "31.6%",
+      "owned": "31.5%",
       "points": 81,
       "epNext": 5.4,
       "form": 5.4,
@@ -5977,7 +6003,7 @@
       "avatar": "FE",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.7m",
-      "owned": "31.5%",
+      "owned": "31.6%",
       "points": 80,
       "epNext": 3.8,
       "form": 3.8,
@@ -5999,37 +6025,6 @@
       "fdr": 2,
       "fdrClass": "easy"
     },
-    "453": {
-      "id": 453,
-      "name": "Harvey Barnes",
-      "shortName": "Barnes",
-      "position": "MID",
-      "team": "Newcastle",
-      "avatar": "HB",
-      "avatarClass": "blue-avatar",
-      "price": "\u00a36.5m",
-      "owned": "24.0%",
-      "points": 80,
-      "epNext": 7.2,
-      "form": 7.2,
-      "minutes": 1321,
-      "goals": 6,
-      "assists": 3,
-      "xg": 4.73,
-      "xa": 1.69,
-      "valueScore": 12.3,
-      "tackles": 8,
-      "clearancesBlocksInterceptions": 17,
-      "recoveries": 59,
-      "saves": 0,
-      "cleanSheets": 4,
-      "positionPercentile": 61,
-      "teamStrengthHome": 3,
-      "teamStrengthAway": 3,
-      "fixture": "vs Brentford (A)",
-      "fdr": 4,
-      "fdrClass": "hard"
-    },
     "334": {
       "id": 334,
       "name": "Tarik Muharemovi\u0107",
@@ -6039,7 +6034,7 @@
       "avatar": "TM",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.4m",
-      "owned": "13.4%",
+      "owned": "13.5%",
       "points": 79,
       "epNext": 4.6,
       "form": 4.6,
@@ -6070,7 +6065,7 @@
       "avatar": "M\u00d8",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.7m",
-      "owned": "16.7%",
+      "owned": "16.9%",
       "points": 75,
       "epNext": 5.0,
       "form": 5.0,
@@ -6132,7 +6127,7 @@
       "avatar": "MR",
       "avatarClass": "",
       "price": "\u00a38.0m",
-      "owned": "41.2%",
+      "owned": "41.3%",
       "points": 74,
       "epNext": 4.4,
       "form": 4.4,
@@ -6163,9 +6158,9 @@
       "avatar": "OM",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.6m",
-      "owned": "3.4%",
+      "owned": "3.3%",
       "points": 73,
-      "epNext": 5.2,
+      "epNext": 0.0,
       "form": 7.0,
       "minutes": 1204,
       "goals": 7,
@@ -6194,7 +6189,7 @@
       "avatar": "JP",
       "avatarClass": "",
       "price": "\u00a35.3m",
-      "owned": "22.7%",
+      "owned": "22.5%",
       "points": 72,
       "epNext": 2.2,
       "form": 3.0,
@@ -6256,7 +6251,7 @@
       "avatar": "JR",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.1m",
-      "owned": "4.6%",
+      "owned": "4.5%",
       "points": 71,
       "epNext": 6.4,
       "form": 6.4,
@@ -6473,7 +6468,7 @@
       "avatar": "MG",
       "avatarClass": "",
       "price": "\u00a38.0m",
-      "owned": "16.1%",
+      "owned": "16.0%",
       "points": 67,
       "epNext": 5.6,
       "form": 5.6,
@@ -6628,7 +6623,7 @@
       "avatar": "AJ",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.2m",
-      "owned": "6.5%",
+      "owned": "6.6%",
       "points": 64,
       "epNext": 4.8,
       "form": 4.8,
@@ -7248,7 +7243,7 @@
       "avatar": "TH",
       "avatarClass": "orange-avatar",
       "price": "\u00a34.1m",
-      "owned": "2.0%",
+      "owned": "2.1%",
       "points": 54,
       "epNext": 5.4,
       "form": 5.4,
@@ -8023,7 +8018,7 @@
       "avatar": "LD",
       "avatarClass": "blue-avatar",
       "price": "\u00a34.0m",
-      "owned": "5.4%",
+      "owned": "5.3%",
       "points": 41,
       "epNext": 2.6,
       "form": 2.6,
@@ -8550,7 +8545,7 @@
       "avatar": "ID",
       "avatarClass": "pink-avatar",
       "price": "\u00a33.8m",
-      "owned": "8.5%",
+      "owned": "8.4%",
       "points": 25,
       "epNext": 0.8,
       "form": 0.8,
@@ -9069,7 +9064,7 @@
       "fdrClass": "hard"
     }
   },
-  "totalManagers": 11433804,
+  "totalManagers": 11435724,
   "totalPlayers": 683,
   "priceMovement": {
     "risers": [
@@ -9279,11 +9274,11 @@
     },
     {
       "id": "165",
-      "status": "i",
-      "news": "Thigh injury - Unknown return date",
+      "status": "d",
+      "news": "Thigh injury - 75% chance of playing",
       "chanceThisRound": 0,
-      "chanceNextRound": 0,
-      "improving": false
+      "chanceNextRound": 75,
+      "improving": true
     },
     {
       "id": "204",
@@ -9295,25 +9290,25 @@
     },
     {
       "id": "295",
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "status": "i",
+      "news": "Thigh injury - Unknown return date",
       "chanceThisRound": 100,
+      "chanceNextRound": 0,
+      "improving": false
+    },
+    {
+      "id": "332",
+      "status": "d",
+      "news": "Knock - 75% chance of playing",
+      "chanceThisRound": null,
       "chanceNextRound": 75,
       "improving": false
     },
     {
-      "id": "356",
+      "id": "346",
       "status": "d",
-      "news": "Knee injury - 50% chance of playing",
-      "chanceThisRound": 50,
-      "chanceNextRound": 50,
-      "improving": false
-    },
-    {
-      "id": "428",
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
-      "chanceThisRound": null,
+      "news": "Knock - 75% chance of playing",
+      "chanceThisRound": 100,
       "chanceNextRound": 75,
       "improving": false
     }
@@ -9354,45 +9349,45 @@
     "rising": [
       {
         "id": "15",
-        "netTransfersEvent": 235200
+        "netTransfersEvent": 251852
       },
       {
         "id": "60",
-        "netTransfersEvent": 199152
-      },
-      {
-        "id": "346",
-        "netTransfersEvent": 171053
+        "netTransfersEvent": 210389
       },
       {
         "id": "334",
-        "netTransfersEvent": 169808
+        "netTransfersEvent": 177961
+      },
+      {
+        "id": "346",
+        "netTransfersEvent": 173351
       },
       {
         "id": "79",
-        "netTransfersEvent": 109048
+        "netTransfersEvent": 119043
       }
     ],
     "falling": [
       {
         "id": "379",
-        "netTransfersEvent": -242958
+        "netTransfersEvent": -253196
       },
       {
         "id": "31",
-        "netTransfersEvent": -227827
+        "netTransfersEvent": -236116
       },
       {
         "id": "112",
-        "netTransfersEvent": -199942
+        "netTransfersEvent": -217740
       },
       {
         "id": "356",
-        "netTransfersEvent": -124076
+        "netTransfersEvent": -129630
       },
       {
         "id": "399",
-        "netTransfersEvent": -112052
+        "netTransfersEvent": -114840
       }
     ]
   }
