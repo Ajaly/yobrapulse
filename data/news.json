@@ -1,18 +1,81 @@
 {
-  "generatedAt": "2026-12-18T19:25:52.923793+00:00",
+  "generatedAt": "2026-12-18T23:16:23.834038+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
     {
-      "title": "West Brom vs Sheff Utd team news LIVE!",
+      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
       "description": "",
-      "link": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/live/560760",
+      "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
       "source": "Sky Sports",
       "category": "club",
       "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T19:01:00+00:00"
+      "pubDateISO": "2026-12-18T22:34:00+00:00"
+    },
+    {
+      "title": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
+      "description": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "source": "Sky Sports",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-18T22:30:00+00:00"
+    },
+    {
+      "title": "West Brom beat lacklustre Sheff Utd to go third",
+      "description": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves with a 2-0 win over lacklustre Sheffield United at the Hawthorns.",
+      "link": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
+      "source": "Sky Sports",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-18T22:00:00+00:00"
+    },
+    {
+      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+      "description": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-18T21:46:09+00:00"
+    },
+    {
+      "title": "EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
+      "description": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "source": "Sky Sports",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-18T21:39:00+00:00"
+    },
+    {
+      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+      "description": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
+      "source": "BBC Sport",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-18T21:17:26+00:00"
+    },
+    {
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "description": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo",
+      "source": "BBC Sport",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-18T20:53:24+00:00"
+    },
+    {
+      "title": "The future is now? Breaking down Netflix's \u00a33.1bn World Cup swoop",
+      "description": "BBC Sport looks at Netflix's \u00a33.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
+      "source": "BBC Sport",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-18T20:14:31+00:00"
     },
     {
       "title": "VAR Review: Were penalties involving Rangers, Hibs, Celtic, Hearts & more right?",
@@ -33,15 +96,6 @@
       "pubDateISO": "2026-12-18T18:50:00+00:00"
     },
     {
-      "title": "The future is now? Breaking down Netflix's \u00a33.1bn World Cup swoop",
-      "description": "BBC Sport looks at Netflix's \u00a33.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
-      "source": "BBC Sport",
-      "category": "transfer",
-      "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-18T18:24:59+00:00"
-    },
-    {
       "title": "Montrose 'extremely disappointed' at 10-match Lyons ban",
       "description": "Montrose express \"extreme disappointment\" after Blair Lyons was banned for 10 matches for alleged use of offensive, abusive and insulting language.",
       "link": "https://www.bbc.co.uk/sport/football/articles/c6regeznjvpdo",
@@ -58,60 +112,6 @@
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-18T17:27:00+00:00"
-    },
-    {
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "description": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T17:19:03+00:00"
-    },
-    {
-      "title": "Curtis' new Rangers deal 'means everything'",
-      "description": "Findlay Curtis says his new contract at Rangers \"means everything\" after agreeing to stay until the summer of 2029.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq3dgdvd9002o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T17:13:49+00:00"
-    },
-    {
-      "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
-      "description": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T17:02:26+00:00"
-    },
-    {
-      "title": "Why Arsenal spent \u00a3850k to make Cushing head coach",
-      "description": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for \u00a3850,000.",
-      "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T17:00:07+00:00"
-    },
-    {
-      "title": "Why Arsenal spent \u00a3850k to make Cushing head coach",
-      "description": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for \u00a3850,000.",
-      "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T17:00:07+00:00"
-    },
-    {
-      "title": "Arsenal Women appoint Cushing",
-      "description": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
-      "link": "https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T17:00:00+00:00"
     }
   ]
 }

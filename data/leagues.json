@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:25:54.305238+00:00",
+  "generatedAt": "2026-12-18T23:16:24.834707+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -1002,11 +1002,11 @@
           "rank": 2,
           "team": "Internazionale",
           "shortTeam": "Inter Milan",
-          "played": 15,
-          "wins": 10,
+          "played": 16,
+          "wins": 11,
           "draws": 4,
           "losses": 1,
-          "points": 34
+          "points": 37
         },
         {
           "rank": 3,
@@ -1132,10 +1132,10 @@
           "rank": 15,
           "team": "Lecce",
           "shortTeam": "Lecce",
-          "played": 15,
+          "played": 16,
           "wins": 4,
           "draws": 1,
-          "losses": 10,
+          "losses": 11,
           "points": 13
         },
         {
@@ -1491,6 +1491,16 @@
         },
         {
           "rank": 2,
+          "team": "Bayern Munich",
+          "shortTeam": "Bayern",
+          "played": 14,
+          "wins": 8,
+          "draws": 5,
+          "losses": 1,
+          "points": 29
+        },
+        {
+          "rank": 3,
           "team": "Bayer Leverkusen",
           "shortTeam": "Leverkusen",
           "played": 13,
@@ -1500,7 +1510,7 @@
           "points": 28
         },
         {
-          "rank": 3,
+          "rank": 4,
           "team": "SC Freiburg",
           "shortTeam": "Freiburg",
           "played": 13,
@@ -1508,16 +1518,6 @@
           "draws": 3,
           "losses": 2,
           "points": 27
-        },
-        {
-          "rank": 4,
-          "team": "Bayern Munich",
-          "shortTeam": "Bayern",
-          "played": 13,
-          "wins": 7,
-          "draws": 5,
-          "losses": 1,
-          "points": 26
         },
         {
           "rank": 5,
@@ -1543,10 +1543,10 @@
           "rank": 7,
           "team": "Werder Bremen",
           "shortTeam": "Bremen",
-          "played": 13,
+          "played": 14,
           "wins": 5,
           "draws": 4,
-          "losses": 4,
+          "losses": 5,
           "points": 19
         },
         {
@@ -1849,16 +1849,16 @@
           "name": "Borussia Dortmund"
         },
         {
+          "id": "132",
+          "name": "Bayern Munich"
+        },
+        {
           "id": "131",
           "name": "Bayer Leverkusen"
         },
         {
           "id": "126",
           "name": "SC Freiburg"
-        },
-        {
-          "id": "132",
-          "name": "Bayern Munich"
         },
         {
           "id": "11420",
