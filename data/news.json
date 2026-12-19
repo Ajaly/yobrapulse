@@ -1,10 +1,19 @@
 {
-  "generatedAt": "2026-12-18T23:16:23.834038+00:00",
+  "generatedAt": "2026-12-19T03:29:17.776949+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+      "description": "The top stories and transfer rumours from Saturday's newspapers...",
+      "link": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+      "source": "Sky Sports",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-18T23:18:00+00:00"
+    },
     {
       "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
       "description": "",
@@ -103,15 +112,6 @@
       "category": "club",
       "categoryLabel": "Club news",
       "pubDateISO": "2026-12-18T17:40:10+00:00"
-    },
-    {
-      "title": "Hull City under investigation by Independent Football Regulator",
-      "description": "The&#160;Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
-      "link": "https://www.skysports.com/football/news/11095/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
-      "source": "Sky Sports",
-      "category": "transfer",
-      "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-18T17:27:00+00:00"
     }
   ]
 }
