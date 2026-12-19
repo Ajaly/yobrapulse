@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:48:09.144785+00:00",
+  "generatedAt": "2026-12-19T15:17:53.448623+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -50,14 +50,24 @@
           "rank": 5,
           "team": "Brentford",
           "shortTeam": "Brentford",
-          "played": 15,
+          "played": 16,
           "wins": 6,
           "draws": 7,
-          "losses": 2,
+          "losses": 3,
           "points": 25
         },
         {
           "rank": 6,
+          "team": "Newcastle United",
+          "shortTeam": "Newcastle",
+          "played": 16,
+          "wins": 7,
+          "draws": 4,
+          "losses": 5,
+          "points": 25
+        },
+        {
+          "rank": 7,
           "team": "Hull City",
           "shortTeam": "Hull",
           "played": 15,
@@ -67,7 +77,7 @@
           "points": 24
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Leeds United",
           "shortTeam": "Leeds",
           "played": 15,
@@ -77,7 +87,7 @@
           "points": 24
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Chelsea",
           "shortTeam": "Chelsea",
           "played": 15,
@@ -87,23 +97,13 @@
           "points": 23
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Aston Villa",
           "shortTeam": "Aston Villa",
           "played": 15,
           "wins": 5,
           "draws": 7,
           "losses": 3,
-          "points": 22
-        },
-        {
-          "rank": 10,
-          "team": "Newcastle United",
-          "shortTeam": "Newcastle",
-          "played": 15,
-          "wins": 6,
-          "draws": 4,
-          "losses": 5,
           "points": 22
         },
         {
@@ -432,6 +432,10 @@
           "name": "Brentford"
         },
         {
+          "id": "361",
+          "name": "Newcastle United"
+        },
+        {
           "id": "306",
           "name": "Hull City"
         },
@@ -446,10 +450,6 @@
         {
           "id": "362",
           "name": "Aston Villa"
-        },
-        {
-          "id": "361",
-          "name": "Newcastle United"
         },
         {
           "id": "349",
@@ -541,11 +541,11 @@
           "rank": 5,
           "team": "Sevilla",
           "shortTeam": "Sevilla",
-          "played": 16,
-          "wins": 7,
+          "played": 17,
+          "wins": 8,
           "draws": 5,
           "losses": 4,
-          "points": 26
+          "points": 29
         },
         {
           "rank": 6,
@@ -591,10 +591,10 @@
           "rank": 10,
           "team": "Racing Santander",
           "shortTeam": "Racing",
-          "played": 16,
+          "played": 17,
           "wins": 6,
           "draws": 3,
-          "losses": 7,
+          "losses": 8,
           "points": 21
         },
         {
