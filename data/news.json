@@ -1,10 +1,91 @@
 {
-  "generatedAt": "2026-12-19T03:29:17.776949+00:00",
+  "generatedAt": "2026-12-19T09:48:08.429505+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+      "description": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-19T09:40:07+00:00"
+    },
+    {
+      "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
+      "description": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "source": "Sky Sports",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-19T09:23:00+00:00"
+    },
+    {
+      "title": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
+      "description": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "source": "Sky Sports",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-19T09:05:00+00:00"
+    },
+    {
+      "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
+      "description": "Rangers striker Danilo's Botafogo loan future is in doubt after relegation, Haissem Hassan is told what he must do to become a Celtic regular, while Dundee United hand a trial to left-back Matias Rale.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmd717epjp9go",
+      "source": "BBC Sport",
+      "category": "injury",
+      "categoryLabel": "Injury",
+      "pubDateISO": "2026-12-19T08:12:45+00:00"
+    },
+    {
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "description": "BBC Sport analyses the evolution of Manchester City\u2019s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-19T07:39:44+00:00"
+    },
+    {
+      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "description": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-19T07:34:41+00:00"
+    },
+    {
+      "title": "Gauld captains Whitecaps to first MLS Cup victory",
+      "description": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-19T07:34:41+00:00"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-19T06:30:52+00:00"
+    },
+    {
+      "title": "The people in football with a mission to save lives",
+      "description": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-19T06:18:18+00:00"
+    },
     {
       "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
       "description": "The top stories and transfer rumours from Saturday's newspapers...",
@@ -13,24 +94,6 @@
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-18T23:18:00+00:00"
-    },
-    {
-      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T22:34:00+00:00"
-    },
-    {
-      "title": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T22:30:00+00:00"
     },
     {
       "title": "West Brom beat lacklustre Sheff Utd to go third",
@@ -49,69 +112,6 @@
       "category": "club",
       "categoryLabel": "Club news",
       "pubDateISO": "2026-12-18T21:46:09+00:00"
-    },
-    {
-      "title": "EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T21:39:00+00:00"
-    },
-    {
-      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-      "description": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
-      "source": "BBC Sport",
-      "category": "transfer",
-      "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-18T21:17:26+00:00"
-    },
-    {
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "description": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo",
-      "source": "BBC Sport",
-      "category": "transfer",
-      "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-18T20:53:24+00:00"
-    },
-    {
-      "title": "The future is now? Breaking down Netflix's \u00a33.1bn World Cup swoop",
-      "description": "BBC Sport looks at Netflix's \u00a33.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
-      "source": "BBC Sport",
-      "category": "transfer",
-      "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-18T20:14:31+00:00"
-    },
-    {
-      "title": "VAR Review: Were penalties involving Rangers, Hibs, Celtic, Hearts & more right?",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13429187/scottish-football-var-review-scottish-premiership-league-cup-scottish-cup-decisions-analysed",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T19:00:00+00:00"
-    },
-    {
-      "title": "'Our owner's favourite is Mbappe!' Andrews hits back at Hull's Carvalho talk",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T18:50:00+00:00"
-    },
-    {
-      "title": "Montrose 'extremely disappointed' at 10-match Lyons ban",
-      "description": "Montrose express \"extreme disappointment\" after Blair Lyons was banned for 10 matches for alleged use of offensive, abusive and insulting language.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6regeznjvpdo",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-18T17:40:10+00:00"
     }
   ]
 }
