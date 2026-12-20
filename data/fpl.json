@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:42:24.207174+00:00",
+  "generatedAt": "2026-12-20T01:37:02.647472+00:00",
   "source": "Fantasy Premier League API (fantasy.premierleague.com)",
   "currentSeason": "2026/27",
   "gameweek": {
@@ -158,11 +158,11 @@
     "8",
     "154",
     "53",
+    "586",
     "579",
     "13",
     "82",
     "31",
-    "586",
     "428",
     "230",
     "496",
@@ -432,8 +432,8 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 45,
-        "drawPct": 28,
+        "homeWinPct": 44,
+        "drawPct": 29,
         "awayWinPct": 27
       }
     },
@@ -609,50 +609,6 @@
   "otherLeaguePredictions": {
     "La Liga": [
       {
-        "id": "401882758",
-        "home": "Sevilla",
-        "away": "Racing Santander",
-        "kickoffISO": "2026-12-19T13:00Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 13:00 UTC",
-        "hasRealStrengthData": false,
-        "homeWinPct": 45,
-        "drawPct": 25,
-        "awayWinPct": 30
-      },
-      {
-        "id": "401882757",
-        "home": "Valencia",
-        "away": "Espanyol",
-        "kickoffISO": "2026-12-19T15:15Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 15:15 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 46,
-        "drawPct": 25,
-        "awayWinPct": 29
-      },
-      {
-        "id": "401882760",
-        "home": "Osasuna",
-        "away": "Villarreal",
-        "kickoffISO": "2026-12-19T17:30Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 17:30 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 36,
-        "drawPct": 27,
-        "awayWinPct": 37
-      },
-      {
-        "id": "401882762",
-        "home": "Barcelona",
-        "away": "Real Sociedad",
-        "kickoffISO": "2026-12-19T20:00Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 20:00 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 60,
-        "drawPct": 22,
-        "awayWinPct": 18
-      },
-      {
         "id": "401882759",
         "home": "Rayo Vallecano",
         "away": "M\u00e1laga",
@@ -717,42 +673,53 @@
         "homeWinPct": 40,
         "drawPct": 26,
         "awayWinPct": 34
+      },
+      {
+        "id": "401882750",
+        "home": "Rayo Vallecano",
+        "away": "Atl\u00e9tico Madrid",
+        "kickoffISO": "2027-01-02T13:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 13:00 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 39,
+        "drawPct": 26,
+        "awayWinPct": 35
+      },
+      {
+        "id": "401882753",
+        "home": "Levante",
+        "away": "Valencia",
+        "kickoffISO": "2027-01-02T15:15Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 15:15 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 43,
+        "drawPct": 25,
+        "awayWinPct": 32
+      },
+      {
+        "id": "401882748",
+        "home": "Real Sociedad",
+        "away": "Osasuna",
+        "kickoffISO": "2027-01-02T17:30Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 17:30 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 46,
+        "drawPct": 25,
+        "awayWinPct": 29
+      },
+      {
+        "id": "401882754",
+        "home": "Espanyol",
+        "away": "Barcelona",
+        "kickoffISO": "2027-01-02T20:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 20:00 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 30,
+        "drawPct": 28,
+        "awayWinPct": 42
       }
     ],
     "Serie A": [
-      {
-        "id": "401874973",
-        "home": "Sassuolo",
-        "away": "Parma",
-        "kickoffISO": "2026-12-19T14:00Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 14:00 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 46,
-        "drawPct": 25,
-        "awayWinPct": 29
-      },
-      {
-        "id": "401875044",
-        "home": "AC Milan",
-        "away": "Como",
-        "kickoffISO": "2026-12-19T17:00Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 17:00 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 45,
-        "drawPct": 25,
-        "awayWinPct": 30
-      },
-      {
-        "id": "401874813",
-        "home": "AS Roma",
-        "away": "Juventus",
-        "kickoffISO": "2026-12-19T19:45Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 19:45 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 46,
-        "drawPct": 25,
-        "awayWinPct": 29
-      },
       {
         "id": "401874836",
         "home": "Fiorentina",
@@ -807,64 +774,64 @@
         "homeWinPct": 40,
         "drawPct": 26,
         "awayWinPct": 34
+      },
+      {
+        "id": "401875057",
+        "home": "Cagliari",
+        "away": "Genoa",
+        "kickoffISO": "2027-01-02T11:30Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 11:30 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 46,
+        "drawPct": 25,
+        "awayWinPct": 29
+      },
+      {
+        "id": "401875014",
+        "home": "Fiorentina",
+        "away": "Lazio",
+        "kickoffISO": "2027-01-02T14:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 14:00 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 41,
+        "drawPct": 26,
+        "awayWinPct": 33
+      },
+      {
+        "id": "401875042",
+        "home": "Torino",
+        "away": "Venezia",
+        "kickoffISO": "2027-01-02T14:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 14:00 UTC",
+        "hasRealStrengthData": false,
+        "homeWinPct": 45,
+        "drawPct": 25,
+        "awayWinPct": 30
+      },
+      {
+        "id": "401875076",
+        "home": "AS Roma",
+        "away": "Frosinone",
+        "kickoffISO": "2027-01-02T17:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 17:00 UTC",
+        "hasRealStrengthData": false,
+        "homeWinPct": 45,
+        "drawPct": 25,
+        "awayWinPct": 30
+      },
+      {
+        "id": "401874986",
+        "home": "Monza",
+        "away": "AC Milan",
+        "kickoffISO": "2027-01-02T19:45Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 19:45 UTC",
+        "hasRealStrengthData": false,
+        "homeWinPct": 45,
+        "drawPct": 25,
+        "awayWinPct": 30
       }
     ],
     "Bundesliga": [
-      {
-        "id": "401884698",
-        "home": "Bayer Leverkusen",
-        "away": "Eintracht Frankfurt",
-        "kickoffISO": "2026-12-19T14:30Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 14:30 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 50,
-        "drawPct": 24,
-        "awayWinPct": 26
-      },
-      {
-        "id": "401884696",
-        "home": "FC Augsburg",
-        "away": "SC Paderborn 07",
-        "kickoffISO": "2026-12-19T14:30Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 14:30 UTC",
-        "hasRealStrengthData": false,
-        "homeWinPct": 45,
-        "drawPct": 25,
-        "awayWinPct": 30
-      },
-      {
-        "id": "401884695",
-        "home": "Mainz",
-        "away": "FC Cologne",
-        "kickoffISO": "2026-12-19T14:30Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 14:30 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 48,
-        "drawPct": 25,
-        "awayWinPct": 27
-      },
-      {
-        "id": "401884692",
-        "home": "SV Elversberg",
-        "away": "Hamburg SV",
-        "kickoffISO": "2026-12-19T14:30Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 14:30 UTC",
-        "hasRealStrengthData": false,
-        "homeWinPct": 45,
-        "drawPct": 25,
-        "awayWinPct": 30
-      },
-      {
-        "id": "401884699",
-        "home": "RB Leipzig",
-        "away": "Borussia Dortmund",
-        "kickoffISO": "2026-12-19T17:30Z",
-        "kickoffLabel": "Sat 19 Dec \u00b7 17:30 UTC",
-        "hasRealStrengthData": true,
-        "homeWinPct": 42,
-        "drawPct": 25,
-        "awayWinPct": 33
-      },
       {
         "id": "401884697",
         "home": "SC Freiburg",
@@ -899,7 +866,63 @@
         "awayWinPct": 30
       }
     ],
-    "Ligue 1": []
+    "Ligue 1": [
+      {
+        "id": "401876367",
+        "home": "Brest",
+        "away": "Marseille",
+        "kickoffISO": "2027-01-02T16:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 16:00 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 38,
+        "drawPct": 26,
+        "awayWinPct": 36
+      },
+      {
+        "id": "401876363",
+        "home": "AS Monaco",
+        "away": "Nice",
+        "kickoffISO": "2027-01-02T20:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 20:00 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 53,
+        "drawPct": 24,
+        "awayWinPct": 23
+      },
+      {
+        "id": "401876364",
+        "home": "Lorient",
+        "away": "AJ Auxerre",
+        "kickoffISO": "2027-01-02T20:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 20:00 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 49,
+        "drawPct": 24,
+        "awayWinPct": 27
+      },
+      {
+        "id": "401876361",
+        "home": "Toulouse",
+        "away": "Angers",
+        "kickoffISO": "2027-01-02T20:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 20:00 UTC",
+        "hasRealStrengthData": true,
+        "homeWinPct": 48,
+        "drawPct": 24,
+        "awayWinPct": 28
+      },
+      {
+        "id": "401876360",
+        "home": "Troyes",
+        "away": "Stade Rennais",
+        "kickoffISO": "2027-01-02T20:00Z",
+        "kickoffLabel": "Sat 02 Jan \u00b7 20:00 UTC",
+        "hasRealStrengthData": false,
+        "homeWinPct": 45,
+        "drawPct": 25,
+        "awayWinPct": 30
+      }
+    ]
   },
   "teams": [
     {
@@ -1265,7 +1288,7 @@
         }
       ],
       "squadRating": 4.32,
-      "squadValue": "\u00a3183.8m",
+      "squadValue": "\u00a3183.7m",
       "leagueRank": 9,
       "strengthHome": 3,
       "strengthAway": 3,
@@ -1435,7 +1458,7 @@
         }
       ],
       "squadRating": 4.39,
-      "squadValue": "\u00a3149.9m",
+      "squadValue": "\u00a3150.0m",
       "leagueRank": 8,
       "strengthHome": 3,
       "strengthAway": 3,
@@ -1605,7 +1628,7 @@
         }
       ],
       "squadRating": 4.66,
-      "squadValue": "\u00a3144.5m",
+      "squadValue": "\u00a3144.6m",
       "leagueRank": 4,
       "strengthHome": 3,
       "strengthAway": 4,
@@ -1815,7 +1838,7 @@
         }
       ],
       "squadRating": 5.41,
-      "squadValue": "\u00a3185.6m",
+      "squadValue": "\u00a3185.7m",
       "leagueRank": 1,
       "strengthHome": 4,
       "strengthAway": 4,
@@ -2230,7 +2253,7 @@
         }
       ],
       "squadRating": 3.49,
-      "squadValue": "\u00a3167.5m",
+      "squadValue": "\u00a3167.4m",
       "leagueRank": 17,
       "strengthHome": 2,
       "strengthAway": 2,
@@ -2765,7 +2788,7 @@
         }
       ],
       "squadRating": 3.67,
-      "squadValue": "\u00a3140.4m",
+      "squadValue": "\u00a3140.3m",
       "leagueRank": 15,
       "strengthHome": 2,
       "strengthAway": 2,
@@ -3004,8 +3027,8 @@
           "position": "MID"
         }
       ],
-      "squadRating": 4.46,
-      "squadValue": "\u00a3193.3m",
+      "squadRating": 4.47,
+      "squadValue": "\u00a3193.2m",
       "leagueRank": 7,
       "strengthHome": 3,
       "strengthAway": 3,
@@ -3995,7 +4018,7 @@
         }
       ],
       "squadRating": 3.33,
-      "squadValue": "\u00a3181.9m",
+      "squadValue": "\u00a3181.8m",
       "leagueRank": 19,
       "strengthHome": 2,
       "strengthAway": 3,
@@ -4382,7 +4405,7 @@
         }
       ],
       "squadRating": 3.49,
-      "squadValue": "\u00a3154.6m",
+      "squadValue": "\u00a3154.5m",
       "leagueRank": 18,
       "strengthHome": 2,
       "strengthAway": 3,
@@ -4611,8 +4634,8 @@
           "position": "MID"
         }
       ],
-      "squadRating": 4.16,
-      "squadValue": "\u00a3205.9m",
+      "squadRating": 4.17,
+      "squadValue": "\u00a3205.7m",
       "leagueRank": 12,
       "strengthHome": 3,
       "strengthAway": 3,
@@ -4807,7 +4830,7 @@
         }
       ],
       "squadRating": 3.75,
-      "squadValue": "\u00a3159.7m",
+      "squadValue": "\u00a3159.6m",
       "leagueRank": 14,
       "strengthHome": 2,
       "strengthAway": 3,
@@ -4835,7 +4858,7 @@
       "avatar": "HB",
       "avatarClass": "blue-avatar",
       "price": "\u00a36.5m",
-      "owned": "23.4%",
+      "owned": "23.5%",
       "points": 98,
       "epNext": 9.0,
       "form": 9.0,
@@ -4863,7 +4886,7 @@
       "avatar": "DC",
       "avatarClass": "orange-avatar",
       "price": "\u00a36.4m",
-      "owned": "26.7%",
+      "owned": "26.8%",
       "points": 83,
       "epNext": 7.3,
       "form": 7.3,
@@ -4890,7 +4913,7 @@
       "team": "Man City",
       "avatar": "EH",
       "avatarClass": "pink-avatar",
-      "price": "\u00a315.8m",
+      "price": "\u00a315.9m",
       "owned": "78.6%",
       "points": 114,
       "epNext": 7.3,
@@ -4898,11 +4921,11 @@
       "minutes": 1429,
       "goals": 15,
       "assists": 0,
-      "xg": 12.58,
-      "xa": 1.09,
+      "xg": 12.68,
+      "xa": 1.08,
       "valueScore": 7.2,
       "tackles": 3,
-      "clearancesBlocksInterceptions": 26,
+      "clearancesBlocksInterceptions": 27,
       "recoveries": 30,
       "saves": 0,
       "cleanSheets": 4,
@@ -4949,7 +4972,7 @@
       "team": "Brighton",
       "avatar": "MD",
       "avatarClass": "pink-avatar",
-      "price": "\u00a35.7m",
+      "price": "\u00a35.8m",
       "owned": "54.2%",
       "points": 91,
       "epNext": 2.7,
@@ -4959,7 +4982,7 @@
       "assists": 4,
       "xg": 3.49,
       "xa": 2.87,
-      "valueScore": 16.0,
+      "valueScore": 15.7,
       "tackles": 24,
       "clearancesBlocksInterceptions": 23,
       "recoveries": 51,
@@ -5019,8 +5042,8 @@
       "minutes": 1321,
       "goals": 3,
       "assists": 8,
-      "xg": 3.51,
-      "xa": 3.85,
+      "xg": 3.52,
+      "xa": 3.87,
       "valueScore": 10.9,
       "tackles": 21,
       "clearancesBlocksInterceptions": 20,
@@ -5047,15 +5070,15 @@
       "minutes": 1096,
       "goals": 1,
       "assists": 7,
-      "xg": 1.24,
-      "xa": 1.82,
+      "xg": 1.31,
+      "xa": 1.83,
       "valueScore": 12.0,
       "tackles": 24,
       "clearancesBlocksInterceptions": 52,
       "recoveries": 52,
       "saves": 0,
       "cleanSheets": 3,
-      "positionPercentile": 85,
+      "positionPercentile": 83,
       "teamStrengthHome": 4,
       "teamStrengthAway": 5
     },
@@ -5160,17 +5183,17 @@
       "team": "Liverpool",
       "avatar": "AI",
       "avatarClass": "pink-avatar",
-      "price": "\u00a39.3m",
-      "owned": "24.5%",
+      "price": "\u00a39.2m",
+      "owned": "24.4%",
       "points": 76,
       "epNext": 2.5,
       "form": 2.5,
       "minutes": 1229,
       "goals": 7,
       "assists": 1,
-      "xg": 8.18,
+      "xg": 8.21,
       "xa": 0.65,
-      "valueScore": 8.2,
+      "valueScore": 8.3,
       "tackles": 4,
       "clearancesBlocksInterceptions": 9,
       "recoveries": 20,
@@ -5256,7 +5279,7 @@
       "goals": 1,
       "assists": 0,
       "xg": 1.11,
-      "xa": 0.13,
+      "xa": 0.12,
       "valueScore": 17.4,
       "tackles": 33,
       "clearancesBlocksInterceptions": 94,
@@ -5449,7 +5472,7 @@
       "team": "Liverpool",
       "avatar": "JJ",
       "avatarClass": "orange-avatar",
-      "price": "\u00a35.2m",
+      "price": "\u00a35.3m",
       "owned": "8.3%",
       "points": 70,
       "epNext": 4.3,
@@ -5459,7 +5482,7 @@
       "assists": 0,
       "xg": 1.1,
       "xa": 0.37,
-      "valueScore": 13.5,
+      "valueScore": 13.2,
       "tackles": 36,
       "clearancesBlocksInterceptions": 111,
       "recoveries": 58,
@@ -5608,7 +5631,7 @@
       "recoveries": 56,
       "saves": 0,
       "cleanSheets": 7,
-      "positionPercentile": 83,
+      "positionPercentile": 80,
       "teamStrengthHome": 3,
       "teamStrengthAway": 4
     },
@@ -5621,7 +5644,7 @@
       "avatar": "MT",
       "avatarClass": "",
       "price": "\u00a36.9m",
-      "owned": "37.5%",
+      "owned": "37.4%",
       "points": 84,
       "epNext": 4.3,
       "form": 4.3,
@@ -5809,7 +5832,7 @@
       "xa": 0.98,
       "valueScore": 14.4,
       "tackles": 20,
-      "clearancesBlocksInterceptions": 98,
+      "clearancesBlocksInterceptions": 99,
       "recoveries": 49,
       "saves": 0,
       "cleanSheets": 6,
@@ -5825,7 +5848,7 @@
       "team": "Bournemouth",
       "avatar": "AJ",
       "avatarClass": "orange-avatar",
-      "price": "\u00a35.2m",
+      "price": "\u00a35.3m",
       "owned": "7.4%",
       "points": 74,
       "epNext": 5.7,
@@ -5835,7 +5858,7 @@
       "assists": 0,
       "xg": 2.81,
       "xa": 0.76,
-      "valueScore": 14.2,
+      "valueScore": 14.0,
       "tackles": 29,
       "clearancesBlocksInterceptions": 144,
       "recoveries": 60,
@@ -5884,7 +5907,7 @@
       "team": "Brentford",
       "avatar": "KL",
       "avatarClass": "orange-avatar",
-      "price": "\u00a35.6m",
+      "price": "\u00a35.7m",
       "owned": "4.0%",
       "points": 73,
       "epNext": 5.7,
@@ -5894,7 +5917,7 @@
       "assists": 1,
       "xg": 2.91,
       "xa": 1.95,
-      "valueScore": 13.0,
+      "valueScore": 12.8,
       "tackles": 13,
       "clearancesBlocksInterceptions": 39,
       "recoveries": 61,
@@ -6061,7 +6084,7 @@
       "team": "Hull City",
       "avatar": "MB",
       "avatarClass": "orange-avatar",
-      "price": "\u00a35.1m",
+      "price": "\u00a35.0m",
       "owned": "7.0%",
       "points": 70,
       "epNext": 3.7,
@@ -6069,9 +6092,9 @@
       "minutes": 1071,
       "goals": 4,
       "assists": 4,
-      "xg": 3.27,
+      "xg": 3.31,
       "xa": 1.53,
-      "valueScore": 13.7,
+      "valueScore": 14.0,
       "tackles": 29,
       "clearancesBlocksInterceptions": 34,
       "recoveries": 40,
@@ -6261,6 +6284,34 @@
       "fdr": 4,
       "fdrClass": "hard"
     },
+    "586": {
+      "id": 586,
+      "name": "Nobel Mendy",
+      "shortName": "Mendy",
+      "position": "DEF",
+      "team": "Hull City",
+      "avatar": "NM",
+      "avatarClass": "orange-avatar",
+      "price": "\u00a34.1m",
+      "owned": "4.3%",
+      "points": 64,
+      "epNext": 5.0,
+      "form": 5.0,
+      "minutes": 1059,
+      "goals": 1,
+      "assists": 1,
+      "xg": 0.71,
+      "xa": 0.01,
+      "valueScore": 15.6,
+      "tackles": 22,
+      "clearancesBlocksInterceptions": 124,
+      "recoveries": 34,
+      "saves": 0,
+      "cleanSheets": 5,
+      "positionPercentile": 85,
+      "teamStrengthHome": 3,
+      "teamStrengthAway": 3
+    },
     "579": {
       "id": 579,
       "name": "Ronald Araujo",
@@ -6320,34 +6371,6 @@
       "fdr": 2,
       "fdrClass": "easy"
     },
-    "586": {
-      "id": 586,
-      "name": "Nobel Mendy",
-      "shortName": "Mendy",
-      "position": "DEF",
-      "team": "Hull City",
-      "avatar": "NM",
-      "avatarClass": "orange-avatar",
-      "price": "\u00a34.1m",
-      "owned": "4.3%",
-      "points": 62,
-      "epNext": 4.7,
-      "form": 4.7,
-      "minutes": 1059,
-      "goals": 1,
-      "assists": 1,
-      "xg": 0.71,
-      "xa": 0.01,
-      "valueScore": 15.1,
-      "tackles": 21,
-      "clearancesBlocksInterceptions": 124,
-      "recoveries": 34,
-      "saves": 0,
-      "cleanSheets": 5,
-      "positionPercentile": 78,
-      "teamStrengthHome": 3,
-      "teamStrengthAway": 3
-    },
     "428": {
       "id": 428,
       "name": "Matheus Santos Carneiro da Cunha",
@@ -6356,7 +6379,7 @@
       "team": "Man Utd",
       "avatar": "MS",
       "avatarClass": "",
-      "price": "\u00a37.8m",
+      "price": "\u00a37.7m",
       "owned": "5.5%",
       "points": 62,
       "epNext": 2.1,
@@ -6366,7 +6389,7 @@
       "assists": 4,
       "xg": 2.45,
       "xa": 1.52,
-      "valueScore": 7.9,
+      "valueScore": 8.1,
       "tackles": 16,
       "clearancesBlocksInterceptions": 6,
       "recoveries": 35,
@@ -6447,19 +6470,19 @@
       "avatar": "RC",
       "avatarClass": "pink-avatar",
       "price": "\u00a37.5m",
-      "owned": "18.6%",
+      "owned": "18.5%",
       "points": 60,
       "epNext": 1.0,
       "form": 1.0,
-      "minutes": 685,
+      "minutes": 686,
       "goals": 5,
       "assists": 2,
-      "xg": 2.23,
-      "xa": 2.04,
+      "xg": 2.21,
+      "xa": 2.03,
       "valueScore": 8.0,
       "tackles": 5,
       "clearancesBlocksInterceptions": 5,
-      "recoveries": 29,
+      "recoveries": 28,
       "saves": 0,
       "cleanSheets": 3,
       "positionPercentile": 97,
@@ -6600,8 +6623,8 @@
       "minutes": 778,
       "goals": 3,
       "assists": 3,
-      "xg": 1.97,
-      "xa": 2.37,
+      "xg": 1.98,
+      "xa": 2.52,
       "valueScore": 8.3,
       "tackles": 13,
       "clearancesBlocksInterceptions": 16,
@@ -6628,8 +6651,8 @@
       "minutes": 1302,
       "goals": 1,
       "assists": 2,
-      "xg": 0.65,
-      "xa": 2.59,
+      "xg": 0.67,
+      "xa": 2.61,
       "valueScore": 9.4,
       "tackles": 29,
       "clearancesBlocksInterceptions": 41,
@@ -6716,7 +6739,7 @@
       "goals": 3,
       "assists": 1,
       "xg": 2.98,
-      "xa": 2.51,
+      "xa": 2.53,
       "valueScore": 8.3,
       "tackles": 14,
       "clearancesBlocksInterceptions": 25,
@@ -6766,7 +6789,7 @@
       "team": "Aston Villa",
       "avatar": "JM",
       "avatarClass": "blue-avatar",
-      "price": "\u00a35.4m",
+      "price": "\u00a35.3m",
       "owned": "3.5%",
       "points": 56,
       "epNext": 2.0,
@@ -6776,7 +6799,7 @@
       "assists": 5,
       "xg": 3.47,
       "xa": 2.36,
-      "valueScore": 10.4,
+      "valueScore": 10.6,
       "tackles": 21,
       "clearancesBlocksInterceptions": 18,
       "recoveries": 62,
@@ -6798,7 +6821,7 @@
       "avatar": "VV",
       "avatarClass": "",
       "price": "\u00a36.4m",
-      "owned": "12.6%",
+      "owned": "12.5%",
       "points": 56,
       "epNext": 0.6,
       "form": 2.2,
@@ -6833,7 +6856,7 @@
       "minutes": 1156,
       "goals": 1,
       "assists": 5,
-      "xg": 3.45,
+      "xg": 3.42,
       "xa": 2.1,
       "valueScore": 10.0,
       "tackles": 15,
@@ -6948,7 +6971,7 @@
       "minutes": 1004,
       "goals": 3,
       "assists": 1,
-      "xg": 2.6,
+      "xg": 2.61,
       "xa": 2.27,
       "valueScore": 7.9,
       "tackles": 13,
@@ -7098,7 +7121,7 @@
       "xa": 1.22,
       "valueScore": 11.1,
       "tackles": 32,
-      "clearancesBlocksInterceptions": 36,
+      "clearancesBlocksInterceptions": 37,
       "recoveries": 50,
       "saves": 0,
       "cleanSheets": 7,
@@ -7304,7 +7327,7 @@
       "recoveries": 28,
       "saves": 0,
       "cleanSheets": 4,
-      "positionPercentile": 80,
+      "positionPercentile": 78,
       "teamStrengthHome": 2,
       "teamStrengthAway": 3,
       "fixture": "vs Crystal Palace (H)",
@@ -7382,7 +7405,7 @@
       "avatar": "IT",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.8m",
-      "owned": "8.0%",
+      "owned": "8.1%",
       "points": 46,
       "epNext": 2.7,
       "form": 2.7,
@@ -7480,7 +7503,7 @@
       "goals": 1,
       "assists": 4,
       "xg": 1.05,
-      "xa": 2.82,
+      "xa": 2.87,
       "valueScore": 5.9,
       "tackles": 10,
       "clearancesBlocksInterceptions": 7,
@@ -7563,7 +7586,7 @@
       "minutes": 703,
       "goals": 2,
       "assists": 3,
-      "xg": 1.15,
+      "xg": 1.12,
       "xa": 1.56,
       "valueScore": 5.3,
       "tackles": 8,
@@ -7595,7 +7618,7 @@
       "xa": 1.88,
       "valueScore": 5.2,
       "tackles": 21,
-      "clearancesBlocksInterceptions": 18,
+      "clearancesBlocksInterceptions": 17,
       "recoveries": 45,
       "saves": 0,
       "cleanSheets": 5,
@@ -7974,7 +7997,7 @@
       "team": "Man City",
       "avatar": "NO",
       "avatarClass": "pink-avatar",
-      "price": "\u00a36.2m",
+      "price": "\u00a36.1m",
       "owned": "7.4%",
       "points": 31,
       "epNext": 2.7,
@@ -7984,7 +8007,7 @@
       "assists": 1,
       "xg": 1.56,
       "xa": 0.7,
-      "valueScore": 5.0,
+      "valueScore": 5.1,
       "tackles": 12,
       "clearancesBlocksInterceptions": 15,
       "recoveries": 34,
@@ -8014,7 +8037,7 @@
       "xa": 1.19,
       "valueScore": 5.8,
       "tackles": 16,
-      "clearancesBlocksInterceptions": 14,
+      "clearancesBlocksInterceptions": 15,
       "recoveries": 40,
       "saves": 0,
       "cleanSheets": 3,
@@ -8563,11 +8586,53 @@
       "teamStrengthAway": 3
     }
   },
-  "totalManagers": 11453329,
+  "totalManagers": 11453696,
   "totalPlayers": 683,
   "priceMovement": {
-    "risers": [],
-    "fallers": []
+    "risers": [
+      {
+        "id": "566",
+        "changeEvent": 0.1
+      },
+      {
+        "id": "86",
+        "changeEvent": 0.1
+      },
+      {
+        "id": "115",
+        "changeEvent": 0.1
+      },
+      {
+        "id": "362",
+        "changeEvent": 0.1
+      },
+      {
+        "id": "411",
+        "changeEvent": 0.1
+      }
+    ],
+    "fallers": [
+      {
+        "id": "45",
+        "changeEvent": -0.1
+      },
+      {
+        "id": "286",
+        "changeEvent": -0.1
+      },
+      {
+        "id": "379",
+        "changeEvent": -0.1
+      },
+      {
+        "id": "387",
+        "changeEvent": -0.1
+      },
+      {
+        "id": "428",
+        "changeEvent": -0.1
+      }
+    ]
   },
   "gameweekPerformers": {
     "eventName": "Gameweek 16",
@@ -8655,8 +8720,8 @@
         "value": 12
       },
       {
-        "id": "400",
-        "value": 11
+        "id": "112",
+        "value": 12
       }
     ],
     "bonus": [
@@ -8806,45 +8871,45 @@
     "rising": [
       {
         "id": "346",
-        "netTransfersEvent": 69050
+        "netTransfersEvent": 79625
       },
       {
         "id": "453",
-        "netTransfersEvent": 50119
-      },
-      {
-        "id": "95",
-        "netTransfersEvent": 21299
-      },
-      {
-        "id": "15",
-        "netTransfersEvent": 20882
+        "netTransfersEvent": 55235
       },
       {
         "id": "106",
-        "netTransfersEvent": 20562
+        "netTransfersEvent": 23364
+      },
+      {
+        "id": "95",
+        "netTransfersEvent": 23309
+      },
+      {
+        "id": "15",
+        "netTransfersEvent": 23038
       }
     ],
     "falling": [
       {
         "id": "79",
-        "netTransfersEvent": -65298
+        "netTransfersEvent": -71835
       },
       {
         "id": "379",
-        "netTransfersEvent": -43390
+        "netTransfersEvent": -51347
       },
       {
         "id": "68",
-        "netTransfersEvent": -36792
+        "netTransfersEvent": -41203
       },
       {
         "id": "82",
-        "netTransfersEvent": -17779
+        "netTransfersEvent": -19228
       },
       {
         "id": "356",
-        "netTransfersEvent": -15023
+        "netTransfersEvent": -16578
       }
     ]
   }
