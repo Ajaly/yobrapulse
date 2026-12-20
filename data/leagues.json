@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:28:55.508053+00:00",
+  "generatedAt": "2026-12-20T13:59:16.362508+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -1062,11 +1062,11 @@
           "rank": 8,
           "team": "Bologna",
           "shortTeam": "Bologna",
-          "played": 15,
-          "wins": 6,
+          "played": 16,
+          "wins": 7,
           "draws": 4,
           "losses": 5,
-          "points": 22
+          "points": 25
         },
         {
           "rank": 9,
@@ -1152,10 +1152,10 @@
           "rank": 17,
           "team": "Fiorentina",
           "shortTeam": "Fiorentina",
-          "played": 15,
+          "played": 16,
           "wins": 3,
           "draws": 3,
-          "losses": 9,
+          "losses": 10,
           "points": 12
         },
         {
