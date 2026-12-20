@@ -1,10 +1,28 @@
 {
-  "generatedAt": "2026-12-20T01:37:03.245825+00:00",
+  "generatedAt": "2026-12-20T07:28:52.513168+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-20T07:02:56+00:00"
+    },
+    {
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+      "source": "BBC Sport",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-20T06:37:35+00:00"
+    },
     {
       "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
       "description": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
@@ -94,24 +112,6 @@
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-19T22:30:00+00:00"
-    },
-    {
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "description": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-19T21:58:13+00:00"
-    },
-    {
-      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-      "description": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-19T20:41:48+00:00"
     }
   ]
 }
