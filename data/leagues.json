@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:30:36.452054+00:00",
+  "generatedAt": "2026-12-22T01:09:05.169535+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -68,6 +68,16 @@
         },
         {
           "rank": 7,
+          "team": "Aston Villa",
+          "shortTeam": "Aston Villa",
+          "played": 16,
+          "wins": 6,
+          "draws": 7,
+          "losses": 3,
+          "points": 25
+        },
+        {
+          "rank": 8,
           "team": "Newcastle United",
           "shortTeam": "Newcastle",
           "played": 16,
@@ -77,7 +87,7 @@
           "points": 25
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Hull City",
           "shortTeam": "Hull",
           "played": 16,
@@ -87,17 +97,17 @@
           "points": 24
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Chelsea",
           "shortTeam": "Chelsea",
-          "played": 15,
+          "played": 16,
           "wins": 7,
           "draws": 2,
-          "losses": 6,
+          "losses": 7,
           "points": 23
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "AFC Bournemouth",
           "shortTeam": "Bournemouth",
           "played": 16,
@@ -105,16 +115,6 @@
           "draws": 5,
           "losses": 5,
           "points": 23
-        },
-        {
-          "rank": 11,
-          "team": "Aston Villa",
-          "shortTeam": "Aston Villa",
-          "played": 15,
-          "wins": 5,
-          "draws": 7,
-          "losses": 3,
-          "points": 22
         },
         {
           "rank": 12,
@@ -436,6 +436,10 @@
           "name": "Brentford"
         },
         {
+          "id": "362",
+          "name": "Aston Villa"
+        },
+        {
           "id": "361",
           "name": "Newcastle United"
         },
@@ -450,10 +454,6 @@
         {
           "id": "349",
           "name": "AFC Bournemouth"
-        },
-        {
-          "id": "362",
-          "name": "Aston Villa"
         },
         {
           "id": "367",
@@ -531,10 +531,10 @@
           "rank": 4,
           "team": "Real Betis",
           "shortTeam": "Betis",
-          "played": 16,
+          "played": 17,
           "wins": 9,
           "draws": 4,
-          "losses": 3,
+          "losses": 4,
           "points": 31
         },
         {
@@ -549,6 +549,16 @@
         },
         {
           "rank": 6,
+          "team": "Athletic Club",
+          "shortTeam": "Athletic",
+          "played": 17,
+          "wins": 7,
+          "draws": 6,
+          "losses": 4,
+          "points": 27
+        },
+        {
+          "rank": 7,
           "team": "Villarreal",
           "shortTeam": "Villarreal",
           "played": 17,
@@ -558,7 +568,7 @@
           "points": 27
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Real Sociedad",
           "shortTeam": "Real Sociedad",
           "played": 18,
@@ -566,16 +576,6 @@
           "draws": 1,
           "losses": 9,
           "points": 25
-        },
-        {
-          "rank": 8,
-          "team": "Athletic Club",
-          "shortTeam": "Athletic",
-          "played": 16,
-          "wins": 6,
-          "draws": 6,
-          "losses": 4,
-          "points": 24
         },
         {
           "rank": 9,
@@ -923,16 +923,16 @@
           "name": "Sevilla"
         },
         {
+          "id": "93",
+          "name": "Athletic Club"
+        },
+        {
           "id": "102",
           "name": "Villarreal"
         },
         {
           "id": "89",
           "name": "Real Sociedad"
-        },
-        {
-          "id": "93",
-          "name": "Athletic Club"
         },
         {
           "id": "96",
