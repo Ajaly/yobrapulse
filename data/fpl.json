@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:12:50.134763+00:00",
+  "generatedAt": "2026-12-23T21:46:11.334521+00:00",
   "source": "Fantasy Premier League API (fantasy.premierleague.com)",
   "currentSeason": "2026/27",
   "gameweek": {
@@ -50,7 +50,7 @@
     },
     {
       "id": "52",
-      "score": 11.34,
+      "score": 10.84,
       "factors": {
         "epNext": 8.4,
         "ownForm": 8.4,
@@ -59,7 +59,7 @@
         "venueForm": 0.42,
         "venueFormSource": "current season",
         "opponentVenueForm": 0.38,
-        "fixtureLoad": 2,
+        "fixtureLoad": 3,
         "opponent": "Leeds",
         "isHome": true,
         "trackRecordVsOpponent": null
@@ -282,7 +282,7 @@
           "venueForm": 0.42,
           "venueFormSource": "current season",
           "opponentVenueForm": 0.38,
-          "fixtureLoad": 2,
+          "fixtureLoad": 3,
           "opponent": "Leeds",
           "isHome": true,
           "trackRecordVsOpponent": null
@@ -642,9 +642,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 16,
+        "homeWinPct": 17,
         "drawPct": 21,
-        "awayWinPct": 63
+        "awayWinPct": 62
       }
     },
     {
@@ -692,7 +692,7 @@
           "awayWins": 4,
           "meetings": 5
         },
-        "homeAvailability": 0.85,
+        "homeAvailability": 0.86,
         "awayAvailability": 0.99,
         "homeTransferImpactM": 0,
         "awayTransferImpactM": -4.6
@@ -700,8 +700,8 @@
       "marketOdds": {
         "provider": "DraftKings",
         "homeWinPct": 25,
-        "drawPct": 24,
-        "awayWinPct": 51
+        "drawPct": 23,
+        "awayWinPct": 52
       }
     },
     {
@@ -799,9 +799,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 45,
+        "homeWinPct": 47,
         "drawPct": 25,
-        "awayWinPct": 30
+        "awayWinPct": 28
       }
     },
     {
@@ -842,7 +842,7 @@
           "awayWins": 3,
           "meetings": 5
         },
-        "homeAvailability": 0.67,
+        "homeAvailability": 0.66,
         "awayAvailability": 0.97,
         "homeTransferImpactM": -7.4,
         "awayTransferImpactM": 10.0
@@ -1607,7 +1607,7 @@
       "nextFdr": 3,
       "nextFdrClass": "mid",
       "form": 0.75,
-      "fixtureLoad": 2,
+      "fixtureLoad": 3,
       "recentTransfers": {
         "in": 0,
         "out": 0,
@@ -1777,7 +1777,7 @@
       "nextFdr": 3,
       "nextFdrClass": "mid",
       "form": 0.09,
-      "fixtureLoad": 2,
+      "fixtureLoad": 3,
       "recentTransfers": {
         "in": 0,
         "out": 0,
@@ -5183,7 +5183,7 @@
       "avatar": "HB",
       "avatarClass": "blue-avatar",
       "price": "\u00a36.6m",
-      "owned": "24.7%",
+      "owned": "24.8%",
       "points": 98,
       "epNext": 9.4,
       "form": 9.4,
@@ -5245,7 +5245,7 @@
       "avatar": "AE",
       "avatarClass": "",
       "price": "\u00a35.1m",
-      "owned": "3.4%",
+      "owned": "3.5%",
       "points": 73,
       "epNext": 8.4,
       "form": 8.4,
@@ -5369,7 +5369,7 @@
       "avatar": "BV",
       "avatarClass": "blue-avatar",
       "price": "\u00a35.0m",
-      "owned": "28.6%",
+      "owned": "28.7%",
       "points": 90,
       "epNext": 6.2,
       "form": 6.2,
@@ -5493,7 +5493,7 @@
       "avatar": "DR",
       "avatarClass": "blue-avatar",
       "price": "\u00a37.4m",
-      "owned": "11.6%",
+      "owned": "11.5%",
       "points": 67,
       "epNext": 2.8,
       "form": 2.8,
@@ -5524,7 +5524,7 @@
       "avatar": "DC",
       "avatarClass": "orange-avatar",
       "price": "\u00a36.5m",
-      "owned": "29.0%",
+      "owned": "29.1%",
       "points": 83,
       "epNext": 7.0,
       "form": 7.0,
@@ -5557,8 +5557,8 @@
       "price": "\u00a35.7m",
       "owned": "11.4%",
       "points": 76,
-      "epNext": 3.5,
-      "form": 3.5,
+      "epNext": 3.8,
+      "form": 3.8,
       "minutes": 1332,
       "goals": 7,
       "assists": 2,
@@ -5743,8 +5743,8 @@
       "price": "\u00a35.2m",
       "owned": "4.5%",
       "points": 47,
-      "epNext": 2.5,
-      "form": 2.5,
+      "epNext": 2.8,
+      "form": 2.8,
       "minutes": 993,
       "goals": 0,
       "assists": 2,
@@ -5868,7 +5868,7 @@
       "owned": "6.0%",
       "points": 63,
       "epNext": 0.0,
-      "form": 4.7,
+      "form": 4.4,
       "minutes": 1380,
       "goals": 0,
       "assists": 0,
@@ -6020,7 +6020,7 @@
       "avatar": "GD",
       "avatarClass": "",
       "price": "\u00a38.3m",
-      "owned": "30.8%",
+      "owned": "30.9%",
       "points": 85,
       "epNext": 3.6,
       "form": 3.6,
@@ -6082,7 +6082,7 @@
       "avatar": "MT",
       "avatarClass": "",
       "price": "\u00a36.8m",
-      "owned": "34.7%",
+      "owned": "34.5%",
       "points": 84,
       "epNext": 3.6,
       "form": 3.6,
@@ -6113,7 +6113,7 @@
       "avatar": "NJ",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.0m",
-      "owned": "30.4%",
+      "owned": "30.3%",
       "points": 83,
       "epNext": 5.4,
       "form": 5.4,
@@ -6144,7 +6144,7 @@
       "avatar": "FE",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.7m",
-      "owned": "29.6%",
+      "owned": "29.5%",
       "points": 82,
       "epNext": 3.0,
       "form": 3.0,
@@ -6363,8 +6363,8 @@
       "price": "\u00a35.7m",
       "owned": "4.4%",
       "points": 73,
-      "epNext": 5.7,
-      "form": 5.7,
+      "epNext": 3.6,
+      "form": 3.6,
       "minutes": 1217,
       "goals": 5,
       "assists": 1,
@@ -6456,8 +6456,8 @@
       "price": "\u00a36.7m",
       "owned": "6.7%",
       "points": 73,
-      "epNext": 3.8,
-      "form": 3.8,
+      "epNext": 4.2,
+      "form": 4.2,
       "minutes": 1411,
       "goals": 4,
       "assists": 2,
@@ -6642,8 +6642,8 @@
       "price": "\u00a34.7m",
       "owned": "6.6%",
       "points": 68,
-      "epNext": 4.3,
-      "form": 4.3,
+      "epNext": 4.0,
+      "form": 4.0,
       "minutes": 1350,
       "goals": 2,
       "assists": 0,
@@ -6671,10 +6671,10 @@
       "avatar": "DO",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.4m",
-      "owned": "4.3%",
+      "owned": "4.4%",
       "points": 68,
-      "epNext": 7.0,
-      "form": 7.0,
+      "epNext": 7.8,
+      "form": 7.8,
       "minutes": 893,
       "goals": 3,
       "assists": 5,
@@ -6733,7 +6733,7 @@
       "avatar": "RC",
       "avatarClass": "",
       "price": "\u00a35.5m",
-      "owned": "38.4%",
+      "owned": "38.3%",
       "points": 65,
       "epNext": 1.4,
       "form": 1.4,
@@ -6797,8 +6797,8 @@
       "price": "\u00a35.5m",
       "owned": "2.4%",
       "points": 64,
-      "epNext": 3.5,
-      "form": 3.5,
+      "epNext": 3.8,
+      "form": 3.8,
       "minutes": 1339,
       "goals": 0,
       "assists": 1,
@@ -6950,7 +6950,7 @@
       "avatar": "TH",
       "avatarClass": "orange-avatar",
       "price": "\u00a34.1m",
-      "owned": "2.5%",
+      "owned": "2.6%",
       "points": 62,
       "epNext": 6.0,
       "form": 6.0,
@@ -7105,10 +7105,10 @@
       "avatar": "MK",
       "avatarClass": "",
       "price": "\u00a34.5m",
-      "owned": "7.3%",
+      "owned": "7.4%",
       "points": 59,
-      "epNext": 4.2,
-      "form": 4.2,
+      "epNext": 3.8,
+      "form": 3.8,
       "minutes": 1281,
       "goals": 1,
       "assists": 1,
@@ -7200,8 +7200,8 @@
       "price": "\u00a36.1m",
       "owned": "11.1%",
       "points": 58,
-      "epNext": 0.3,
-      "form": 0.3,
+      "epNext": 1.2,
+      "form": 1.2,
       "minutes": 1119,
       "goals": 1,
       "assists": 1,
@@ -7229,7 +7229,7 @@
       "avatar": "CG",
       "avatarClass": "pink-avatar",
       "price": "\u00a37.0m",
-      "owned": "5.4%",
+      "owned": "5.5%",
       "points": 58,
       "epNext": 3.6,
       "form": 3.6,
@@ -7324,8 +7324,8 @@
       "price": "\u00a35.8m",
       "owned": "6.5%",
       "points": 57,
-      "epNext": 1.8,
-      "form": 1.8,
+      "epNext": 2.0,
+      "form": 2.0,
       "minutes": 1007,
       "goals": 4,
       "assists": 2,
@@ -7632,7 +7632,7 @@
       "avatar": "BT",
       "avatarClass": "blue-avatar",
       "price": "\u00a33.9m",
-      "owned": "6.1%",
+      "owned": "6.0%",
       "points": 50,
       "epNext": 3.0,
       "form": 3.0,
@@ -7665,8 +7665,8 @@
       "price": "\u00a34.5m",
       "owned": "2.1%",
       "points": 50,
-      "epNext": 1.3,
-      "form": 1.3,
+      "epNext": 1.4,
+      "form": 1.4,
       "minutes": 1326,
       "goals": 0,
       "assists": 1,
@@ -7849,7 +7849,7 @@
       "avatar": "AT",
       "avatarClass": "blue-avatar",
       "price": "\u00a35.4m",
-      "owned": "3.4%",
+      "owned": "3.3%",
       "points": 48,
       "epNext": 1.8,
       "form": 1.8,
@@ -7880,7 +7880,7 @@
       "avatar": "JP",
       "avatarClass": "blue-avatar",
       "price": "\u00a37.5m",
-      "owned": "24.7%",
+      "owned": "24.9%",
       "points": 48,
       "epNext": 0.2,
       "form": 0.2,
@@ -7913,8 +7913,8 @@
       "price": "\u00a35.5m",
       "owned": "7.7%",
       "points": 48,
-      "epNext": 1.5,
-      "form": 1.5,
+      "epNext": 1.6,
+      "form": 1.6,
       "minutes": 1440,
       "goals": 0,
       "assists": 0,
@@ -7942,10 +7942,10 @@
       "avatar": "IT",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.9m",
-      "owned": "9.7%",
+      "owned": "9.8%",
       "points": 46,
-      "epNext": 2.7,
-      "form": 2.7,
+      "epNext": 3.2,
+      "form": 3.2,
       "minutes": 1084,
       "goals": 3,
       "assists": 4,
@@ -8285,7 +8285,7 @@
       "price": "\u00a36.4m",
       "owned": "3.2%",
       "points": 38,
-      "epNext": 5.2,
+      "epNext": 0.0,
       "form": 7.0,
       "minutes": 489,
       "goals": 5,
@@ -8347,7 +8347,7 @@
       "price": "\u00a34.2m",
       "owned": "2.6%",
       "points": 36,
-      "epNext": 0.1,
+      "epNext": 0.2,
       "form": 0.4,
       "minutes": 1098,
       "goals": 2,
@@ -8872,7 +8872,7 @@
       "avatar": "RJ",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.2m",
-      "owned": "2.9%",
+      "owned": "2.8%",
       "points": 3,
       "epNext": 0.0,
       "form": 0.0,
@@ -9112,7 +9112,7 @@
       "fdrClass": "mid"
     }
   },
-  "totalManagers": 11470166,
+  "totalManagers": 11471072,
   "totalPlayers": 686,
   "priceMovement": {
     "risers": [
@@ -9331,17 +9331,17 @@
     {
       "id": "204",
       "status": "d",
-      "news": "Knee injury - 25% chance of playing",
+      "news": "Knee injury - 50% chance of playing",
       "chanceThisRound": 25,
-      "chanceNextRound": 25,
-      "improving": false
+      "chanceNextRound": 50,
+      "improving": true
     },
     {
       "id": "223",
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
+      "status": "i",
+      "news": "Hamstring injury - Unknown return date",
       "chanceThisRound": 100,
-      "chanceNextRound": 75,
+      "chanceNextRound": 0,
       "improving": false
     },
     {
@@ -9397,45 +9397,45 @@
     "rising": [
       {
         "id": "346",
-        "netTransfersEvent": 326215
+        "netTransfersEvent": 334796
       },
       {
         "id": "165",
-        "netTransfersEvent": 225938
+        "netTransfersEvent": 245106
       },
       {
         "id": "453",
-        "netTransfersEvent": 205170
+        "netTransfersEvent": 209967
       },
       {
         "id": "106",
-        "netTransfersEvent": 175913
+        "netTransfersEvent": 187324
       },
       {
         "id": "52",
-        "netTransfersEvent": 150639
+        "netTransfersEvent": 158638
       }
     ],
     "falling": [
       {
         "id": "79",
-        "netTransfersEvent": -386653
+        "netTransfersEvent": -405048
       },
       {
         "id": "68",
-        "netTransfersEvent": -307498
+        "netTransfersEvent": -322842
       },
       {
         "id": "379",
-        "netTransfersEvent": -215661
+        "netTransfersEvent": -224353
       },
       {
         "id": "8",
-        "netTransfersEvent": -178012
+        "netTransfersEvent": -185531
       },
       {
         "id": "480",
-        "netTransfersEvent": -84313
+        "netTransfersEvent": -88084
       }
     ]
   }
