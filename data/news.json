@@ -1,10 +1,28 @@
 {
-  "generatedAt": "2026-12-23T01:55:00.928529+00:00",
+  "generatedAt": "2026-12-23T08:10:24.592550+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-23T07:07:41+00:00"
+    },
+    {
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-23T06:57:24+00:00"
+    },
     {
       "title": "Ruiz leaves Brighton after only four months",
       "description": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
@@ -94,24 +112,6 @@
       "category": "club",
       "categoryLabel": "Club news",
       "pubDateISO": "2026-12-22T19:00:00+00:00"
-    },
-    {
-      "title": "Ipswich latest: England assistant Barry frontrunner to take over",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-22T18:33:00+00:00"
-    },
-    {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
-      "source": "BBC Sport",
-      "category": "injury",
-      "categoryLabel": "Injury",
-      "pubDateISO": "2026-12-22T17:58:06+00:00"
     }
   ]
 }
