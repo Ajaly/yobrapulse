@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:09:15.486178+00:00",
+  "generatedAt": "2026-12-24T09:43:40.958376+00:00",
   "source": "Fantasy Premier League API (fantasy.premierleague.com)",
   "currentSeason": "2026/27",
   "gameweek": {
@@ -5331,7 +5331,7 @@
       "avatar": "MD",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.8m",
-      "owned": "55.1%",
+      "owned": "55.2%",
       "points": 105,
       "epNext": 5.8,
       "form": 5.8,
@@ -6137,7 +6137,7 @@
       "avatar": "MT",
       "avatarClass": "",
       "price": "\u00a36.8m",
-      "owned": "34.4%",
+      "owned": "34.3%",
       "points": 84,
       "epNext": 3.6,
       "form": 3.6,
@@ -6168,7 +6168,7 @@
       "avatar": "NJ",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.0m",
-      "owned": "30.3%",
+      "owned": "30.2%",
       "points": 83,
       "epNext": 5.4,
       "form": 5.4,
@@ -6199,7 +6199,7 @@
       "avatar": "FE",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.7m",
-      "owned": "29.4%",
+      "owned": "29.2%",
       "points": 82,
       "epNext": 3.0,
       "form": 3.0,
@@ -6447,7 +6447,7 @@
       "avatar": "PL",
       "avatarClass": "",
       "price": "\u00a36.6m",
-      "owned": "5.4%",
+      "owned": "5.5%",
       "points": 73,
       "epNext": 6.2,
       "form": 6.2,
@@ -6478,7 +6478,7 @@
       "avatar": "JR",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.1m",
-      "owned": "4.1%",
+      "owned": "4.0%",
       "points": 73,
       "epNext": 3.6,
       "form": 4.8,
@@ -6695,7 +6695,7 @@
       "avatar": "KA",
       "avatarClass": "pink-avatar",
       "price": "\u00a34.7m",
-      "owned": "6.6%",
+      "owned": "6.7%",
       "points": 68,
       "epNext": 4.0,
       "form": 4.0,
@@ -6726,7 +6726,7 @@
       "avatar": "DO",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.4m",
-      "owned": "4.5%",
+      "owned": "4.6%",
       "points": 68,
       "epNext": 7.8,
       "form": 7.8,
@@ -7067,7 +7067,7 @@
       "avatar": "AK",
       "avatarClass": "",
       "price": "\u00a34.5m",
-      "owned": "16.5%",
+      "owned": "16.4%",
       "points": 61,
       "epNext": 2.8,
       "form": 2.8,
@@ -7935,7 +7935,7 @@
       "avatar": "JP",
       "avatarClass": "blue-avatar",
       "price": "\u00a37.5m",
-      "owned": "25.0%",
+      "owned": "25.1%",
       "points": 48,
       "epNext": 0.2,
       "form": 0.2,
@@ -8183,7 +8183,7 @@
       "avatar": "LD",
       "avatarClass": "blue-avatar",
       "price": "\u00a33.9m",
-      "owned": "5.0%",
+      "owned": "4.9%",
       "points": 42,
       "epNext": 2.0,
       "form": 2.6,
@@ -8338,7 +8338,7 @@
       "avatar": "JM",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.4m",
-      "owned": "3.2%",
+      "owned": "3.1%",
       "points": 38,
       "epNext": 0.0,
       "form": 7.0,
@@ -9144,7 +9144,7 @@
       "avatar": "MD",
       "avatarClass": "blue-avatar",
       "price": "\u00a33.8m",
-      "owned": "12.9%",
+      "owned": "13.0%",
       "points": 0,
       "epNext": 0.0,
       "form": 0.0,
@@ -9167,7 +9167,7 @@
       "fdrClass": "mid"
     }
   },
-  "totalManagers": 11471431,
+  "totalManagers": 11471951,
   "totalPlayers": 686,
   "priceMovement": {
     "risers": [
@@ -9452,45 +9452,45 @@
     "rising": [
       {
         "id": "346",
-        "netTransfersEvent": 338595
+        "netTransfersEvent": 344821
       },
       {
         "id": "165",
-        "netTransfersEvent": 254359
+        "netTransfersEvent": 267244
       },
       {
         "id": "453",
-        "netTransfersEvent": 211953
+        "netTransfersEvent": 214663
       },
       {
         "id": "106",
-        "netTransfersEvent": 193730
+        "netTransfersEvent": 202059
       },
       {
         "id": "52",
-        "netTransfersEvent": 162267
+        "netTransfersEvent": 167821
       }
     ],
     "falling": [
       {
         "id": "79",
-        "netTransfersEvent": -414103
+        "netTransfersEvent": -427517
       },
       {
         "id": "68",
-        "netTransfersEvent": -330608
+        "netTransfersEvent": -342175
       },
       {
         "id": "379",
-        "netTransfersEvent": -228383
+        "netTransfersEvent": -234471
       },
       {
         "id": "8",
-        "netTransfersEvent": -189234
+        "netTransfersEvent": -194574
       },
       {
         "id": "480",
-        "netTransfersEvent": -90017
+        "netTransfersEvent": -92765
       }
     ]
   }
