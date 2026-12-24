@@ -1,10 +1,28 @@
 {
-  "generatedAt": "2026-12-23T21:46:12.052264+00:00",
+  "generatedAt": "2026-12-24T02:09:16.611806+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+      "description": "The top stories and transfer rumours from Thursday's newspapers...",
+      "link": "https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+      "source": "Sky Sports",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-23T22:15:00+00:00"
+    },
+    {
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "description": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+      "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo",
+      "source": "BBC Sport",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-23T21:40:37+00:00"
+    },
     {
       "title": "Man Utd push for January Nunez deal - Thursday's gossip",
       "description": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
@@ -94,24 +112,6 @@
       "category": "club",
       "categoryLabel": "Club news",
       "pubDateISO": "2026-12-23T15:58:56+00:00"
-    },
-    {
-      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
-      "description": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo",
-      "source": "BBC Sport",
-      "category": "injury",
-      "categoryLabel": "Injury",
-      "pubDateISO": "2026-12-23T15:53:52+00:00"
-    },
-    {
-      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-      "description": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
-      "source": "BBC Sport",
-      "category": "injury",
-      "categoryLabel": "Injury",
-      "pubDateISO": "2026-12-23T15:34:40+00:00"
     }
   ]
 }
