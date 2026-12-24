@@ -1,10 +1,19 @@
 {
-  "generatedAt": "2026-12-24T16:58:12.883460+00:00",
+  "generatedAt": "2026-12-24T21:51:25.330940+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "description": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o",
+      "source": "BBC Sport",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-24T18:59:18+00:00"
+    },
     {
       "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
       "description": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
@@ -103,15 +112,6 @@
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-24T12:20:00+00:00"
-    },
-    {
-      "title": "Quiz: Can you guess our EFL festive footballers XI?",
-      "description": "Can you guess our EFL Festive Footballer XI?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-24T12:12:02+00:00"
     }
   ]
 }
