@@ -1,10 +1,19 @@
 {
-  "generatedAt": "2026-12-24T21:51:25.330940+00:00",
+  "generatedAt": "2026-12-25T02:03:07.067294+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "description": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-24T23:02:45+00:00"
+    },
     {
       "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
       "description": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
@@ -103,15 +112,6 @@
       "category": "club",
       "categoryLabel": "Club news",
       "pubDateISO": "2026-12-24T12:59:24+00:00"
-    },
-    {
-      "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "source": "Sky Sports",
-      "category": "transfer",
-      "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-24T12:20:00+00:00"
     }
   ]
 }
