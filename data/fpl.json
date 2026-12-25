@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:45:52.811886+00:00",
+  "generatedAt": "2026-12-25T16:58:34.402241+00:00",
   "source": "Fantasy Premier League API (fantasy.premierleague.com)",
   "currentSeason": "2026/27",
   "gameweek": {
@@ -542,9 +542,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 21,
-        "drawPct": 23,
-        "awayWinPct": 56
+        "homeWinPct": 20,
+        "drawPct": 22,
+        "awayWinPct": 58
       }
     },
     {
@@ -642,9 +642,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 17,
+        "homeWinPct": 16,
         "drawPct": 21,
-        "awayWinPct": 62
+        "awayWinPct": 63
       }
     },
     {
@@ -5322,7 +5322,7 @@
       "avatar": "AE",
       "avatarClass": "",
       "price": "\u00a35.1m",
-      "owned": "4.0%",
+      "owned": "4.1%",
       "points": 73,
       "epNext": 8.4,
       "form": 8.4,
@@ -5353,7 +5353,7 @@
       "avatar": "MD",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.8m",
-      "owned": "55.3%",
+      "owned": "55.5%",
       "points": 105,
       "epNext": 5.8,
       "form": 5.8,
@@ -5477,7 +5477,7 @@
       "avatar": "FW",
       "avatarClass": "orange-avatar",
       "price": "\u00a38.1m",
-      "owned": "37.3%",
+      "owned": "37.2%",
       "points": 88,
       "epNext": 5.6,
       "form": 5.6,
@@ -5508,7 +5508,7 @@
       "avatar": "JM",
       "avatarClass": "blue-avatar",
       "price": "\u00a36.2m",
-      "owned": "8.7%",
+      "owned": "8.8%",
       "points": 75,
       "epNext": 6.8,
       "form": 6.8,
@@ -5539,7 +5539,7 @@
       "avatar": "JG",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.5m",
-      "owned": "17.5%",
+      "owned": "17.4%",
       "points": 66,
       "epNext": 4.2,
       "form": 4.2,
@@ -5601,7 +5601,7 @@
       "avatar": "DC",
       "avatarClass": "orange-avatar",
       "price": "\u00a36.5m",
-      "owned": "29.4%",
+      "owned": "29.6%",
       "points": 83,
       "epNext": 7.0,
       "form": 7.0,
@@ -5632,7 +5632,7 @@
       "avatar": "TB",
       "avatarClass": "blue-avatar",
       "price": "\u00a35.7m",
-      "owned": "11.5%",
+      "owned": "11.6%",
       "points": 76,
       "epNext": 3.8,
       "form": 3.8,
@@ -5663,7 +5663,7 @@
       "avatar": "AI",
       "avatarClass": "pink-avatar",
       "price": "\u00a39.2m",
-      "owned": "22.3%",
+      "owned": "22.1%",
       "points": 76,
       "epNext": 2.0,
       "form": 2.0,
@@ -5756,7 +5756,7 @@
       "avatar": "DG",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.1m",
-      "owned": "6.2%",
+      "owned": "6.4%",
       "points": 89,
       "epNext": 7.0,
       "form": 7.0,
@@ -5911,7 +5911,7 @@
       "avatar": "JH",
       "avatarClass": "",
       "price": "\u00a36.0m",
-      "owned": "13.3%",
+      "owned": "13.2%",
       "points": 82,
       "epNext": 5.2,
       "form": 5.2,
@@ -6066,7 +6066,7 @@
       "avatar": "BB",
       "avatarClass": "orange-avatar",
       "price": "\u00a311.7m",
-      "owned": "20.7%",
+      "owned": "20.9%",
       "points": 86,
       "epNext": 7.8,
       "form": 7.8,
@@ -6097,7 +6097,7 @@
       "avatar": "GD",
       "avatarClass": "",
       "price": "\u00a38.3m",
-      "owned": "31.0%",
+      "owned": "31.1%",
       "points": 85,
       "epNext": 3.6,
       "form": 3.6,
@@ -6128,7 +6128,7 @@
       "avatar": "TM",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.5m",
-      "owned": "15.5%",
+      "owned": "15.6%",
       "points": 85,
       "epNext": 5.4,
       "form": 5.4,
@@ -6159,7 +6159,7 @@
       "avatar": "MT",
       "avatarClass": "",
       "price": "\u00a36.8m",
-      "owned": "33.6%",
+      "owned": "33.1%",
       "points": 84,
       "epNext": 3.6,
       "form": 3.6,
@@ -6190,7 +6190,7 @@
       "avatar": "NJ",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.0m",
-      "owned": "30.0%",
+      "owned": "29.8%",
       "points": 83,
       "epNext": 5.4,
       "form": 5.4,
@@ -6221,7 +6221,7 @@
       "avatar": "FE",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.7m",
-      "owned": "28.4%",
+      "owned": "27.8%",
       "points": 82,
       "epNext": 3.0,
       "form": 3.0,
@@ -6345,7 +6345,7 @@
       "avatar": "MR",
       "avatarClass": "",
       "price": "\u00a38.0m",
-      "owned": "42.3%",
+      "owned": "42.4%",
       "points": 76,
       "epNext": 3.8,
       "form": 3.8,
@@ -6376,7 +6376,7 @@
       "avatar": "JP",
       "avatarClass": "",
       "price": "\u00a35.2m",
-      "owned": "19.8%",
+      "owned": "19.6%",
       "points": 75,
       "epNext": 2.4,
       "form": 2.4,
@@ -6438,7 +6438,7 @@
       "avatar": "KL",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.7m",
-      "owned": "4.4%",
+      "owned": "4.5%",
       "points": 73,
       "epNext": 3.6,
       "form": 3.6,
@@ -6500,7 +6500,7 @@
       "avatar": "JR",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.1m",
-      "owned": "3.9%",
+      "owned": "3.8%",
       "points": 73,
       "epNext": 3.6,
       "form": 4.8,
@@ -6562,7 +6562,7 @@
       "avatar": "OM",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.5m",
-      "owned": "2.3%",
+      "owned": "2.2%",
       "points": 73,
       "epNext": 0.0,
       "form": 4.4,
@@ -6624,7 +6624,7 @@
       "avatar": "MB",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.0m",
-      "owned": "6.5%",
+      "owned": "6.4%",
       "points": 70,
       "epNext": 3.0,
       "form": 3.0,
@@ -6655,7 +6655,7 @@
       "avatar": "JJ",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.3m",
-      "owned": "9.0%",
+      "owned": "9.1%",
       "points": 70,
       "epNext": 4.0,
       "form": 4.0,
@@ -6686,7 +6686,7 @@
       "avatar": "MG",
       "avatarClass": "",
       "price": "\u00a38.0m",
-      "owned": "14.7%",
+      "owned": "14.6%",
       "points": 69,
       "epNext": 5.6,
       "form": 5.6,
@@ -6717,7 +6717,7 @@
       "avatar": "KA",
       "avatarClass": "pink-avatar",
       "price": "\u00a34.7m",
-      "owned": "6.9%",
+      "owned": "7.0%",
       "points": 68,
       "epNext": 4.0,
       "form": 4.0,
@@ -6748,7 +6748,7 @@
       "avatar": "DO",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.4m",
-      "owned": "5.0%",
+      "owned": "5.3%",
       "points": 68,
       "epNext": 7.8,
       "form": 7.8,
@@ -6810,7 +6810,7 @@
       "avatar": "RC",
       "avatarClass": "",
       "price": "\u00a35.5m",
-      "owned": "37.8%",
+      "owned": "37.6%",
       "points": 65,
       "epNext": 1.4,
       "form": 1.4,
@@ -6841,7 +6841,7 @@
       "avatar": "KH",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.5m",
-      "owned": "7.2%",
+      "owned": "7.3%",
       "points": 65,
       "epNext": 5.0,
       "form": 5.0,
@@ -6965,7 +6965,7 @@
       "avatar": "EK",
       "avatarClass": "pink-avatar",
       "price": "\u00a34.5m",
-      "owned": "16.3%",
+      "owned": "16.2%",
       "points": 63,
       "epNext": 1.0,
       "form": 1.0,
@@ -7027,7 +7027,7 @@
       "avatar": "TH",
       "avatarClass": "orange-avatar",
       "price": "\u00a34.1m",
-      "owned": "2.8%",
+      "owned": "2.9%",
       "points": 62,
       "epNext": 6.0,
       "form": 6.0,
@@ -7089,7 +7089,7 @@
       "avatar": "AK",
       "avatarClass": "",
       "price": "\u00a34.5m",
-      "owned": "16.4%",
+      "owned": "16.3%",
       "points": 61,
       "epNext": 2.8,
       "form": 2.8,
@@ -7120,7 +7120,7 @@
       "avatar": "BW",
       "avatarClass": "orange-avatar",
       "price": "\u00a35.2m",
-      "owned": "3.7%",
+      "owned": "3.8%",
       "points": 60,
       "epNext": 3.6,
       "form": 3.6,
@@ -7151,7 +7151,7 @@
       "avatar": "RC",
       "avatarClass": "pink-avatar",
       "price": "\u00a37.4m",
-      "owned": "17.9%",
+      "owned": "17.8%",
       "points": 60,
       "epNext": 1.0,
       "form": 1.0,
@@ -7182,7 +7182,7 @@
       "avatar": "MK",
       "avatarClass": "",
       "price": "\u00a34.5m",
-      "owned": "7.4%",
+      "owned": "7.5%",
       "points": 59,
       "epNext": 3.8,
       "form": 3.8,
@@ -7306,7 +7306,7 @@
       "avatar": "CG",
       "avatarClass": "pink-avatar",
       "price": "\u00a37.0m",
-      "owned": "5.6%",
+      "owned": "5.7%",
       "points": 58,
       "epNext": 3.6,
       "form": 3.6,
@@ -7430,7 +7430,7 @@
       "avatar": "DS",
       "avatarClass": "",
       "price": "\u00a36.9m",
-      "owned": "16.4%",
+      "owned": "16.3%",
       "points": 57,
       "epNext": 3.8,
       "form": 3.8,
@@ -7461,7 +7461,7 @@
       "avatar": "VV",
       "avatarClass": "",
       "price": "\u00a36.4m",
-      "owned": "11.8%",
+      "owned": "11.7%",
       "points": 56,
       "epNext": 0.3,
       "form": 1.4,
@@ -7492,7 +7492,7 @@
       "avatar": "IN",
       "avatarClass": "blue-avatar",
       "price": "\u00a35.6m",
-      "owned": "4.3%",
+      "owned": "4.2%",
       "points": 56,
       "epNext": 3.4,
       "form": 3.4,
@@ -7554,7 +7554,7 @@
       "avatar": "MG",
       "avatarClass": "",
       "price": "\u00a35.9m",
-      "owned": "11.2%",
+      "owned": "11.1%",
       "points": 55,
       "epNext": 3.2,
       "form": 3.2,
@@ -7833,7 +7833,7 @@
       "avatar": "\u0110P",
       "avatarClass": "blue-avatar",
       "price": "\u00a34.5m",
-      "owned": "3.9%",
+      "owned": "3.8%",
       "points": 49,
       "epNext": 2.6,
       "form": 2.6,
@@ -7957,7 +7957,7 @@
       "avatar": "JP",
       "avatarClass": "blue-avatar",
       "price": "\u00a37.5m",
-      "owned": "25.9%",
+      "owned": "26.4%",
       "points": 48,
       "epNext": 0.2,
       "form": 0.2,
@@ -8019,7 +8019,7 @@
       "avatar": "IT",
       "avatarClass": "orange-avatar",
       "price": "\u00a37.9m",
-      "owned": "10.5%",
+      "owned": "10.9%",
       "points": 46,
       "epNext": 3.2,
       "form": 3.2,
@@ -8360,7 +8360,7 @@
       "avatar": "JM",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.4m",
-      "owned": "2.9%",
+      "owned": "2.8%",
       "points": 38,
       "epNext": 0.0,
       "form": 7.0,
@@ -9104,7 +9104,7 @@
       "avatar": "JK",
       "avatarClass": "",
       "price": "\u00a34.2m",
-      "owned": "3.6%",
+      "owned": "3.7%",
       "points": 0,
       "epNext": 0.0,
       "form": 0.0,
@@ -9189,7 +9189,7 @@
       "fdrClass": "mid"
     }
   },
-  "totalManagers": 11475160,
+  "totalManagers": 11476986,
   "totalPlayers": 686,
   "priceMovement": {
     "risers": [
@@ -9474,45 +9474,45 @@
     "rising": [
       {
         "id": "346",
-        "netTransfersEvent": 378879
+        "netTransfersEvent": 400400
       },
       {
         "id": "165",
-        "netTransfersEvent": 345153
+        "netTransfersEvent": 392603
       },
       {
         "id": "106",
-        "netTransfersEvent": 251712
+        "netTransfersEvent": 284675
       },
       {
         "id": "453",
-        "netTransfersEvent": 230077
+        "netTransfersEvent": 237536
       },
       {
-        "id": "52",
-        "netTransfersEvent": 197156
+        "id": "95",
+        "netTransfersEvent": 221624
       }
     ],
     "falling": [
       {
         "id": "79",
-        "netTransfersEvent": -507230
+        "netTransfersEvent": -558854
       },
       {
         "id": "68",
-        "netTransfersEvent": -409510
+        "netTransfersEvent": -453438
       },
       {
         "id": "379",
-        "netTransfersEvent": -268850
+        "netTransfersEvent": -290222
       },
       {
         "id": "8",
-        "netTransfersEvent": -225427
+        "netTransfersEvent": -244574
       },
       {
-        "id": "480",
-        "netTransfersEvent": -108326
+        "id": "166",
+        "netTransfersEvent": -122265
       }
     ]
   }
