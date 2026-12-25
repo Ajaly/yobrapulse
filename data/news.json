@@ -1,10 +1,19 @@
 {
-  "generatedAt": "2026-12-25T02:03:07.067294+00:00",
+  "generatedAt": "2026-12-25T09:45:53.660420+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "The stories that defined sport in 2026",
+      "description": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...",
+      "link": "https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "source": "Sky Sports",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-25T08:00:00+00:00"
+    },
     {
       "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
       "description": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
@@ -103,15 +112,6 @@
       "category": "club",
       "categoryLabel": "Club news",
       "pubDateISO": "2026-12-24T13:30:00+00:00"
-    },
-    {
-      "title": "Barry to remain with England as Ipswich move off",
-      "description": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-24T12:59:24+00:00"
     }
   ]
 }
