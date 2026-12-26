@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:15:30.755542+00:00",
+  "generatedAt": "2026-12-26T15:27:29.432117+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -48,28 +48,28 @@
         },
         {
           "rank": 5,
-          "team": "Leeds United",
-          "shortTeam": "Leeds",
-          "played": 16,
+          "team": "Aston Villa",
+          "shortTeam": "Aston Villa",
+          "played": 17,
           "wins": 7,
-          "draws": 6,
+          "draws": 7,
           "losses": 3,
-          "points": 27
+          "points": 28
         },
         {
           "rank": 6,
-          "team": "Brentford",
-          "shortTeam": "Brentford",
-          "played": 16,
-          "wins": 6,
-          "draws": 7,
-          "losses": 3,
-          "points": 25
+          "team": "Leeds United",
+          "shortTeam": "Leeds",
+          "played": 17,
+          "wins": 7,
+          "draws": 6,
+          "losses": 4,
+          "points": 27
         },
         {
           "rank": 7,
-          "team": "Aston Villa",
-          "shortTeam": "Aston Villa",
+          "team": "Brentford",
+          "shortTeam": "Brentford",
           "played": 16,
           "wins": 6,
           "draws": 7,
@@ -428,16 +428,16 @@
           "name": "Liverpool"
         },
         {
+          "id": "362",
+          "name": "Aston Villa"
+        },
+        {
           "id": "357",
           "name": "Leeds United"
         },
         {
           "id": "337",
           "name": "Brentford"
-        },
-        {
-          "id": "362",
-          "name": "Aston Villa"
         },
         {
           "id": "361",
