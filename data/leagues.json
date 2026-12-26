@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:27:29.432117+00:00",
+  "generatedAt": "2026-12-26T19:51:53.482300+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -18,6 +18,16 @@
         },
         {
           "rank": 2,
+          "team": "Brighton & Hove Albion",
+          "shortTeam": "Brighton",
+          "played": 17,
+          "wins": 10,
+          "draws": 3,
+          "losses": 4,
+          "points": 33
+        },
+        {
+          "rank": 3,
           "team": "Manchester City",
           "shortTeam": "Man City",
           "played": 16,
@@ -27,24 +37,14 @@
           "points": 31
         },
         {
-          "rank": 3,
-          "team": "Brighton & Hove Albion",
-          "shortTeam": "Brighton",
-          "played": 16,
-          "wins": 9,
-          "draws": 3,
-          "losses": 4,
-          "points": 30
-        },
-        {
           "rank": 4,
           "team": "Liverpool",
           "shortTeam": "Liverpool",
-          "played": 16,
+          "played": 17,
           "wins": 8,
-          "draws": 5,
+          "draws": 6,
           "losses": 3,
-          "points": 29
+          "points": 30
         },
         {
           "rank": 5,
@@ -70,14 +70,24 @@
           "rank": 7,
           "team": "Brentford",
           "shortTeam": "Brentford",
-          "played": 16,
+          "played": 17,
           "wins": 6,
-          "draws": 7,
+          "draws": 8,
           "losses": 3,
-          "points": 25
+          "points": 26
         },
         {
           "rank": 8,
+          "team": "Hull City",
+          "shortTeam": "Hull",
+          "played": 17,
+          "wins": 6,
+          "draws": 7,
+          "losses": 4,
+          "points": 25
+        },
+        {
+          "rank": 9,
           "team": "Newcastle United",
           "shortTeam": "Newcastle",
           "played": 16,
@@ -85,16 +95,6 @@
           "draws": 4,
           "losses": 5,
           "points": 25
-        },
-        {
-          "rank": 9,
-          "team": "Hull City",
-          "shortTeam": "Hull",
-          "played": 16,
-          "wins": 6,
-          "draws": 6,
-          "losses": 4,
-          "points": 24
         },
         {
           "rank": 10,
@@ -108,23 +108,23 @@
         },
         {
           "rank": 11,
-          "team": "AFC Bournemouth",
-          "shortTeam": "Bournemouth",
-          "played": 16,
+          "team": "Tottenham Hotspur",
+          "shortTeam": "Spurs",
+          "played": 17,
           "wins": 6,
           "draws": 5,
-          "losses": 5,
+          "losses": 6,
           "points": 23
         },
         {
           "rank": 12,
-          "team": "Tottenham Hotspur",
-          "shortTeam": "Spurs",
-          "played": 16,
-          "wins": 5,
+          "team": "AFC Bournemouth",
+          "shortTeam": "Bournemouth",
+          "played": 17,
+          "wins": 6,
           "draws": 5,
           "losses": 6,
-          "points": 20
+          "points": 23
         },
         {
           "rank": 13,
@@ -140,14 +140,24 @@
           "rank": 14,
           "team": "Everton",
           "shortTeam": "Everton",
-          "played": 16,
+          "played": 17,
           "wins": 4,
           "draws": 6,
-          "losses": 6,
+          "losses": 7,
           "points": 18
         },
         {
           "rank": 15,
+          "team": "Sunderland",
+          "shortTeam": "Sunderland",
+          "played": 17,
+          "wins": 4,
+          "draws": 5,
+          "losses": 8,
+          "points": 17
+        },
+        {
+          "rank": 16,
           "team": "Coventry City",
           "shortTeam": "Coventry",
           "played": 16,
@@ -157,39 +167,29 @@
           "points": 16
         },
         {
-          "rank": 16,
-          "team": "Sunderland",
-          "shortTeam": "Sunderland",
-          "played": 16,
-          "wins": 3,
-          "draws": 5,
-          "losses": 8,
-          "points": 14
-        },
-        {
           "rank": 17,
           "team": "Fulham",
           "shortTeam": "Fulham",
-          "played": 16,
+          "played": 17,
           "wins": 2,
           "draws": 7,
-          "losses": 7,
+          "losses": 8,
           "points": 13
         },
         {
           "rank": 18,
-          "team": "Crystal Palace",
-          "shortTeam": "C Palace",
-          "played": 16,
+          "team": "Ipswich Town",
+          "shortTeam": "Ipswich",
+          "played": 17,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 10,
-          "points": 12
+          "points": 13
         },
         {
           "rank": 19,
-          "team": "Ipswich Town",
-          "shortTeam": "Ipswich",
+          "team": "Crystal Palace",
+          "shortTeam": "C Palace",
           "played": 16,
           "wins": 3,
           "draws": 3,
@@ -416,12 +416,12 @@
           "name": "Arsenal"
         },
         {
-          "id": "382",
-          "name": "Manchester City"
-        },
-        {
           "id": "331",
           "name": "Brighton & Hove Albion"
+        },
+        {
+          "id": "382",
+          "name": "Manchester City"
         },
         {
           "id": "364",
@@ -440,24 +440,24 @@
           "name": "Brentford"
         },
         {
-          "id": "361",
-          "name": "Newcastle United"
-        },
-        {
           "id": "306",
           "name": "Hull City"
+        },
+        {
+          "id": "361",
+          "name": "Newcastle United"
         },
         {
           "id": "363",
           "name": "Chelsea"
         },
         {
-          "id": "349",
-          "name": "AFC Bournemouth"
-        },
-        {
           "id": "367",
           "name": "Tottenham Hotspur"
+        },
+        {
+          "id": "349",
+          "name": "AFC Bournemouth"
         },
         {
           "id": "393",
@@ -468,24 +468,24 @@
           "name": "Everton"
         },
         {
-          "id": "388",
-          "name": "Coventry City"
-        },
-        {
           "id": "366",
           "name": "Sunderland"
+        },
+        {
+          "id": "388",
+          "name": "Coventry City"
         },
         {
           "id": "370",
           "name": "Fulham"
         },
         {
-          "id": "384",
-          "name": "Crystal Palace"
-        },
-        {
           "id": "373",
           "name": "Ipswich Town"
+        },
+        {
+          "id": "384",
+          "name": "Crystal Palace"
         },
         {
           "id": "360",
