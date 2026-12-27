@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:54:01.269854+00:00",
+  "generatedAt": "2026-12-27T17:14:34.956207+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -78,6 +78,16 @@
         },
         {
           "rank": 8,
+          "team": "Chelsea",
+          "shortTeam": "Chelsea",
+          "played": 17,
+          "wins": 8,
+          "draws": 2,
+          "losses": 7,
+          "points": 26
+        },
+        {
+          "rank": 9,
           "team": "Hull City",
           "shortTeam": "Hull",
           "played": 17,
@@ -87,7 +97,7 @@
           "points": 25
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Newcastle United",
           "shortTeam": "Newcastle",
           "played": 17,
@@ -95,16 +105,6 @@
           "draws": 4,
           "losses": 6,
           "points": 25
-        },
-        {
-          "rank": 10,
-          "team": "Chelsea",
-          "shortTeam": "Chelsea",
-          "played": 16,
-          "wins": 7,
-          "draws": 2,
-          "losses": 7,
-          "points": 23
         },
         {
           "rank": 11,
@@ -160,10 +160,10 @@
           "rank": 16,
           "team": "Coventry City",
           "shortTeam": "Coventry",
-          "played": 16,
+          "played": 17,
           "wins": 5,
           "draws": 1,
-          "losses": 10,
+          "losses": 11,
           "points": 16
         },
         {
@@ -440,16 +440,16 @@
           "name": "Brentford"
         },
         {
+          "id": "363",
+          "name": "Chelsea"
+        },
+        {
           "id": "306",
           "name": "Hull City"
         },
         {
           "id": "361",
           "name": "Newcastle United"
-        },
-        {
-          "id": "363",
-          "name": "Chelsea"
         },
         {
           "id": "367",
