@@ -1,10 +1,37 @@
 {
-  "generatedAt": "2026-12-26T23:17:39.035428+00:00",
+  "generatedAt": "2026-12-27T03:49:55.341208+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Is the injury time out law flawed?",
+      "description": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
+      "source": "BBC Sport",
+      "category": "injury",
+      "categoryLabel": "Injury",
+      "pubDateISO": "2026-12-27T00:10:58+00:00"
+    },
+    {
+      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "description": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-27T00:10:52+00:00"
+    },
+    {
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-26T23:41:23+00:00"
+    },
     {
       "title": "'You have to think to change something' - Maresca on Donnarumma error",
       "description": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
@@ -85,33 +112,6 @@
       "category": "club",
       "categoryLabel": "Club news",
       "pubDateISO": "2026-12-26T22:37:06+00:00"
-    },
-    {
-      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "description": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-      "link": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-26T22:24:00+00:00"
-    },
-    {
-      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "description": "Highlights from the Premier League match between Newcastle and Manchester City.",
-      "link": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-26T22:15:00+00:00"
-    },
-    {
-      "title": "Papers: Alexander-Arnold to reject PL return",
-      "description": "The top stories and transfer rumours from Sunday's newspapers...",
-      "link": "https://www.skysports.com/football/news/11095/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "source": "Sky Sports",
-      "category": "transfer",
-      "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-26T22:15:00+00:00"
     }
   ]
 }
