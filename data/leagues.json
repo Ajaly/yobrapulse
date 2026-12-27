@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:14:34.956207+00:00",
+  "generatedAt": "2026-12-27T21:46:50.050689+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -10,11 +10,11 @@
           "rank": 1,
           "team": "Arsenal",
           "shortTeam": "Arsenal",
-          "played": 16,
+          "played": 17,
           "wins": 11,
-          "draws": 4,
+          "draws": 5,
           "losses": 1,
-          "points": 37
+          "points": 38
         },
         {
           "rank": 2,
@@ -130,10 +130,10 @@
           "rank": 13,
           "team": "Nottingham Forest",
           "shortTeam": "Nottm Forest",
-          "played": 16,
+          "played": 17,
           "wins": 4,
           "draws": 6,
-          "losses": 6,
+          "losses": 7,
           "points": 18
         },
         {
@@ -168,6 +168,16 @@
         },
         {
           "rank": 17,
+          "team": "Manchester United",
+          "shortTeam": "Man Utd",
+          "played": 17,
+          "wins": 3,
+          "draws": 5,
+          "losses": 9,
+          "points": 14
+        },
+        {
+          "rank": 18,
           "team": "Fulham",
           "shortTeam": "Fulham",
           "played": 17,
@@ -177,9 +187,9 @@
           "points": 13
         },
         {
-          "rank": 18,
-          "team": "Ipswich Town",
-          "shortTeam": "Ipswich",
+          "rank": 19,
+          "team": "Crystal Palace",
+          "shortTeam": "C Palace",
           "played": 17,
           "wins": 3,
           "draws": 4,
@@ -187,24 +197,14 @@
           "points": 13
         },
         {
-          "rank": 19,
-          "team": "Crystal Palace",
-          "shortTeam": "C Palace",
-          "played": 16,
-          "wins": 3,
-          "draws": 3,
-          "losses": 10,
-          "points": 12
-        },
-        {
           "rank": 20,
-          "team": "Manchester United",
-          "shortTeam": "Man Utd",
-          "played": 16,
-          "wins": 2,
-          "draws": 5,
-          "losses": 9,
-          "points": 11
+          "team": "Ipswich Town",
+          "shortTeam": "Ipswich",
+          "played": 17,
+          "wins": 3,
+          "draws": 4,
+          "losses": 10,
+          "points": 13
         }
       ],
       "lastSeasonYear": "2025/26",
@@ -476,20 +476,20 @@
           "name": "Coventry City"
         },
         {
-          "id": "370",
-          "name": "Fulham"
+          "id": "360",
+          "name": "Manchester United"
         },
         {
-          "id": "373",
-          "name": "Ipswich Town"
+          "id": "370",
+          "name": "Fulham"
         },
         {
           "id": "384",
           "name": "Crystal Palace"
         },
         {
-          "id": "360",
-          "name": "Manchester United"
+          "id": "373",
+          "name": "Ipswich Town"
         }
       ]
     },
