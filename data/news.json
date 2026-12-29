@@ -1,18 +1,27 @@
 {
-  "generatedAt": "2026-12-28T20:31:20.948309+00:00",
+  "generatedAt": "2026-12-29T03:24:08.534853+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
     {
-      "title": "Monday Night Club",
-      "description": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live",
-      "source": "BBC Sport",
+      "title": "Papers: Cherki considering his Man City future",
+      "description": "The top stories and transfer rumours from Tuesday's newspapers...",
+      "link": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+      "source": "Sky Sports",
       "category": "transfer",
       "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-28T21:00:00+00:00"
+      "pubDateISO": "2026-12-28T22:15:00+00:00"
+    },
+    {
+      "title": "Football Daily",
+      "description": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pwgdry",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-28T21:55:00+00:00"
     },
     {
       "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
@@ -34,11 +43,11 @@
     },
     {
       "title": "EFL preview: Goodbye or good riddance to 2026?",
-      "description": "BBC Sport highlights five things to look for in the final EFL action of 2026",
+      "description": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o",
       "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
+      "category": "injury",
+      "categoryLabel": "Injury",
       "pubDateISO": "2026-12-28T19:25:13+00:00"
     },
     {
@@ -49,6 +58,15 @@
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-28T18:30:00+00:00"
+    },
+    {
+      "title": "PL Predictions: How will your team fare this midweek?",
+      "description": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>.",
+      "link": "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
+      "source": "Sky Sports",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-28T18:00:00+00:00"
     },
     {
       "title": "Arsenal latest: French club want to sign highly-rated academy player",
@@ -94,24 +112,6 @@
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-28T17:25:57+00:00"
-    },
-    {
-      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
-      "description": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-28T16:21:26+00:00"
-    },
-    {
-      "title": "Tomasson will not 'throw away' Clement's Norwich work",
-      "description": "Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-28T16:11:30+00:00"
     }
   ]
 }
