@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:05:04.538457+00:00",
+  "generatedAt": "2026-12-30T08:53:32.657404+00:00",
   "source": "Fantasy Premier League API (fantasy.premierleague.com)",
   "currentSeason": "2026/27",
   "gameweek": {
@@ -435,8 +435,8 @@
       "marketOdds": {
         "provider": "DraftKings",
         "homeWinPct": 26,
-        "drawPct": 25,
-        "awayWinPct": 49
+        "drawPct": 26,
+        "awayWinPct": 48
       }
     },
     {
@@ -484,9 +484,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 15,
-        "drawPct": 22,
-        "awayWinPct": 63
+        "homeWinPct": 16,
+        "drawPct": 23,
+        "awayWinPct": 61
       }
     },
     {
@@ -591,9 +591,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 45,
+        "homeWinPct": 46,
         "drawPct": 27,
-        "awayWinPct": 28
+        "awayWinPct": 27
       }
     },
     {
@@ -642,8 +642,8 @@
       "marketOdds": {
         "provider": "DraftKings",
         "homeWinPct": 38,
-        "drawPct": 24,
-        "awayWinPct": 38
+        "drawPct": 25,
+        "awayWinPct": 37
       }
     },
     {
@@ -691,9 +691,9 @@
       },
       "marketOdds": {
         "provider": "DraftKings",
-        "homeWinPct": 20,
-        "drawPct": 22,
-        "awayWinPct": 58
+        "homeWinPct": 19,
+        "drawPct": 24,
+        "awayWinPct": 57
       }
     }
   ],
@@ -2430,7 +2430,7 @@
           "position": "MID"
         }
       ],
-      "squadRating": 5.65,
+      "squadRating": 5.64,
       "squadValue": "\u00a3185.6m",
       "leagueRank": 1,
       "strengthHome": 4,
@@ -5621,8 +5621,8 @@
       "minutes": 1600,
       "goals": 6,
       "assists": 7,
-      "xg": 5.4,
-      "xa": 4.6,
+      "xg": 5.56,
+      "xa": 4.74,
       "valueScore": 16.9,
       "tackles": 22,
       "clearancesBlocksInterceptions": 35,
@@ -5649,7 +5649,7 @@
       "minutes": 1560,
       "goals": 1,
       "assists": 2,
-      "xg": 1.77,
+      "xg": 1.78,
       "xa": 0.47,
       "valueScore": 18.8,
       "tackles": 24,
@@ -5788,7 +5788,7 @@
       "avatar": "DC",
       "avatarClass": "orange-avatar",
       "price": "\u00a36.6m",
-      "owned": "31.5%",
+      "owned": "31.6%",
       "points": 91,
       "epNext": 6.0,
       "form": 6.0,
@@ -5844,7 +5844,7 @@
       "avatar": "AI",
       "avatarClass": "pink-avatar",
       "price": "\u00a39.1m",
-      "owned": "17.9%",
+      "owned": "18.0%",
       "points": 78,
       "epNext": 1.7,
       "form": 1.7,
@@ -6001,7 +6001,7 @@
       "goals": 4,
       "assists": 5,
       "xg": 3.64,
-      "xa": 2.7,
+      "xa": 2.69,
       "valueScore": 18.4,
       "tackles": 42,
       "clearancesBlocksInterceptions": 46,
@@ -6021,7 +6021,7 @@
       "avatar": "LH",
       "avatarClass": "blue-avatar",
       "price": "\u00a35.3m",
-      "owned": "18.8%",
+      "owned": "18.7%",
       "points": 79,
       "epNext": 3.7,
       "form": 3.7,
@@ -6322,7 +6322,7 @@
       "avatar": "MT",
       "avatarClass": "",
       "price": "\u00a36.7m",
-      "owned": "28.1%",
+      "owned": "28.0%",
       "points": 86,
       "epNext": 1.7,
       "form": 1.7,
@@ -6381,7 +6381,7 @@
       "avatar": "M\u00d8",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.9m",
-      "owned": "22.1%",
+      "owned": "22.2%",
       "points": 83,
       "epNext": 4.5,
       "form": 4.5,
@@ -6412,7 +6412,7 @@
       "avatar": "FE",
       "avatarClass": "pink-avatar",
       "price": "\u00a36.5m",
-      "owned": "20.5%",
+      "owned": "20.4%",
       "points": 83,
       "epNext": 1.5,
       "form": 1.5,
@@ -6481,7 +6481,7 @@
       "minutes": 1145,
       "goals": 6,
       "assists": 5,
-      "xg": 4.85,
+      "xg": 4.82,
       "xa": 0.67,
       "valueScore": 14.8,
       "tackles": 16,
@@ -6509,7 +6509,7 @@
       "minutes": 1591,
       "goals": 4,
       "assists": 2,
-      "xg": 3.39,
+      "xg": 3.41,
       "xa": 2.71,
       "valueScore": 11.8,
       "tackles": 31,
@@ -6682,7 +6682,7 @@
       "avatar": "DR",
       "avatarClass": "blue-avatar",
       "price": "\u00a36.2m",
-      "owned": "42.6%",
+      "owned": "42.7%",
       "points": 74,
       "epNext": 1.8,
       "form": 1.8,
@@ -7374,7 +7374,7 @@
       "avatar": "RA",
       "avatarClass": "pink-avatar",
       "price": "\u00a35.5m",
-      "owned": "4.4%",
+      "owned": "4.5%",
       "points": 64,
       "epNext": 2.2,
       "form": 2.2,
@@ -7495,7 +7495,7 @@
       "avatar": "MS",
       "avatarClass": "",
       "price": "\u00a37.7m",
-      "owned": "4.6%",
+      "owned": "4.5%",
       "points": 63,
       "epNext": 1.4,
       "form": 2.7,
@@ -7595,7 +7595,7 @@
       "xg": 0.27,
       "xa": 2.49,
       "valueScore": 14.2,
-      "tackles": 14,
+      "tackles": 15,
       "clearancesBlocksInterceptions": 43,
       "recoveries": 40,
       "saves": 0,
@@ -7644,7 +7644,7 @@
       "avatar": "LO",
       "avatarClass": "pink-avatar",
       "price": "\u00a33.9m",
-      "owned": "3.3%",
+      "owned": "3.4%",
       "points": 59,
       "epNext": 5.0,
       "form": 5.0,
@@ -7744,7 +7744,7 @@
       "minutes": 1209,
       "goals": 1,
       "assists": 5,
-      "xg": 3.44,
+      "xg": 3.45,
       "xa": 2.2,
       "valueScore": 10.4,
       "tackles": 16,
@@ -8116,7 +8116,7 @@
       "avatar": "AT",
       "avatarClass": "blue-avatar",
       "price": "\u00a35.4m",
-      "owned": "2.7%",
+      "owned": "2.6%",
       "points": 49,
       "epNext": 0.0,
       "form": 1.5,
@@ -8188,7 +8188,7 @@
       "xg": 1.57,
       "xa": 1.76,
       "valueScore": 5.9,
-      "tackles": 9,
+      "tackles": 10,
       "clearancesBlocksInterceptions": 7,
       "recoveries": 25,
       "saves": 0,
@@ -8521,7 +8521,7 @@
       "goals": 0,
       "assists": 1,
       "xg": 1.63,
-      "xa": 1.8,
+      "xa": 1.99,
       "valueScore": 7.0,
       "tackles": 19,
       "clearancesBlocksInterceptions": 24,
@@ -8972,7 +8972,7 @@
       "avatar": "WH",
       "avatarClass": "",
       "price": "\u00a34.1m",
-      "owned": "4.5%",
+      "owned": "4.6%",
       "points": 5,
       "epNext": 0.2,
       "form": 0.2,
@@ -9206,7 +9206,7 @@
       "teamStrengthAway": 3
     }
   },
-  "totalManagers": 11504166,
+  "totalManagers": 11504970,
   "totalPlayers": 692,
   "priceMovement": {
     "risers": [
@@ -9455,45 +9455,45 @@
     "rising": [
       {
         "id": "346",
-        "netTransfersEvent": 18398
+        "netTransfersEvent": 23668
       },
       {
         "id": "53",
-        "netTransfersEvent": 13594
+        "netTransfersEvent": 18254
       },
       {
         "id": "15",
-        "netTransfersEvent": 12564
+        "netTransfersEvent": 15688
       },
       {
         "id": "165",
-        "netTransfersEvent": 10392
+        "netTransfersEvent": 13192
       },
       {
         "id": "166",
-        "netTransfersEvent": 6325
+        "netTransfersEvent": 8741
       }
     ],
     "falling": [
       {
         "id": "79",
-        "netTransfersEvent": -23145
+        "netTransfersEvent": -29462
       },
       {
         "id": "68",
-        "netTransfersEvent": -14808
+        "netTransfersEvent": -19371
       },
       {
         "id": "249",
-        "netTransfersEvent": -9841
+        "netTransfersEvent": -12490
       },
       {
         "id": "8",
-        "netTransfersEvent": -8717
+        "netTransfersEvent": -11407
       },
       {
         "id": "31",
-        "netTransfersEvent": -5435
+        "netTransfersEvent": -7265
       }
     ]
   }

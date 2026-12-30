@@ -1,10 +1,37 @@
 {
-  "generatedAt": "2026-12-30T01:05:05.952170+00:00",
+  "generatedAt": "2026-12-30T08:53:33.235119+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Santos' Diogenes missing after fatal boat accident",
+      "description": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-30T08:23:09+00:00"
+    },
+    {
+      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "description": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno",
+      "source": "BBC Sport",
+      "category": "injury",
+      "categoryLabel": "Injury",
+      "pubDateISO": "2026-12-30T07:43:30+00:00"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-30T06:15:54+00:00"
+    },
     {
       "title": "'Be careful what you wish for' - Moyes warns fans",
       "description": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
@@ -42,12 +69,21 @@
       "pubDateISO": "2026-12-29T23:16:00+00:00"
     },
     {
-      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "title": "PL talking points: Man Utd set for six-pointer as Arbeloa faces Arsenal test",
+      "description": "",
+      "link": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+      "source": "Sky Sports",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-29T23:16:00+00:00"
+    },
+    {
+      "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
       "description": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo",
       "source": "BBC Sport",
-      "category": "injury",
-      "categoryLabel": "Injury",
+      "category": "club",
+      "categoryLabel": "Club news",
       "pubDateISO": "2026-12-29T23:12:26+00:00"
     },
     {
@@ -76,42 +112,6 @@
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-29T22:32:54+00:00"
-    },
-    {
-      "title": "Wrexham didn't need to lose our cool - Parkinson on Blackburn defeat",
-      "description": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T22:32:16+00:00"
-    },
-    {
-      "title": "Arsenal must use 'special talent' Dowman - Arteta",
-      "description": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T22:31:51+00:00"
-    },
-    {
-      "title": "Five-star Leeds thrash Hull to move into top four",
-      "description": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T22:29:08+00:00"
-    },
-    {
-      "title": "Marmoush scores but Tottenham held at home by Brighton",
-      "description": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T22:29:05+00:00"
     }
   ]
 }
