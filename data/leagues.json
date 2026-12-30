@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:45:24.312019+00:00",
+  "generatedAt": "2026-12-30T22:37:41.445503+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -10,11 +10,11 @@
           "rank": 1,
           "team": "Arsenal",
           "shortTeam": "Arsenal",
-          "played": 17,
-          "wins": 11,
+          "played": 18,
+          "wins": 12,
           "draws": 5,
           "losses": 1,
-          "points": 38
+          "points": 41
         },
         {
           "rank": 2,
@@ -38,6 +38,16 @@
         },
         {
           "rank": 4,
+          "team": "Liverpool",
+          "shortTeam": "Liverpool",
+          "played": 18,
+          "wins": 9,
+          "draws": 6,
+          "losses": 3,
+          "points": 33
+        },
+        {
+          "rank": 5,
           "team": "Leeds United",
           "shortTeam": "Leeds",
           "played": 18,
@@ -47,57 +57,57 @@
           "points": 30
         },
         {
-          "rank": 5,
-          "team": "Liverpool",
-          "shortTeam": "Liverpool",
-          "played": 17,
-          "wins": 8,
-          "draws": 6,
-          "losses": 3,
-          "points": 30
-        },
-        {
           "rank": 6,
-          "team": "Aston Villa",
-          "shortTeam": "Aston Villa",
-          "played": 17,
+          "team": "Brentford",
+          "shortTeam": "Brentford",
+          "played": 18,
           "wins": 7,
-          "draws": 7,
+          "draws": 8,
           "losses": 3,
-          "points": 28
+          "points": 29
         },
         {
           "rank": 7,
-          "team": "Brentford",
-          "shortTeam": "Brentford",
-          "played": 17,
-          "wins": 6,
-          "draws": 8,
-          "losses": 3,
-          "points": 26
+          "team": "Chelsea",
+          "shortTeam": "Chelsea",
+          "played": 18,
+          "wins": 9,
+          "draws": 2,
+          "losses": 7,
+          "points": 29
         },
         {
           "rank": 8,
-          "team": "Chelsea",
-          "shortTeam": "Chelsea",
-          "played": 17,
-          "wins": 8,
-          "draws": 2,
-          "losses": 7,
-          "points": 26
+          "team": "Aston Villa",
+          "shortTeam": "Aston Villa",
+          "played": 18,
+          "wins": 7,
+          "draws": 7,
+          "losses": 4,
+          "points": 28
         },
         {
           "rank": 9,
           "team": "Newcastle United",
           "shortTeam": "Newcastle",
-          "played": 17,
+          "played": 18,
           "wins": 7,
-          "draws": 4,
+          "draws": 5,
           "losses": 6,
-          "points": 25
+          "points": 26
         },
         {
           "rank": 10,
+          "team": "AFC Bournemouth",
+          "shortTeam": "Bournemouth",
+          "played": 18,
+          "wins": 7,
+          "draws": 5,
+          "losses": 6,
+          "points": 26
+        },
+        {
+          "rank": 11,
           "team": "Hull City",
           "shortTeam": "Hull",
           "played": 18,
@@ -107,7 +117,7 @@
           "points": 25
         },
         {
-          "rank": 11,
+          "rank": 12,
           "team": "Tottenham Hotspur",
           "shortTeam": "Spurs",
           "played": 18,
@@ -117,17 +127,17 @@
           "points": 24
         },
         {
-          "rank": 12,
-          "team": "AFC Bournemouth",
-          "shortTeam": "Bournemouth",
-          "played": 17,
-          "wins": 6,
-          "draws": 5,
-          "losses": 6,
-          "points": 23
+          "rank": 13,
+          "team": "Nottingham Forest",
+          "shortTeam": "Nottm Forest",
+          "played": 18,
+          "wins": 4,
+          "draws": 7,
+          "losses": 7,
+          "points": 19
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": "Everton",
           "shortTeam": "Everton",
           "played": 18,
@@ -137,73 +147,63 @@
           "points": 19
         },
         {
-          "rank": 14,
-          "team": "Nottingham Forest",
-          "shortTeam": "Nottm Forest",
-          "played": 17,
-          "wins": 4,
-          "draws": 6,
-          "losses": 7,
-          "points": 18
-        },
-        {
           "rank": 15,
-          "team": "Sunderland",
-          "shortTeam": "Sunderland",
-          "played": 17,
+          "team": "Manchester United",
+          "shortTeam": "Man Utd",
+          "played": 18,
           "wins": 4,
           "draws": 5,
-          "losses": 8,
+          "losses": 9,
           "points": 17
         },
         {
           "rank": 16,
-          "team": "Coventry City",
-          "shortTeam": "Coventry",
-          "played": 17,
-          "wins": 5,
-          "draws": 1,
-          "losses": 11,
-          "points": 16
+          "team": "Sunderland",
+          "shortTeam": "Sunderland",
+          "played": 18,
+          "wins": 4,
+          "draws": 5,
+          "losses": 9,
+          "points": 17
         },
         {
           "rank": 17,
-          "team": "Manchester United",
-          "shortTeam": "Man Utd",
-          "played": 17,
-          "wins": 3,
-          "draws": 5,
-          "losses": 9,
-          "points": 14
+          "team": "Coventry City",
+          "shortTeam": "Coventry",
+          "played": 18,
+          "wins": 5,
+          "draws": 1,
+          "losses": 12,
+          "points": 16
         },
         {
           "rank": 18,
           "team": "Fulham",
           "shortTeam": "Fulham",
-          "played": 17,
+          "played": 18,
           "wins": 2,
           "draws": 7,
-          "losses": 8,
+          "losses": 9,
           "points": 13
         },
         {
           "rank": 19,
           "team": "Crystal Palace",
           "shortTeam": "C Palace",
-          "played": 17,
+          "played": 18,
           "wins": 3,
           "draws": 4,
-          "losses": 10,
+          "losses": 11,
           "points": 13
         },
         {
           "rank": 20,
           "team": "Ipswich Town",
           "shortTeam": "Ipswich",
-          "played": 17,
+          "played": 18,
           "wins": 3,
           "draws": 4,
-          "losses": 10,
+          "losses": 11,
           "points": 13
         }
       ],
@@ -424,16 +424,12 @@
           "name": "Brighton & Hove Albion"
         },
         {
-          "id": "357",
-          "name": "Leeds United"
-        },
-        {
           "id": "364",
           "name": "Liverpool"
         },
         {
-          "id": "362",
-          "name": "Aston Villa"
+          "id": "357",
+          "name": "Leeds United"
         },
         {
           "id": "337",
@@ -444,8 +440,16 @@
           "name": "Chelsea"
         },
         {
+          "id": "362",
+          "name": "Aston Villa"
+        },
+        {
           "id": "361",
           "name": "Newcastle United"
+        },
+        {
+          "id": "349",
+          "name": "AFC Bournemouth"
         },
         {
           "id": "306",
@@ -456,16 +460,16 @@
           "name": "Tottenham Hotspur"
         },
         {
-          "id": "349",
-          "name": "AFC Bournemouth"
+          "id": "393",
+          "name": "Nottingham Forest"
         },
         {
           "id": "368",
           "name": "Everton"
         },
         {
-          "id": "393",
-          "name": "Nottingham Forest"
+          "id": "360",
+          "name": "Manchester United"
         },
         {
           "id": "366",
@@ -474,10 +478,6 @@
         {
           "id": "388",
           "name": "Coventry City"
-        },
-        {
-          "id": "360",
-          "name": "Manchester United"
         },
         {
           "id": "370",
