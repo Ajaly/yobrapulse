@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:30:13.692197+00:00",
+  "generatedAt": "2026-12-30T01:05:07.891462+00:00",
   "source": "ESPN (site.api.espn.com)",
   "leagues": [
     {
@@ -20,24 +20,34 @@
           "rank": 2,
           "team": "Manchester City",
           "shortTeam": "Man City",
-          "played": 17,
+          "played": 18,
           "wins": 10,
-          "draws": 4,
+          "draws": 5,
           "losses": 3,
-          "points": 34
+          "points": 35
         },
         {
           "rank": 3,
           "team": "Brighton & Hove Albion",
           "shortTeam": "Brighton",
-          "played": 17,
+          "played": 18,
           "wins": 10,
-          "draws": 3,
+          "draws": 4,
           "losses": 4,
-          "points": 33
+          "points": 34
         },
         {
           "rank": 4,
+          "team": "Leeds United",
+          "shortTeam": "Leeds",
+          "played": 18,
+          "wins": 8,
+          "draws": 6,
+          "losses": 4,
+          "points": 30
+        },
+        {
+          "rank": 5,
           "team": "Liverpool",
           "shortTeam": "Liverpool",
           "played": 17,
@@ -47,7 +57,7 @@
           "points": 30
         },
         {
-          "rank": 5,
+          "rank": 6,
           "team": "Aston Villa",
           "shortTeam": "Aston Villa",
           "played": 17,
@@ -55,16 +65,6 @@
           "draws": 7,
           "losses": 3,
           "points": 28
-        },
-        {
-          "rank": 6,
-          "team": "Leeds United",
-          "shortTeam": "Leeds",
-          "played": 17,
-          "wins": 7,
-          "draws": 6,
-          "losses": 4,
-          "points": 27
         },
         {
           "rank": 7,
@@ -88,16 +88,6 @@
         },
         {
           "rank": 9,
-          "team": "Hull City",
-          "shortTeam": "Hull",
-          "played": 17,
-          "wins": 6,
-          "draws": 7,
-          "losses": 4,
-          "points": 25
-        },
-        {
-          "rank": 10,
           "team": "Newcastle United",
           "shortTeam": "Newcastle",
           "played": 17,
@@ -107,14 +97,24 @@
           "points": 25
         },
         {
+          "rank": 10,
+          "team": "Hull City",
+          "shortTeam": "Hull",
+          "played": 18,
+          "wins": 6,
+          "draws": 7,
+          "losses": 5,
+          "points": 25
+        },
+        {
           "rank": 11,
           "team": "Tottenham Hotspur",
           "shortTeam": "Spurs",
-          "played": 17,
+          "played": 18,
           "wins": 6,
-          "draws": 5,
+          "draws": 6,
           "losses": 6,
-          "points": 23
+          "points": 24
         },
         {
           "rank": 12,
@@ -128,18 +128,18 @@
         },
         {
           "rank": 13,
-          "team": "Nottingham Forest",
-          "shortTeam": "Nottm Forest",
-          "played": 17,
+          "team": "Everton",
+          "shortTeam": "Everton",
+          "played": 18,
           "wins": 4,
-          "draws": 6,
+          "draws": 7,
           "losses": 7,
-          "points": 18
+          "points": 19
         },
         {
           "rank": 14,
-          "team": "Everton",
-          "shortTeam": "Everton",
+          "team": "Nottingham Forest",
+          "shortTeam": "Nottm Forest",
           "played": 17,
           "wins": 4,
           "draws": 6,
@@ -424,16 +424,16 @@
           "name": "Brighton & Hove Albion"
         },
         {
+          "id": "357",
+          "name": "Leeds United"
+        },
+        {
           "id": "364",
           "name": "Liverpool"
         },
         {
           "id": "362",
           "name": "Aston Villa"
-        },
-        {
-          "id": "357",
-          "name": "Leeds United"
         },
         {
           "id": "337",
@@ -444,12 +444,12 @@
           "name": "Chelsea"
         },
         {
-          "id": "306",
-          "name": "Hull City"
-        },
-        {
           "id": "361",
           "name": "Newcastle United"
+        },
+        {
+          "id": "306",
+          "name": "Hull City"
         },
         {
           "id": "367",
@@ -460,12 +460,12 @@
           "name": "AFC Bournemouth"
         },
         {
-          "id": "393",
-          "name": "Nottingham Forest"
-        },
-        {
           "id": "368",
           "name": "Everton"
+        },
+        {
+          "id": "393",
+          "name": "Nottingham Forest"
         },
         {
           "id": "366",

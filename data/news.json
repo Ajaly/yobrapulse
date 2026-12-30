@@ -1,10 +1,73 @@
 {
-  "generatedAt": "2026-12-29T19:30:12.575030+00:00",
+  "generatedAt": "2026-12-30T01:05:05.952170+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "'Be careful what you wish for' - Moyes warns fans",
+      "description": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-29T23:54:57+00:00"
+    },
+    {
+      "title": "Papers: Everton and Man Utd keen on Stones",
+      "description": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "link": "https://www.skysports.com/football/news/11095/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+      "source": "Sky Sports",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-29T23:39:00+00:00"
+    },
+    {
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "description": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
+      "source": "BBC Sport",
+      "category": "transfer",
+      "categoryLabel": "Transfer",
+      "pubDateISO": "2026-12-29T23:23:18+00:00"
+    },
+    {
+      "title": "Man City latest: Maresca stays coy on goalkeeper choice",
+      "description": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "source": "Sky Sports",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-29T23:16:00+00:00"
+    },
+    {
+      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "description": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo",
+      "source": "BBC Sport",
+      "category": "injury",
+      "categoryLabel": "Injury",
+      "pubDateISO": "2026-12-29T23:12:26+00:00"
+    },
+    {
+      "title": "Donnarumma dropped & Leeds move into top four",
+      "description": "Donnarumma dropped as City drop points, & Leeds smash Hull 5-0 to move into the Top 4!",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pwl5np",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-29T23:03:00+00:00"
+    },
+    {
+      "title": "Everton left to rue missed chances in goalless draw against Man City",
+      "description": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2026-12-29T22:58:30+00:00"
+    },
     {
       "title": "Chelsea open to selling Fofana - Wednesday's gossip",
       "description": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
@@ -12,106 +75,43 @@
       "source": "BBC Sport",
       "category": "transfer",
       "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-29T19:21:32+00:00"
+      "pubDateISO": "2026-12-29T22:32:54+00:00"
     },
     {
-      "title": "Man Utd latest: Juventus defender on January transfer shortlist",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "source": "Sky Sports",
-      "category": "transfer",
-      "categoryLabel": "Transfer",
-      "pubDateISO": "2026-12-29T18:42:00+00:00"
-    },
-    {
-      "title": "Hull City vs Leeds LIVE!",
-      "description": "",
-      "link": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T18:16:00+00:00"
-    },
-    {
-      "title": "Spurs vs Brighton LIVE!",
-      "description": "",
-      "link": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T18:00:00+00:00"
-    },
-    {
-      "title": "Donnarumma benched for Man City at Everton LIVE!",
-      "description": "",
-      "link": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T18:00:00+00:00"
-    },
-    {
-      "title": "Aluko likely to lead Ipswich in next two games",
-      "description": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do",
+      "title": "Wrexham didn't need to lose our cool - Parkinson on Blackburn defeat",
+      "description": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o",
       "source": "BBC Sport",
       "category": "club",
       "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T17:20:53+00:00"
+      "pubDateISO": "2026-12-29T22:32:16+00:00"
     },
     {
-      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
-      "description": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "description": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo",
       "source": "BBC Sport",
       "category": "club",
       "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T16:47:20+00:00"
+      "pubDateISO": "2026-12-29T22:31:51+00:00"
     },
     {
-      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
-      "description": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo",
+      "title": "Five-star Leeds thrash Hull to move into top four",
+      "description": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
       "source": "BBC Sport",
       "category": "club",
       "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T16:47:20+00:00"
+      "pubDateISO": "2026-12-29T22:29:08+00:00"
     },
     {
-      "title": "Gudjohnsen heads Blackburn in front at Wrexham LIVE!",
-      "description": "",
-      "link": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T16:30:00+00:00"
-    },
-    {
-      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-      "description": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
+      "title": "Marmoush scores but Tottenham held at home by Brighton",
+      "description": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
       "source": "BBC Sport",
       "category": "club",
       "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T14:17:07+00:00"
-    },
-    {
-      "title": "McInnes warns of Dundee threat to Premiership leaders",
-      "description": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T14:03:29+00:00"
-    },
-    {
-      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
-      "description": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
-      "source": "BBC Sport",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-29T14:00:33+00:00"
+      "pubDateISO": "2026-12-29T22:29:05+00:00"
     }
   ]
 }
