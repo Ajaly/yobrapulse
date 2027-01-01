@@ -1,10 +1,28 @@
 {
-  "generatedAt": "2027-01-01T01:05:54.868031+00:00",
+  "generatedAt": "2027-01-01T09:08:26.582624+00:00",
   "sources": [
     "BBC Sport",
     "Sky Sports"
   ],
   "items": [
+    {
+      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+      "description": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2027-01-01T08:50:27+00:00"
+    },
+    {
+      "title": "The key player who never gets Wrexham headlines",
+      "description": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo",
+      "source": "BBC Sport",
+      "category": "club",
+      "categoryLabel": "Club news",
+      "pubDateISO": "2027-01-01T08:25:39+00:00"
+    },
     {
       "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
       "description": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
@@ -40,6 +58,15 @@
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-31T19:07:30+00:00"
+    },
+    {
+      "title": "Euro latest: 'Real's Endrick suffers injury ending hopes of a January move'",
+      "description": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "source": "Sky Sports",
+      "category": "injury",
+      "categoryLabel": "Injury",
+      "pubDateISO": "2026-12-31T17:44:00+00:00"
     },
     {
       "title": "Football Daily",
@@ -78,40 +105,13 @@
       "pubDateISO": "2026-12-31T17:01:59+00:00"
     },
     {
-      "title": "Transfer Centre LIVE! English window opens on New Year's Day",
+      "title": "Transfer Centre LIVE! English window open as JJ Gabriel speaks on Real move",
       "description": "",
       "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
       "source": "Sky Sports",
       "category": "transfer",
       "categoryLabel": "Transfer",
       "pubDateISO": "2026-12-31T17:00:00+00:00"
-    },
-    {
-      "title": "Everton latest: Offer made for Espanyol striker",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-31T17:00:00+00:00"
-    },
-    {
-      "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
-      "description": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\"",
-      "link": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-31T17:00:00+00:00"
-    },
-    {
-      "title": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
-      "description": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "source": "Sky Sports",
-      "category": "club",
-      "categoryLabel": "Club news",
-      "pubDateISO": "2026-12-31T16:57:00+00:00"
     }
   ]
 }
